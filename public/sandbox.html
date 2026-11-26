@@ -23,10 +23,13 @@
         place-items: center;
       }
       main {
+        position: relative;
         display: grid;
         place-items: center;
-        width: 100%;
-        height: 100%;
+        width: 100vmin;
+        height: 100vmin;
+        max-width: 100vw;
+        max-height: 100vh;
       }
       canvas {
         display: block;
@@ -37,8 +40,35 @@
         object-fit: contain;
         image-rendering: auto;
       }
+      /* During timelapse recording, hide the WebGL canvas so the finished painting never flashes prematurely */
+      body.tl-recording canvas:not(#timelapse-player),
+      body.tl-playing canvas:not(#timelapse-player) {
+        opacity: 0;
+        transition: opacity 280ms ease;
+      }
+      body.tl-finished canvas:not(#timelapse-player) {
+        opacity: 1;
+        transition: opacity 260ms ease;
+      }
+      #timelapse-player {
+        position: fixed;
+        inset: 0;
+        margin: auto;
+        z-index: 10;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 260ms ease;
+      }
+      body.tl-playing #timelapse-player {
+        opacity: 1;
+      }
+      body.tl-finished #timelapse-player {
+        opacity: 0;
+      }
       #sandbox-error {
         display: none;
+        position: relative;
+        z-index: 20;
         max-width: 440px;
         padding: 20px 24px;
         border-radius: 12px;
@@ -56,18 +86,21 @@
         const params = new URLSearchParams(window.location.search);
         const rawId = params.get('id') || '001';
         const numericId = parseInt(rawId, 10);
-        const paddedId = Number.isFinite(numericId) && numericId >= 1 && numericId <= 999
-          ? String(numericId).padStart(3, '0')
-          : rawId.replace(/[^0-9]/g, '').padStart(3, '0');
+        const paddedId =
+          Number.isFinite(numericId) && numericId >= 1 && numericId <= 999
+            ? String(numericId).padStart(3, '0')
+            : rawId.replace(/[^0-9]/g, '').padStart(3, '0');
 
         const seedParam = params.get('seed');
         const hasExplicitSeed = seedParam !== null && seedParam.trim() !== '';
         const defaultSeed = ((100000 + (numericId || 1) * 7919) >>> 0) || 1;
-        const parsedSeed = hasExplicitSeed ? (parseInt(seedParam, 10) >>> 0) : defaultSeed;
+        const parsedSeed = hasExplicitSeed ? parseInt(seedParam, 10) >>> 0 : defaultSeed;
         const seed = Number.isFinite(parsedSeed) && parsedSeed > 0 ? parsedSeed : defaultSeed;
 
         const dprParam = parseFloat(params.get('dpr') || '1');
         const targetDpr = Number.isFinite(dprParam) && dprParam > 0 && dprParam <= 2 ? dprParam : 1;
+
+        const timelapseEnabled = params.get('timelapse') === '1';
 
         const bgParam = params.get('bg');
         if (bgParam && /^[#a-zA-Z0-9(),.\s%-]+$/.test(bgParam)) {
@@ -92,15 +125,17 @@
           seed,
           hasExplicitSeed,
           targetDpr,
+          timelapseEnabled,
           startedAt: performance.now(),
         };
         window.__PAINT_DONE__ = false;
         window.__PAINT_ERROR__ = null;
         window.__LAST_DATA_URL__ = null;
+        window.__TIMELAPSE_READY__ = false;
 
         Math.random = mulberry32(seed);
 
-        // Ensure WebGL drawing buffer is preserved so toDataURL() never reads a cleared blank canvas.
+        // Ensure WebGL drawing buffer is preserved so drawImage() and toDataURL() never read a blank canvas.
         const origGetContext = HTMLCanvasElement.prototype.getContext;
         HTMLCanvasElement.prototype.getContext = function (type, attrs) {
           if (type === 'webgl' || type === 'webgl2' || type === 'experimental-webgl') {
@@ -119,6 +154,7 @@
             window.__PAINT_ERROR__ = message;
           }
           window.__PAINT_DONE__ = true;
+          document.body && document.body.classList.remove('tl-recording', 'tl-playing');
           const el = document.getElementById('sandbox-error');
           if (el) {
             el.style.display = 'block';
@@ -153,23 +189,320 @@
         const meta = window.__SANDBOX_META__;
         let finished = false;
 
+        function postToParent(payload) {
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage(payload, '*');
+          }
+        }
+
+        function getWebGLCanvas() {
+          const canvases = document.querySelectorAll('canvas');
+          for (let i = 0; i < canvases.length; i++) {
+            if (canvases[i].id !== 'timelapse-player') return canvases[i];
+          }
+          return null;
+        }
+
         function captureCanvasDataUrl() {
-          const canvas = document.querySelector('canvas');
+          const canvas = getWebGLCanvas();
           if (!canvas) return null;
           try {
             const url = canvas.toDataURL('image/png');
             window.__LAST_DATA_URL__ = url;
             return url;
-          } catch (err) {
+          } catch (_) {
             return null;
           }
         }
+
+        // ======================================================================
+        // Adaptive-Stride Live Painting Timelapse Recorder & 60fps Player
+        // ======================================================================
+        const FRAME_SIZE = 720;
+        const MAX_FRAMES = 84;
+        const BASE_DURATION_MS = 5600;
+
+        const tl = {
+          enabled: meta.timelapseEnabled,
+          recording: meta.timelapseEnabled,
+          frames: [], // { canvas, op, blendIndex }
+          stride: 1,
+          totalBlends: 0,
+          primitiveOps: 0,
+          currentOp: 'background()',
+          groundCaptured: false,
+          inDraw: false,
+
+          // Player state
+          playerCanvas: null,
+          playerCtx: null,
+          playing: false,
+          progress: 0,
+          speed: 1,
+          rafId: null,
+          lastTickAt: 0,
+          lastProgressPostAt: 0,
+        };
+
+        if (tl.enabled) {
+          document.body.classList.add('tl-recording');
+        }
+
+        function grabSnapshotCanvas(glCanvas) {
+          if (!glCanvas || !glCanvas.width || !glCanvas.height) return null;
+          const off = document.createElement('canvas');
+          off.width = FRAME_SIZE;
+          off.height = FRAME_SIZE;
+          const ctx = off.getContext('2d');
+          if (!ctx) return null;
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          ctx.drawImage(glCanvas, 0, 0, FRAME_SIZE, FRAME_SIZE);
+          return off;
+        }
+
+        function decimateFramesIfNeeded() {
+          if (tl.frames.length < MAX_FRAMES) return;
+          // Preserve Frame 0 (bare ground) + every even index + latest frame, then double stride.
+          const next = [tl.frames[0]];
+          for (let i = 2; i < tl.frames.length - 1; i += 2) {
+            next.push(tl.frames[i]);
+          }
+          next.push(tl.frames[tl.frames.length - 1]);
+          tl.frames = next;
+          tl.stride *= 2;
+        }
+
+        function recordFrame(opLabel, forceCapture) {
+          if (!tl.enabled || !tl.recording) return;
+          const glCanvas = getWebGLCanvas();
+          if (!glCanvas) return;
+
+          if (!forceCapture && tl.totalBlends % tl.stride !== 0) return;
+
+          const snap = grabSnapshotCanvas(glCanvas);
+          if (!snap) return;
+
+          tl.frames.push({
+            canvas: snap,
+            op: opLabel || tl.currentOp || 'brush.stroke()',
+            blendIndex: tl.totalBlends,
+          });
+          decimateFramesIfNeeded();
+        }
+
+        // Hook called by public/lib/p5.brush.js right after each main-canvas shader composite
+        if (tl.enabled) {
+          window.__ON_BRUSH_BLEND__ = function onBrushBlend(isBrushMask) {
+            if (!tl.recording) return;
+            tl.totalBlends++;
+            let label = tl.currentOp;
+            if (isBrushMask === false) {
+              if (!label || (!label.includes('wash') && !label.includes('fill'))) {
+                label = 'brush.fill() · watercolor';
+              }
+            } else if (isBrushMask === true && (!label || label === 'background()')) {
+              label = 'brush.stroke()';
+            }
+            recordFrame(label, false);
+          };
+
+          // Lightweight-wrap window.brush methods to report authentic live JS callout names
+          const BRUSH_OP_LABELS = {
+            wash: 'brush.wash()',
+            fill: 'brush.fill() · watercolor',
+            hatch: 'brush.hatch()',
+            hatchArray: 'brush.hatch()',
+            mass: 'brush.mass()',
+            massArray: 'brush.mass()',
+            line: 'brush.line()',
+            flowLine: 'brush.flowLine()',
+            spline: 'brush.spline()',
+            polygon: 'brush.polygon()',
+            rect: 'brush.rect()',
+            circle: 'brush.circle()',
+            arc: 'brush.arc()',
+            endShape: 'brush.endShape()',
+            endStroke: 'brush.endStroke()',
+          };
+
+          if (window.brush) {
+            for (const [method, label] of Object.entries(BRUSH_OP_LABELS)) {
+              const orig = window.brush[method];
+              if (typeof orig === 'function') {
+                window.brush[method] = function () {
+                  if (tl.recording) {
+                    tl.currentOp = label;
+                  }
+                  return orig.apply(this, arguments);
+                };
+              }
+            }
+          }
+        }
+
+        function ensurePlayerCanvas() {
+          if (tl.playerCanvas) return tl.playerCanvas;
+          const c = document.createElement('canvas');
+          c.id = 'timelapse-player';
+          c.width = FRAME_SIZE;
+          c.height = FRAME_SIZE;
+          document.body.appendChild(c);
+          tl.playerCanvas = c;
+          tl.playerCtx = c.getContext('2d');
+          return c;
+        }
+
+        function renderTimelapseAt(progress) {
+          const count = tl.frames.length;
+          if (count === 0) return { frameIndex: 0, op: 'Finished' };
+
+          const clamped = Math.max(0, Math.min(1, progress));
+          ensurePlayerCanvas();
+          const ctx = tl.playerCtx;
+
+          if (clamped >= 0.999) {
+            // Final frame: draw final keyframe and seamlessly reveal the razor-sharp 1200x1200 WebGL canvas
+            const last = tl.frames[count - 1];
+            ctx.globalAlpha = 1;
+            ctx.clearRect(0, 0, FRAME_SIZE, FRAME_SIZE);
+            ctx.drawImage(last.canvas, 0, 0, FRAME_SIZE, FRAME_SIZE);
+            document.body.classList.remove('tl-recording', 'tl-playing');
+            document.body.classList.add('tl-finished');
+            return { frameIndex: count - 1, op: 'Finished' };
+          }
+
+          document.body.classList.remove('tl-recording', 'tl-finished');
+          document.body.classList.add('tl-playing');
+
+          const floatIdx = clamped * (count - 1);
+          const idxA = Math.floor(floatIdx);
+          const idxB = Math.min(count - 1, idxA + 1);
+          const frac = floatIdx - idxA;
+          // Smoothstep micro-crossfade for organic pigment bloom between adjacent captured layers
+          const alpha = frac * frac * (3 - 2 * frac);
+
+          ctx.globalAlpha = 1;
+          ctx.clearRect(0, 0, FRAME_SIZE, FRAME_SIZE);
+          ctx.drawImage(tl.frames[idxA].canvas, 0, 0, FRAME_SIZE, FRAME_SIZE);
+
+          if (idxB !== idxA && alpha > 0.002) {
+            ctx.globalAlpha = alpha;
+            ctx.drawImage(tl.frames[idxB].canvas, 0, 0, FRAME_SIZE, FRAME_SIZE);
+            ctx.globalAlpha = 1;
+          }
+
+          const activeFrame = tl.frames[Math.min(count - 1, Math.round(floatIdx))];
+          return {
+            frameIndex: Math.min(count - 1, Math.round(floatIdx)),
+            op: activeFrame ? activeFrame.op : 'brush.stroke()',
+          };
+        }
+
+        function emitProgress(frameIndex, op, force) {
+          const now = performance.now();
+          if (!force && now - tl.lastProgressPostAt < 52) return;
+          tl.lastProgressPostAt = now;
+          postToParent({
+            type: 'TIMELAPSE_PROGRESS',
+            id: meta.id,
+            seed: meta.seed,
+            progress: tl.progress,
+            frameIndex,
+            totalFrames: tl.frames.length,
+            op,
+            playing: tl.playing,
+          });
+        }
+
+        function stopLoop() {
+          if (tl.rafId !== null) {
+            cancelAnimationFrame(tl.rafId);
+            tl.rafId = null;
+          }
+        }
+
+        function tickTimelapse(now) {
+          if (!tl.playing) {
+            tl.rafId = null;
+            return;
+          }
+          const dt = tl.lastTickAt ? Math.min(64, now - tl.lastTickAt) : 16;
+          tl.lastTickAt = now;
+
+          tl.progress = Math.min(1, tl.progress + (dt * tl.speed) / BASE_DURATION_MS);
+          const info = renderTimelapseAt(tl.progress);
+
+          if (tl.progress >= 1) {
+            tl.playing = false;
+            tl.rafId = null;
+            emitProgress(info.frameIndex, 'Finished', true);
+            postToParent({
+              type: 'TIMELAPSE_COMPLETE',
+              id: meta.id,
+              seed: meta.seed,
+            });
+            return;
+          }
+
+          emitProgress(info.frameIndex, info.op, false);
+          tl.rafId = requestAnimationFrame(tickTimelapse);
+        }
+
+        function startPlayback(fromZero) {
+          if (!tl.enabled || tl.frames.length <= 1) return;
+          if (fromZero || tl.progress >= 0.999) {
+            tl.progress = 0;
+          }
+          tl.playing = true;
+          tl.lastTickAt = performance.now();
+          const info = renderTimelapseAt(tl.progress);
+          emitProgress(info.frameIndex, info.op, true);
+          stopLoop();
+          tl.rafId = requestAnimationFrame(tickTimelapse);
+        }
+
+        function pausePlayback() {
+          tl.playing = false;
+          stopLoop();
+          const info = renderTimelapseAt(tl.progress);
+          emitProgress(info.frameIndex, info.op, true);
+        }
+
+        function seekTimelapse(nextProgress, pause) {
+          if (!tl.enabled || tl.frames.length === 0) return;
+          if (pause) {
+            tl.playing = false;
+            stopLoop();
+          }
+          tl.progress = Math.max(0, Math.min(1, Number(nextProgress) || 0));
+          const info = renderTimelapseAt(tl.progress);
+          emitProgress(info.frameIndex, info.op, true);
+          if (tl.progress >= 1 && !pause) {
+            tl.playing = false;
+            stopLoop();
+            postToParent({ type: 'TIMELAPSE_COMPLETE', id: meta.id, seed: meta.seed });
+          }
+        }
+
+        // Expose debug/verification helpers for automated tests
+        window.__TIMELAPSE_STATE__ = function () {
+          return {
+            enabled: tl.enabled,
+            ready: window.__TIMELAPSE_READY__,
+            totalFrames: tl.frames.length,
+            totalBlends: tl.totalBlends,
+            progress: tl.progress,
+            playing: tl.playing,
+            speed: tl.speed,
+          };
+        };
 
         function markPaintDone() {
           if (finished || window.__PAINT_ERROR__) return;
           finished = true;
 
-          const canvas = document.querySelector('canvas');
+          const canvas = getWebGLCanvas();
           captureCanvasDataUrl();
 
           const elapsedMs = Math.round(performance.now() - meta.startedAt);
@@ -177,18 +510,38 @@
           window.__PAINT_ERROR__ = null;
           window.__PAINT_ELAPSED_MS__ = elapsedMs;
 
-          if (window.parent && window.parent !== window) {
-            window.parent.postMessage(
-              {
-                type: 'PAINT_DONE',
-                id: meta.id,
-                seed: meta.seed,
-                elapsedMs,
-                width: canvas ? canvas.width : 0,
-                height: canvas ? canvas.height : 0,
-              },
-              '*'
-            );
+          postToParent({
+            type: 'PAINT_DONE',
+            id: meta.id,
+            seed: meta.seed,
+            elapsedMs,
+            width: canvas ? canvas.width : 0,
+            height: canvas ? canvas.height : 0,
+          });
+
+          if (tl.enabled) {
+            // Capture guaranteed final completed frame, stop recording hooks, and launch smooth timelapse!
+            recordFrame('Finished', true);
+            tl.recording = false;
+            window.__ON_BRUSH_BLEND__ = null;
+            window.__TIMELAPSE_READY__ = true;
+
+            postToParent({
+              type: 'TIMELAPSE_READY',
+              id: meta.id,
+              seed: meta.seed,
+              totalFrames: tl.frames.length,
+              totalBlends: tl.totalBlends,
+              elapsedMs,
+            });
+
+            if (tl.frames.length >= 2) {
+              startPlayback(true);
+            } else {
+              document.body.classList.remove('tl-recording', 'tl-playing');
+              document.body.classList.add('tl-finished');
+              postToParent({ type: 'TIMELAPSE_COMPLETE', id: meta.id, seed: meta.seed });
+            }
           }
         }
 
@@ -208,23 +561,58 @@
             };
           }
 
+          if (tl.enabled) {
+            const origBackground = fn.background;
+            fn.background = function () {
+              const res = origBackground.apply(this, arguments);
+              if (tl.recording && !tl.groundCaptured && getWebGLCanvas()) {
+                tl.groundCaptured = true;
+                tl.currentOp = 'background()';
+                recordFrame('background()', true);
+              }
+              return res;
+            };
+
+            // Fallback sampling for any sketch drawing significant raw p5 primitives with few brush blends
+            const rawOps = ['rect', 'ellipse', 'circle', 'quad', 'triangle', 'endShape'];
+            for (const name of rawOps) {
+              const orig = fn[name];
+              if (typeof orig === 'function') {
+                fn[name] = function () {
+                  const res = orig.apply(this, arguments);
+                  if (tl.recording && tl.inDraw && tl.totalBlends < 6) {
+                    tl.primitiveOps++;
+                    if (tl.primitiveOps % 18 === 0) {
+                      tl.currentOp = 'p5.' + name + '()';
+                      recordFrame('p5.' + name + '()', true);
+                    }
+                  }
+                  return res;
+                };
+              }
+            }
+          }
+
           lifecycles.presetup = function () {
             try {
               this.pixelDensity(meta.targetDpr);
             } catch (_) {
-              // ignore if unavailable
+              // ignore
             }
           };
 
+          lifecycles.predraw = function () {
+            tl.inDraw = true;
+          };
+
           lifecycles.postsetup = function () {
-            // If sketch paints entirely inside setup() and defines no draw() function, capture immediately.
             if (typeof window.draw !== 'function') {
               markPaintDone();
             }
           };
 
           lifecycles.postdraw = function () {
-            // Always capture the freshest painted WebGL frame right after p5.brush finishes compositing.
+            tl.inDraw = false;
             captureCanvasDataUrl();
             if (!finished) {
               markPaintDone();
@@ -234,7 +622,9 @@
 
         window.addEventListener('message', function (event) {
           if (!event.data || typeof event.data !== 'object') return;
-          if (event.data.type === 'EXPORT_PNG') {
+          const msg = event.data;
+
+          if (msg.type === 'EXPORT_PNG') {
             const dataUrl = window.__LAST_DATA_URL__ || captureCanvasDataUrl();
             if (event.source && typeof event.source.postMessage === 'function') {
               event.source.postMessage(
@@ -246,6 +636,19 @@
                 },
                 '*'
               );
+            }
+          } else if (msg.type === 'TIMELAPSE_PLAY') {
+            startPlayback(false);
+          } else if (msg.type === 'TIMELAPSE_PAUSE') {
+            pausePlayback();
+          } else if (msg.type === 'TIMELAPSE_REPLAY') {
+            startPlayback(true);
+          } else if (msg.type === 'TIMELAPSE_SEEK') {
+            seekTimelapse(msg.progress, Boolean(msg.pause));
+          } else if (msg.type === 'TIMELAPSE_SPEED') {
+            const s = Number(msg.speed);
+            if (s === 0.5 || s === 1 || s === 2) {
+              tl.speed = s;
             }
           }
         });
@@ -260,7 +663,6 @@
           );
         };
         script.onload = function () {
-          // If window.load already fired before this dynamic script finished loading, start p5 manually.
           setTimeout(function () {
             if (window.__PAINT_ERROR__) return;
             const hasEntry =

@@ -1,5 +1,7 @@
 # Balik Kampung — 100 Everyday Malaysian Memories in 100 JavaScript Brush Styles
 
+**Live Gallery**: [balik-kampung-gallery.vercel.app](https://balik-kampung-gallery.vercel.app/)
+
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdylanler%2Fbalik-kampung-gallery)
 
 An interactive **5 × 20 digital art museum** celebrating growing up in 1990s–2000s Malaysia — 100 everyday moments of nostalgia, belonging, and coming home, each hand-coded in JavaScript (`p5.js` + `p5.brush` WebGL) and inspired 1-to-1 by 100 distinct generative brushwork styles explored from [BrushArena](https://brusharena.art).

@@ -43,7 +43,10 @@ interface LightboxModalProps {
 }
 
 const ZOOM_STEPS = [1, 1.75, 2.5] as const;
+const SPEED_STEPS = [0.5, 1, 2] as const;
 const SLIDESHOW_MS = 8000;
+
+type TimelapseSpeed = (typeof SPEED_STEPS)[number];
 
 // In-memory cache of fetched sketch source code
 const sketchSourceCache = new Map<string, string>();
@@ -87,12 +90,21 @@ export function LightboxModal({
   const dragOriginRef = useRef<{ x: number; y: number; panX: number; panY: number } | null>(null);
   const lastTapRef = useRef<number>(0);
 
-  // Live p5.brush sandbox state
+  // Live p5.brush sandbox + Timelapse state
   const [liveSeed, setLiveSeed] = useState<number | null>(null);
   const [liveKey, setLiveKey] = useState(0);
-  const [liveStatus, setLiveStatus] = useState<'painting' | 'done' | 'error'>('painting');
-  const [liveMeta, setLiveMeta] = useState<{ elapsedMs: number; seed: number } | null>(null);
+  const [liveStatus, setLiveStatus] = useState<'recording' | 'ready' | 'error'>('recording');
+  const [liveMeta, setLiveMeta] = useState<{
+    elapsedMs: number;
+    seed: number;
+    totalFrames: number;
+    totalBlends: number;
+  } | null>(null);
   const [liveError, setLiveError] = useState<string | null>(null);
+  const [tlPlaying, setTlPlaying] = useState(false);
+  const [tlProgress, setTlProgress] = useState(0);
+  const [tlOp, setTlOp] = useState('background()');
+  const [tlSpeed, setTlSpeed] = useState<TimelapseSpeed>(1);
 
   // JS source viewer state
   const [sourceCode, setSourceCode] = useState<string | null>(
@@ -126,6 +138,10 @@ export function LightboxModal({
     toastTimerRef.current = window.setTimeout(() => setToast(null), 2200);
   }, []);
 
+  const postToSandbox = useCallback((msg: Record<string, unknown>) => {
+    iframeRef.current?.contentWindow?.postMessage(msg, '*');
+  }, []);
+
   const goPrev = useCallback(() => {
     if (scenes.length <= 1) return;
     const prevIdx = (currentIndex - 1 + scenes.length) % scenes.length;
@@ -146,9 +162,12 @@ export function LightboxModal({
     setPan({ x: 0, y: 0 });
     setLiveSeed(null);
     setLiveKey((k) => k + 1);
-    setLiveStatus('painting');
+    setLiveStatus('recording');
     setLiveMeta(null);
     setLiveError(null);
+    setTlPlaying(false);
+    setTlProgress(0);
+    setTlOp('background()');
     const cached = sketchSourceCache.get(scene.sketchUrl) ?? null;
     setSourceCode(cached);
     setSourceStatus(cached ? 'loaded' : 'idle');
@@ -204,32 +223,61 @@ export function LightboxModal({
     };
   }, [viewMode, scene.sketchUrl]);
 
-  // Listen for sandbox postMessage events (PAINT_DONE, PAINT_ERROR, EXPORT_PNG_RESULT)
+  // Listen for sandbox postMessage events (TIMELAPSE_*, PAINT_*, EXPORT_PNG_RESULT)
   useEffect(() => {
     const onMessage = (event: MessageEvent) => {
       const data = event.data;
       if (!data || typeof data !== 'object') return;
       if (data.id && data.id !== scene.paddedId) return;
 
-      if (data.type === 'PAINT_DONE') {
-        setLiveStatus('done');
+      if (data.type === 'TIMELAPSE_READY') {
+        setLiveStatus('ready');
         setLiveError(null);
-        setLiveMeta({ elapsedMs: data.elapsedMs ?? 0, seed: data.seed ?? 0 });
+        setLiveMeta({
+          elapsedMs: data.elapsedMs ?? 0,
+          seed: data.seed ?? 0,
+          totalFrames: data.totalFrames ?? 0,
+          totalBlends: data.totalBlends ?? 0,
+        });
+        setTlPlaying((data.totalFrames ?? 0) >= 2);
+        setTlProgress(0);
+        setTlOp('background()');
+        // Forward current selected speed to newly loaded iframe
+        iframeRef.current?.contentWindow?.postMessage(
+          { type: 'TIMELAPSE_SPEED', speed: tlSpeed },
+          '*'
+        );
+      } else if (data.type === 'TIMELAPSE_PROGRESS') {
+        setTlProgress(typeof data.progress === 'number' ? data.progress : 0);
+        if (typeof data.op === 'string') setTlOp(data.op);
+        if (typeof data.playing === 'boolean') setTlPlaying(data.playing);
+      } else if (data.type === 'TIMELAPSE_COMPLETE') {
+        setTlPlaying(false);
+        setTlProgress(1);
+        setTlOp('Finished');
+      } else if (data.type === 'PAINT_DONE') {
+        setLiveMeta((prev) => ({
+          elapsedMs: data.elapsedMs ?? prev?.elapsedMs ?? 0,
+          seed: data.seed ?? prev?.seed ?? 0,
+          totalFrames: prev?.totalFrames ?? 0,
+          totalBlends: prev?.totalBlends ?? 0,
+        }));
       } else if (data.type === 'PAINT_ERROR') {
         setLiveStatus('error');
+        setTlPlaying(false);
         setLiveError(data.error || 'Unable to execute p5.brush sketch.');
       } else if (data.type === 'EXPORT_PNG_RESULT' && data.dataUrl) {
         const a = document.createElement('a');
         a.href = data.dataUrl;
         a.download = `balik-kampung-${scene.paddedId}-${scene.slug}-seed-${data.seed || 'live'}.png`;
         a.click();
-        showToast('Exported live p5.brush PNG');
+        showToast('Exported live 1200×1200 PNG');
       }
     };
 
     window.addEventListener('message', onMessage);
     return () => window.removeEventListener('message', onMessage);
-  }, [scene.paddedId, scene.slug, showToast]);
+  }, [scene.paddedId, scene.slug, showToast, tlSpeed]);
 
   // Fullscreen sync
   useEffect(() => {
@@ -250,14 +298,15 @@ export function LightboxModal({
     }
   }, []);
 
-  // Gentle 8-second Zen Slideshow timer (auto-pauses when inspecting JS code or zoomed in)
+  // Gentle 8-second Zen Slideshow timer (pauses while inspecting code, zoomed, or watching live timelapse)
   useEffect(() => {
-    if (!slideshowActive || zoom > 1 || viewMode === 'code') return;
+    if (!slideshowActive || zoom > 1 || viewMode === 'code' || (viewMode === 'live' && tlPlaying))
+      return;
     const timer = window.setTimeout(() => {
       goNext();
     }, SLIDESHOW_MS);
     return () => window.clearTimeout(timer);
-  }, [slideshowActive, scene.id, zoom, viewMode, goNext]);
+  }, [slideshowActive, scene.id, zoom, viewMode, tlPlaying, goNext]);
 
   const handleSelectView = useCallback(
     (nextMode: ArtworkViewMode) => {
@@ -267,8 +316,12 @@ export function LightboxModal({
         setPan({ x: 0, y: 0 });
       }
       if (nextMode === 'live') {
-        setLiveStatus('painting');
+        setLiveStatus('recording');
         setLiveError(null);
+        setTlPlaying(false);
+        setTlProgress(0);
+        setTlOp('background()');
+        setLiveKey((k) => k + 1);
       }
     },
     [onViewModeChange]
@@ -280,10 +333,52 @@ export function LightboxModal({
     setZoomIndex(0);
     setPan({ x: 0, y: 0 });
     setLiveSeed(nextSeed);
-    setLiveStatus('painting');
+    setLiveStatus('recording');
     setLiveError(null);
+    setTlPlaying(false);
+    setTlProgress(0);
+    setTlOp('background()');
     setLiveKey((k) => k + 1);
   }, [onViewModeChange]);
+
+  const handleTimelapseTogglePlay = useCallback(() => {
+    if (liveStatus !== 'ready') return;
+    if (tlPlaying) {
+      setTlPlaying(false);
+      postToSandbox({ type: 'TIMELAPSE_PAUSE' });
+    } else if (tlProgress >= 0.999) {
+      setTlPlaying(true);
+      setTlProgress(0);
+      postToSandbox({ type: 'TIMELAPSE_REPLAY' });
+    } else {
+      setTlPlaying(true);
+      postToSandbox({ type: 'TIMELAPSE_PLAY' });
+    }
+  }, [liveStatus, tlPlaying, tlProgress, postToSandbox]);
+
+  const handleTimelapseReplay = useCallback(() => {
+    if (liveStatus !== 'ready') return;
+    setTlPlaying(true);
+    setTlProgress(0);
+    postToSandbox({ type: 'TIMELAPSE_REPLAY' });
+  }, [liveStatus, postToSandbox]);
+
+  const handleTimelapseSeek = useCallback(
+    (nextProgress: number) => {
+      if (liveStatus !== 'ready') return;
+      setTlProgress(nextProgress);
+      setTlPlaying(false);
+      postToSandbox({ type: 'TIMELAPSE_SEEK', progress: nextProgress, pause: true });
+    },
+    [liveStatus, postToSandbox]
+  );
+
+  const handleCycleSpeed = useCallback(() => {
+    const idx = SPEED_STEPS.indexOf(tlSpeed);
+    const next = SPEED_STEPS[(idx + 1) % SPEED_STEPS.length];
+    setTlSpeed(next);
+    postToSandbox({ type: 'TIMELAPSE_SPEED', speed: next });
+  }, [tlSpeed, postToSandbox]);
 
   const handleZoomIn = useCallback(() => {
     onStopSlideshow();
@@ -395,7 +490,11 @@ export function LightboxModal({
         goNext();
       } else if (e.key === ' ') {
         e.preventDefault();
-        onToggleSlideshow();
+        if (viewMode === 'live' && liveStatus === 'ready') {
+          handleTimelapseTogglePlay();
+        } else {
+          onToggleSlideshow();
+        }
       } else if (e.key === 'i' || e.key === 'I') {
         e.preventDefault();
         setZenMode(false);
@@ -442,10 +541,12 @@ export function LightboxModal({
   }, [
     zenMode,
     viewMode,
+    liveStatus,
     goPrev,
     goNext,
     onClose,
     onToggleSlideshow,
+    handleTimelapseTogglePlay,
     toggleFullscreen,
     handleSelectView,
     handleRepaint,
@@ -454,12 +555,13 @@ export function LightboxModal({
     handleZoomOut,
   ]);
 
-  // Sandbox iframe URL
+  // Sandbox iframe URL — passes timelapse=1 so every live render records & plays stroke-by-stroke!
   const sandboxSrc = useMemo(() => {
     const params = new URLSearchParams({
       id: scene.paddedId,
       dpr: '1',
       bg: 'transparent',
+      timelapse: '1',
     });
     if (liveSeed !== null) params.set('seed', String(liveSeed));
     return `/sandbox.html?${params.toString()}`;
@@ -471,14 +573,14 @@ export function LightboxModal({
     return sourceCode.split(/\r?\n/).map((line) => tokenizeJsLine(line));
   }, [sourceCode]);
 
-  // Horizontal touch swipe on stage (Artwork & Live modes when not zoomed)
+  // Horizontal touch swipe on stage (Artwork mode when not zoomed)
   const onTouchStart = (e: React.TouchEvent) => {
-    if (zoom > 1 || viewMode === 'code' || e.touches.length !== 1) return;
+    if (zoom > 1 || viewMode !== 'print' || e.touches.length !== 1) return;
     touchStartRef.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
   };
 
   const onTouchEnd = (e: React.TouchEvent) => {
-    if (!touchStartRef.current || zoom > 1 || viewMode === 'code' || e.changedTouches.length !== 1)
+    if (!touchStartRef.current || zoom > 1 || viewMode !== 'print' || e.changedTouches.length !== 1)
       return;
     const dx = e.changedTouches[0].clientX - touchStartRef.current.x;
     const dy = e.changedTouches[0].clientY - touchStartRef.current.y;
@@ -541,7 +643,125 @@ export function LightboxModal({
     scene.palette[2] || '#F5EFE4',
   ];
 
-  // Shared Museum Placard + Style DNA content (used in desktop side drawer & mobile stacked sheet)
+  const tlPct = Math.round(tlProgress * 100);
+  const tlFinished = liveStatus === 'ready' && tlProgress >= 0.999;
+
+  // Serene Museum Timelapse Control Bar (shown directly under square live canvas on desktop & mobile)
+  const timelapseControlBar =
+    viewMode === 'live' && !zenMode ? (
+      <div
+        data-testid="timelapse-bar"
+        className="mt-2.5 w-full rounded-xl border border-hairline bg-elevated/95 px-3 py-2.5 shadow-sm backdrop-blur-md sm:px-4"
+      >
+        <div className="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:gap-3">
+          {/* Play / Pause / Replay Primary Pill */}
+          <button
+            type="button"
+            disabled={liveStatus !== 'ready'}
+            onClick={handleTimelapseTogglePlay}
+            aria-label={
+              tlPlaying ? 'Pause timelapse' : tlFinished ? 'Replay timelapse' : 'Play timelapse'
+            }
+            title={
+              tlPlaying
+                ? 'Pause timelapse (Space)'
+                : tlFinished
+                  ? 'Replay timelapse (Space)'
+                  : 'Play timelapse (Space)'
+            }
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-pandan text-ground shadow-sm transition-opacity hover:opacity-90 disabled:opacity-45 sm:h-9 sm:w-9"
+          >
+            {tlPlaying ? (
+              <Pause className="h-4 w-4 fill-current" />
+            ) : tlFinished ? (
+              <RotateCcw className="h-4 w-4" />
+            ) : (
+              <Play className="h-4 w-4 translate-x-[1px] fill-current" />
+            )}
+          </button>
+
+          {/* Interactive Scrubber + Live JS Operation Callout */}
+          <div className="min-w-0 flex-1 space-y-1">
+            <div className="flex items-center justify-between gap-2 font-mono text-[10.5px]">
+              <span
+                data-testid="timelapse-op"
+                className="truncate font-medium text-ink"
+              >
+                {liveStatus === 'recording'
+                  ? 'Recording brushstrokes…'
+                  : tlFinished
+                    ? `Finished · ${liveMeta?.totalFrames || 0} layers`
+                    : `${tlOp} · ${tlPct}%`}
+              </span>
+              {liveMeta && liveStatus === 'ready' && (
+                <span className="hidden shrink-0 text-stone sm:inline">
+                  Seed #{liveMeta.seed}
+                </span>
+              )}
+            </div>
+
+            <div className="relative flex h-5 items-center">
+              <div className="pointer-events-none relative h-1.5 w-full overflow-hidden rounded-full bg-surface">
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-pandan via-bata to-sambal transition-[width] duration-75"
+                  style={{ width: `${tlPct}%` }}
+                />
+              </div>
+              <input
+                type="range"
+                min={0}
+                max={1000}
+                step={1}
+                disabled={liveStatus !== 'ready'}
+                value={Math.round(tlProgress * 1000)}
+                onChange={(e) => handleTimelapseSeek(Number(e.target.value) / 1000)}
+                aria-label="Scrub painting timelapse"
+                className="absolute inset-0 h-full w-full cursor-pointer opacity-0 disabled:cursor-default"
+              />
+            </div>
+          </div>
+
+          {/* Speed Cycle, Replay, and New-Seed Repaint */}
+          <div className="flex w-full items-center justify-end gap-1.5 sm:w-auto sm:shrink-0">
+            <button
+              type="button"
+              disabled={liveStatus !== 'ready'}
+              onClick={handleCycleSpeed}
+              title="Change timelapse playback speed"
+              className="inline-flex h-11 min-w-[44px] items-center justify-center rounded-full border border-hairline bg-ground/90 px-2.5 font-mono text-[11px] font-medium text-ink transition-colors hover:border-bata/50 hover:text-bata disabled:opacity-40 sm:h-8 sm:min-w-[40px]"
+            >
+              {tlSpeed}×
+            </button>
+
+            <button
+              type="button"
+              disabled={liveStatus !== 'ready'}
+              onClick={handleTimelapseReplay}
+              title="Replay timelapse from bare ground"
+              aria-label="Replay timelapse from start"
+              className="inline-flex h-11 items-center gap-1 rounded-full border border-hairline bg-ground/90 px-3 text-xs font-medium text-stone transition-colors hover:border-pandan/45 hover:text-pandan disabled:opacity-40 sm:h-8 sm:px-2.5"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              <span className="sm:hidden lg:inline">Replay</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handleRepaint}
+              title="Repaint live with a fresh random seed (R)"
+              className="inline-flex h-11 items-center gap-1 rounded-full border border-sambal/45 bg-sambal/12 px-3 text-xs font-medium text-sambal transition-all hover:bg-sambal hover:text-ground sm:h-8 sm:px-2.5"
+            >
+              <RefreshCw
+                className={`h-3.5 w-3.5 ${liveStatus === 'recording' ? 'animate-spin' : ''}`}
+              />
+              <span>New Seed</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    ) : null;
+
+  // Shared Museum Placard + Style DNA content
   const placardContent = (
     <div className="space-y-6">
       <div>
@@ -664,7 +884,7 @@ export function LightboxModal({
     </div>
   );
 
-  // Main Stage Inner Content (Artwork Print | Live p5.brush | JS Source Code)
+  // Main Stage Inner Content (Artwork Print | Live p5.brush Timelapse | JS Source Code)
   const renderStageBody = () => {
     if (viewMode === 'code') {
       return (
@@ -748,58 +968,52 @@ export function LightboxModal({
 
     if (viewMode === 'live') {
       return (
-        <div
-          className="relative h-full w-full overflow-hidden rounded-lg border border-hairline shadow-2xl"
-          style={{ backgroundColor: scene.style.groundColor || c3 }}
-        >
-          <iframe
-            key={`${scene.paddedId}-${liveKey}`}
-            ref={iframeRef}
-            src={sandboxSrc}
-            title={`Live p5.brush canvas for ${scene.title}`}
-            className="h-full w-full border-0 bg-transparent"
-            sandbox="allow-scripts allow-same-origin"
-          />
+        <div className="relative h-full w-full overflow-hidden rounded-lg border border-hairline bg-elevated p-1.5 shadow-2xl sm:p-2">
+          <div
+            className="relative h-full w-full overflow-hidden rounded-[4px] border border-hairline/70"
+            style={{ backgroundColor: scene.style.groundColor || c3 }}
+          >
+            <iframe
+              key={`${scene.paddedId}-${liveKey}`}
+              ref={iframeRef}
+              src={sandboxSrc}
+              title={`Live p5.brush timelapse for ${scene.title}`}
+              className="h-full w-full border-0 bg-transparent"
+              sandbox="allow-scripts allow-same-origin"
+            />
 
-          {liveStatus === 'painting' && (
-            <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-ground/45 backdrop-blur-[2px]">
-              <div className="flex items-center gap-2.5 rounded-full border border-hairline bg-elevated/95 px-4 py-2 shadow-lg">
-                <RefreshCw className="h-3.5 w-3.5 animate-spin text-pandan" />
-                <span className="font-mono text-xs text-ink">
-                  Painting #{scene.paddedId} live in WebGL…
-                </span>
+            {liveStatus === 'recording' && (
+              <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-ground/65 backdrop-blur-[3px]">
+                <div className="flex items-center gap-2.5 rounded-full border border-hairline bg-elevated/95 px-4 py-2.5 shadow-lg">
+                  <RefreshCw className="h-3.5 w-3.5 animate-spin text-pandan" />
+                  <span className="font-mono text-xs text-ink">
+                    Preparing #{scene.paddedId} timelapse…
+                  </span>
+                </div>
               </div>
-            </div>
-          )}
+            )}
 
-          {liveStatus === 'error' && (
-            <div className="absolute inset-0 flex flex-col items-center justify-center bg-ground/92 p-6 text-center backdrop-blur-sm">
-              <p className="font-serif text-xl text-ink">Live canvas unavailable</p>
-              <p className="mt-2 max-w-sm font-mono text-xs text-stone">{liveError}</p>
-              <button
-                type="button"
-                onClick={() => handleSelectView('print')}
-                className="mt-4 rounded-full border border-hairline bg-elevated px-4 py-2 text-xs text-ink hover:border-pandan"
-              >
-                Return to Artwork Print
-              </button>
-            </div>
-          )}
-
-          {liveStatus === 'done' && liveMeta && !zenMode && (
-            <div className="pointer-events-none absolute bottom-3 left-3 rounded-full border border-hairline bg-ground/88 px-3 py-1 font-mono text-[10px] text-stone backdrop-blur-md">
-              Live p5.brush · {(liveMeta.elapsedMs / 1000).toFixed(2)}s · Seed #{liveMeta.seed}
-            </div>
-          )}
+            {liveStatus === 'error' && (
+              <div className="absolute inset-0 flex flex-col items-center justify-center bg-ground/92 p-6 text-center backdrop-blur-sm">
+                <p className="font-serif text-xl text-ink">Live canvas unavailable</p>
+                <p className="mt-2 max-w-sm font-mono text-xs text-stone">{liveError}</p>
+                <button
+                  type="button"
+                  onClick={() => handleSelectView('print')}
+                  className="mt-4 rounded-full border border-hairline bg-elevated px-4 py-2 text-xs text-ink hover:border-pandan"
+                >
+                  Return to Artwork Print
+                </button>
+              </div>
+            )}
+          </div>
         </div>
       );
     }
 
     // Default: Full-Size 1200x1200 Archived Print with Archival Mat & Zoom/Pan
     return (
-      <div
-        className="relative h-full w-full overflow-hidden rounded-lg border border-hairline bg-elevated p-1.5 shadow-2xl sm:p-2.5"
-      >
+      <div className="relative h-full w-full overflow-hidden rounded-lg border border-hairline bg-elevated p-1.5 shadow-2xl sm:p-2.5">
         <div
           className="relative h-full w-full overflow-hidden rounded-[4px] border border-hairline/70"
           style={{ backgroundColor: scene.style.groundColor || c3 }}
@@ -895,7 +1109,7 @@ export function LightboxModal({
       className="fixed inset-0 z-50 flex flex-col bg-ground/[0.97] text-ink backdrop-blur-xl animate-zen-in"
     >
       {/* Whisper-thin Zen Slideshow Progress Bar */}
-      {slideshowActive && zoom === 1 && viewMode !== 'code' && (
+      {slideshowActive && zoom === 1 && viewMode !== 'code' && !(viewMode === 'live' && tlPlaying) && (
         <div className="pointer-events-none fixed inset-x-0 top-0 z-50 h-[2.5px] bg-hairline">
           <div
             key={`${scene.id}-${slideshowActive}`}
@@ -969,20 +1183,6 @@ export function LightboxModal({
                 <span>JS Code</span>
               </button>
             </div>
-
-            {viewMode === 'live' && (
-              <button
-                type="button"
-                onClick={handleRepaint}
-                title="Repaint with a fresh random seed (R)"
-                className="hidden h-8 items-center gap-1.5 rounded-full border border-sambal/45 bg-sambal/12 px-3 text-xs font-medium text-sambal transition-all hover:bg-sambal hover:text-ground sm:inline-flex"
-              >
-                <RefreshCw
-                  className={`h-3.5 w-3.5 ${liveStatus === 'painting' ? 'animate-spin' : ''}`}
-                />
-                <span>Repaint</span>
-              </button>
-            )}
           </div>
 
           {/* Right: Desktop Tools + Always-Visible Close Button */}
@@ -1094,7 +1294,7 @@ export function LightboxModal({
         <div
           onTouchStart={onTouchStart}
           onTouchEnd={onTouchEnd}
-          className="relative flex shrink-0 flex-col items-center justify-center p-3 sm:p-5 lg:min-h-0 lg:flex-1 lg:overflow-hidden lg:p-6"
+          className="relative flex shrink-0 flex-col items-center justify-center p-3 sm:p-5 lg:min-h-0 lg:flex-1 lg:overflow-hidden lg:p-5"
         >
           {/* Desktop Floating Prev Chevron */}
           {!zenMode && scenes.length > 1 && (
@@ -1103,27 +1303,36 @@ export function LightboxModal({
               onClick={goPrev}
               aria-label="Previous scene"
               title="Previous (←)"
-              className="absolute left-5 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-hairline bg-elevated/88 text-ink shadow-md backdrop-blur-md transition-all duration-300 hover:scale-105 hover:border-pandan/45 lg:flex"
+              className="absolute left-4 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-hairline bg-elevated/88 text-ink shadow-md backdrop-blur-md transition-all duration-300 hover:scale-105 hover:border-pandan/45 lg:flex"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
           )}
 
-          {/* Stage Container */}
+          {/* Stage + Timelapse Playback Wrapper */}
           <div
-            className={`transition-all duration-500 ease-zen ${
+            className={`flex flex-col items-center transition-all duration-500 ease-zen ${
               viewMode === 'code'
                 ? zenMode
                   ? 'h-[86vh] w-[min(94vw,1120px)]'
-                  : 'h-[58vh] w-full max-w-[920px] lg:h-[min(82vh,860px)]'
-                : zenMode
-                  ? 'aspect-square h-[min(90vh,92vw)] w-[min(90vh,92vw)]'
-                  : drawerOpen
-                    ? 'aspect-square w-full max-w-[min(92vw,520px)] lg:h-[min(82vh,calc(100vw-480px))] lg:w-auto lg:max-w-none'
-                    : 'aspect-square w-full max-w-[min(92vw,580px)] lg:h-[min(84vh,90vw)] lg:w-auto lg:max-w-none'
+                  : 'h-[58vh] w-full max-w-[920px] lg:h-[min(80vh,860px)]'
+                : viewMode === 'live'
+                  ? zenMode
+                    ? 'w-[min(90vh,92vw)]'
+                    : drawerOpen
+                      ? 'w-full max-w-[min(92vw,520px)] lg:w-[min(71vh,calc(100vw-500px))] lg:max-w-[740px]'
+                      : 'w-full max-w-[min(92vw,580px)] lg:w-[min(73vh,88vw)] lg:max-w-[780px]'
+                  : zenMode
+                    ? 'w-[min(90vh,92vw)]'
+                    : drawerOpen
+                      ? 'w-full max-w-[min(92vw,520px)] lg:w-[min(80vh,calc(100vw-490px))] lg:max-w-[820px]'
+                      : 'w-full max-w-[min(92vw,580px)] lg:w-[min(82vh,90vw)] lg:max-w-[860px]'
             }`}
           >
-            {renderStageBody()}
+            <div className={viewMode === 'code' ? 'h-full w-full' : 'aspect-square w-full'}>
+              {renderStageBody()}
+            </div>
+            {timelapseControlBar}
           </div>
 
           {/* Desktop Floating Next Chevron */}
@@ -1133,7 +1342,7 @@ export function LightboxModal({
               onClick={goNext}
               aria-label="Next scene"
               title="Next (→)"
-              className="absolute right-5 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-hairline bg-elevated/88 text-ink shadow-md backdrop-blur-md transition-all duration-300 hover:scale-105 hover:border-pandan/45 lg:flex"
+              className="absolute right-4 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-hairline bg-elevated/88 text-ink shadow-md backdrop-blur-md transition-all duration-300 hover:scale-105 hover:border-pandan/45 lg:flex"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
@@ -1141,8 +1350,8 @@ export function LightboxModal({
 
           {/* Mobile / Tablet Quick Action + Prev/Next Controls (< 1024px) */}
           {!zenMode && (
-            <div className="mt-3.5 w-full max-w-[min(92vw,580px)] space-y-2.5 lg:hidden">
-              {/* Prev / Index / Next & Live Repaint / Zoom */}
+            <div className="mt-3 w-full max-w-[min(92vw,580px)] space-y-2.5 lg:hidden">
+              {/* Prev / Index / Next & Print Zoom */}
               <div className="flex items-center justify-between gap-2">
                 <button
                   type="button"
@@ -1155,18 +1364,6 @@ export function LightboxModal({
                 </button>
 
                 <div className="flex items-center gap-2">
-                  {viewMode === 'live' && (
-                    <button
-                      type="button"
-                      onClick={handleRepaint}
-                      className="inline-flex h-11 items-center gap-1.5 rounded-full border border-sambal/45 bg-sambal/12 px-3.5 text-xs font-medium text-sambal"
-                    >
-                      <RefreshCw
-                        className={`h-3.5 w-3.5 ${liveStatus === 'painting' ? 'animate-spin' : ''}`}
-                      />
-                      <span>Repaint</span>
-                    </button>
-                  )}
                   {viewMode === 'print' && (
                     <button
                       type="button"

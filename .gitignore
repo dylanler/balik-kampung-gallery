@@ -8,6 +8,11 @@ dist-ssr/
 # Downloaded BrushArena reference corpus (not deployed or committed)
 references/
 
+# Promo intermediate audio/QA files & Python bytecode
+promo/*.wav
+promo/qa_*.jpg
+**/__pycache__/
+
 # Local env & caches
 .env
 .env.local
