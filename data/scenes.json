@@ -1,0 +1,2984 @@
+{
+  "title": "Balik Kampung: 100 Malaysian Memories",
+  "chapters": [
+    {
+      "id": "kopitiam-mornings",
+      "number": 1,
+      "name": "Morning Rituals & Kopitiam",
+      "malaySubtitle": "Pagi di Kopitiam & Warung",
+      "description": "Mist lifting over zinc awnings, porcelain cups clinking on cool marble, the scent of toasted kaya bread, banana-leaf nasi lemak, and bustling dawn markets across Peninsular Malaysia and Borneo."
+    },
+    {
+      "id": "padang-kampung-games",
+      "number": 2,
+      "name": "Padang, Corridor & Kampung Games",
+      "malaySubtitle": "Permainan Padang & Lorong",
+      "description": "Sunburnt cheeks, scraped knees, and boundless childhood invention on dusty cul-de-sacs, cool mosaic porches, and sprawling village fields before the Maghrib call brought everyone home."
+    },
+    {
+      "id": "sekolah-rendah-days",
+      "number": 3,
+      "name": "Sekolah Rendah & Canteen Bells",
+      "malaySubtitle": "Kenangan Sekolah Rendah",
+      "description": "Chalk-whitened Bata shoes, flag eraser battles on scratched wooden desks, the roar of the 10:15 AM canteen rush, and the legendary arrival of the green Milo truck on sports day."
+    },
+    {
+      "id": "kedai-runcit-retro-toys",
+      "number": 4,
+      "name": "Kedai Runcit, 90s Toys & Cybercafes",
+      "malaySubtitle": "Kedai Runcit, Mainan & CC",
+      "description": "Fifty-sen snack hauls, roaring Tamiya Mini 4WD hobby tracks, spinning Beyblades, glowing beige CRT cybercafe screens, and weekend cartoons from Malaysia's analog-to-digital golden age."
+    },
+    {
+      "id": "tropical-skies-monsoon",
+      "number": 5,
+      "name": "Tropical Skies & Monsoon Rain",
+      "malaySubtitle": "Hujan Monsun & Langit Tropika",
+      "description": "Sudden bruised-purple afternoon storms drumming on corrugated zinc roofs, paper boats racing swollen longkangs, fogging smoke down taman lanes, and steaming bowls of Maggi Kari by rain-streaked louvers."
+    },
+    {
+      "id": "pasar-malam-street-flavors",
+      "number": 6,
+      "name": "Pasar Malam & Street Flavors",
+      "malaySubtitle": "Pasar Malam & Rasa Jalanan",
+      "description": "Bare warm bulbs dangling beneath rainbow canvas canopies, smoky charcoal satay, sizzling Ramly burgers, glowing acrylic drink tanks, and the lively neighborhood symphony of Malaysia's beloved street stalls."
+    },
+    {
+      "id": "mamak-nights-supper",
+      "number": 7,
+      "name": "Mamak Nights & Supper Tables",
+      "malaySubtitle": "Malam di Mamak & Lepak",
+      "description": "Malaysia's open-air midnight living room: soaring roti tissue towers, live football roar under bright floodlights, flooded Penang nasi kandar, charcoal claypots, and unhurried 3 AM conversations."
+    },
+    {
+      "id": "journeys-malaysian-landscapes",
+      "number": 8,
+      "name": "Journeys, Highways & Landscapes",
+      "malaySubtitle": "Perjalanan Balik Kampung",
+      "description": "Crimson taillight rivers winding homeward along the PLUS highway, salty breezes on the old Penang ferry, Sarawak wooden river crossings, golden Kedah paddy seas, and cool mountain mist."
+    },
+    {
+      "id": "festive-lights-open-houses",
+      "number": 9,
+      "name": "Festive Lights & Open Houses",
+      "malaySubtitle": "Cahaya Perayaan & Rumah Terbuka",
+      "description": "Flickering pelita along kampung garden paths, leaping red-and-gold lions, Mid-Autumn cellophane lanterns, vibrant Deepavali kolams, Bornean harvest nights, and open-door Malaysian hospitality."
+    },
+    {
+      "id": "quiet-home-coming-back",
+      "number": 10,
+      "name": "Quiet Home & Coming Back",
+      "malaySubtitle": "Pulang ke Pangkuan Rumah",
+      "description": "Seafoam KDK ceiling fans humming over cool terrazzo tiles, spiraling green mosquito coils, grandma's stilt house at Maghrib, firefly-lit rivers, and a warm woven tudung saji waiting on the table."
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "slug": "peeling-nasi-lemak",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 1,
+      "col": 1,
+      "title": "Peeling Open a Nasi Lemak",
+      "localTitle": "Nasi Lemak Bungkus Daun Pisang",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "warm",
+      "memory": "Unlooping the red rubber band and unfolding the warm brown wax paper releases an immediate plume of coconut-pandan steam from the glistening banana leaf inside. Glossy crimson sambal pools beside crispy ikan bilis, roasted peanuts, cool cucumber slices, and half a boiled egg—the first unmistakable taste of a Malaysian morning.",
+      "visualBrief": "Foreground: Centered top-angled hero view of a triangular nasi lemak bungkus half-peeled open like a blooming lotus, crisp brown wax paper outer flaps framing a rich emerald ribbed banana leaf cradling fluffy ivory coconut rice, glossy deep-red sambal, tiny golden anchovies, peanuts, three green cucumber rounds, and a bright yellow-yolked half egg, with a loose red rubber band beside it. Midground: Classic pale grey-veined round marble kopitiam tabletop with a faint coffee ring and a porcelain spoon. Background: Softly blurred sunlit kopitiam floor tiles and warm morning light streaming through louvered shutters. Lighting: Crisp warm morning sunbeam catching the sheen of the sambal and wisps of rising steam. Thumbnail silhouette: Bold triangular-to-starburst peeled green banana leaf and bright red-and-white center popping cleanly against warm cream marble.",
+      "palette": [
+        "#2E6B3E",
+        "#C83228",
+        "#F4EFE1",
+        "#C69C6D",
+        "#F2B830"
+      ],
+      "tags": [
+        "food",
+        "morning",
+        "daun-pisang",
+        "nasi-lemak",
+        "kopitiam"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "pulling-teh-tarik-dawn",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 1,
+      "col": 2,
+      "title": "Pulling Teh Tarik at Dawn",
+      "localTitle": "Teh Tarik Subuh di Warung",
+      "era": "1990s–2000s",
+      "timeOfDay": "dawn",
+      "mood": "warm",
+      "memory": "Before the street fully wakes, the rhythmic splash of boiling black tea and condensed milk arcing between two dented steel mugs cuts through the cool morning mist. Each high, fearless pull crowns the glass with a thick pillow of caramelized foam that warms both palms.",
+      "visualBrief": "Foreground: Two brushed stainless-steel mugs tilted in mid-air at opposite heights, connected by a sweeping, luminous golden-caramel ribbon of pouring teh tarik with fine droplets and creamy foam cresting into the lower mug. Midground: Silhouette of a smiling warung uncle in a cotton pagoda singlet and batik sarong behind a stainless counter stacked with tins of sweetened condensed milk and hanging cloth tea socks. Background: Soft blue-peach dawn sky seen beneath a corrugated zinc roadside awning with misty palm fronds. Lighting: Warm backlit golden-amber steam against cool violet-blue dawn air. Thumbnail silhouette: Dramatic diagonal golden liquid arc bridging two shiny steel vessels across dark dawn contrast.",
+      "palette": [
+        "#D88C42",
+        "#F7E1B5",
+        "#2B3A4E",
+        "#7F95A8",
+        "#8C4A22"
+      ],
+      "tags": [
+        "drinks",
+        "dawn",
+        "teh-tarik",
+        "warung",
+        "morning"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "half-boiled-eggs-kaya-toast",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 1,
+      "col": 3,
+      "title": "Half-Boiled Eggs & Kaya Butter Toast",
+      "localTitle": "Telur Separuh Masak & Roti Bakar",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "cozy",
+      "memory": "Tapping the warm shell against the rim of a floral green-rimmed porcelain saucer, two quivering amber yolks slide out ready for a swirl of dark kicap and a heavy shake of white pepper. Beside them sits charcoal-toasted Hainanese bread layered with cold melting butter slabs and fragrant pandan kaya.",
+      "visualBrief": "Foreground: Iconic white vintage kopitiam saucer decorated with delicate emerald floral motifs holding two glossy translucent half-boiled eggs with glowing orange-gold yolks marbled by ribbons of dark soy sauce and speckled pepper; beside it a diagonally sliced thick square of charcoal-striped roti bakar revealing pale yellow butter and rich emerald-amber kaya oozing out. Midground: Small glass dark-soy dispenser bottle with red cap, tin white-pepper shaker, and a metal spoon resting on veined marble. Background: Warm sunlit kopitiam wall tiles in retro mint and cream with wooden chair backs. Lighting: Soft directional morning window light creating glossy specular highlights on egg yolks and melted butter. Thumbnail silhouette: Twin bright golden yolks inside a green-rimmed white circle paired with crisp triangular golden toast.",
+      "palette": [
+        "#F2A516",
+        "#5D8A52",
+        "#4B2E1E",
+        "#F5F0E4",
+        "#C97D3A"
+      ],
+      "tags": [
+        "food",
+        "breakfast",
+        "kopitiam",
+        "kaya-toast",
+        "eggs"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "morning-pasar-basah",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 1,
+      "col": 4,
+      "title": "The Morning Pasar Basah",
+      "localTitle": "Pasar Basah Pagi",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "bustling",
+      "memory": "Walking behind your mother in rubber slippers over slick wet cement, the morning market hums with bargaining voices, cleavers thudding on wooden blocks, and the sharp briny scent of fresh ikan kembung. Bare tungsten bulbs glow amber over pyramids of dewy kangkung, red chilies, and woven baskets.",
+      "visualBrief": "Foreground: Glistening hosed-down concrete aisle reflecting warm overhead lights, flanked by sloped tiled stall slabs mounded with metallic-silver kembung fish on crushed ice, vivid crimson bird's-eye chilies, and bundles of leafy green kangkung and bok choy. Midground: Strings of fluttering red and pink singlet plastic bags hanging overhead, vintage analog spring weighing scales suspended on chains, and aunties carrying woven plastic market baskets. Background: Deep receding vaulted market roof beams pierced by diagonal shafts of early sunlight and cool mist. Lighting: Warm tungsten pendant bulbs contrasting against cool silvery morning light and wet floor reflections. Thumbnail silhouette: Glowing warm bulb canopy converging down a wet reflective aisle bordered by vivid green produce and silver fish.",
+      "palette": [
+        "#E89F38",
+        "#3B7A4A",
+        "#C9362C",
+        "#4A5C6B",
+        "#D9E2E8"
+      ],
+      "tags": [
+        "market",
+        "morning",
+        "pasar-basah",
+        "community",
+        "sensory"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "roti-man-motorbike",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 1,
+      "col": 5,
+      "title": "Roti Man on His Motorbike",
+      "localTitle": "Pakcik Roti Bermotosikal",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "playful",
+      "memory": "The cheerful twin-note honk of a brass rubber-bulb horn echoing down the housing lane sent children dashing barefoot to the front gate clutching crumpled ringgit notes. Towering behind his motorbike saddle swayed an architectural marvel of cream buns, kaya rolls, sugar-crusted roti, and tins of biscuits.",
+      "visualBrief": "Foreground: Side-three-quarter view of a classic red-and-chrome Honda EX5 moped parked by a painted iron terrace gate, its tall rear steel rack stacked impossibly high with clear plastic bags of golden buns, colorful snack packets, pink-stringed loaves, and hanging crackers, plus a shiny brass squeeze-horn clamped to the handlebar. Midground: Friendly Roti Man in a sun-faded shirt reaching into a glass bun case while a small child in shorts peers eagerly through the gate bars. Background: Sunny Malaysian link-house porch with bougainvillea spilling over a low concrete fence and tropical morning sky. Lighting: Bright crisp 9 AM sunlight casting sharp shadows across warm tarmac. Thumbnail silhouette: Unmistakable towering colorful bread-and-snack mountain balanced atop a nimble moped.",
+      "palette": [
+        "#D14334",
+        "#E8B059",
+        "#4A8AB8",
+        "#E9E3D5",
+        "#3E6B47"
+      ],
+      "tags": [
+        "street-vendor",
+        "roti-man",
+        "taman",
+        "childhood",
+        "morning"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "sarawak-kolo-mee-morning",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 2,
+      "col": 1,
+      "title": "Sarawak Kolo Mee & Kopi Peng",
+      "localTitle": "Mee Kolok Pagi di Kuching",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "warm",
+      "memory": "In a breezy Kuching shophouse smelling of fried shallots and freshly steeped coffee, a steaming porcelain bowl of springy curly kolo mee arrives glazed in savory oil and crowned with ruby-rimmed char siu and chopped spring onions. Paired with an icy glass of kopi peng, it feels like Sarawak's gentlest morning embrace.",
+      "visualBrief": "Foreground: Hand-painted blue-and-white rooster ceramic bowl brimming with finely crimped pale-gold kolo mee noodles glistening with shallot oil, topped with sliced crimson-edged char siu, minced meat, crisp golden shallots, and vivid emerald scallions, paired with a tall ridged glass of swirling brown-and-cream iced kopi peng and red chopsticks. Midground: Vintage wooden kopitiam stall front with hanging glass noodle cabinet and small dish of pickled green chilies. Background: Open louvered timber windows framing tropical Kuching shophouse arches and soft morning river haze. Lighting: Soft warm tropical sunlight streaming sideways across steam curls and condensation beads on the cold glass. Thumbnail silhouette: Iconic rooster bowl overflowing with golden curly noodles and crimson slices beside a tall iced coffee glass.",
+      "palette": [
+        "#E6C26E",
+        "#B83333",
+        "#3D7348",
+        "#6B442A",
+        "#F2EAD8"
+      ],
+      "tags": [
+        "sarawak",
+        "kuching",
+        "food",
+        "kolo-mee",
+        "kopitiam"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "banana-leaf-dosai-coffee",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 2,
+      "col": 2,
+      "title": "Crisp Thosai & Brass Filter Coffee",
+      "localTitle": "Thosai Daun Pisang & Kopi Bru",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "warm",
+      "memory": "Tearing off a lacy, caramelized edge of paper-thin thosai splayed across a shiny banana leaf, you dip it into piping-hot sambar, cool white coconut chutney, and tangy orange tomato chutney. The clink of a gleaming brass davara tumbler pouring frothy South Indian filter coffee seals the morning ritual.",
+      "visualBrief": "Foreground: Fresh emerald banana leaf laid across a stainless-steel tabletop holding a large conical, lacy golden-brown crisp thosai alongside three small steel katori bowls filled with rich ochre sambar, creamy white coconut chutney with mustard seeds, and bright vermilion tomato chutney. Midground: Gleaming hammered brass tumbler-and-davara set crowned with creamy froth beside a folded Tamil/English morning newspaper. Background: Warm ochre restaurant wall featuring brass oil lamp shelf and sunlit open doorway onto a brickfields-style shophouse street. Lighting: Warm golden morning sun glancing off the hammered brass and crisp lacy holes of the thosai. Thumbnail silhouette: Sweeping golden triangular thosai resting on bright green leaf beside three colorful chutney circles and glowing brass cup.",
+      "palette": [
+        "#2E6E3B",
+        "#D99330",
+        "#E35A2B",
+        "#F5EFE0",
+        "#B58124"
+      ],
+      "tags": [
+        "indian-malaysian",
+        "food",
+        "breakfast",
+        "thosai",
+        "morning"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "roadside-kuih-umbrella",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 2,
+      "col": 3,
+      "title": "Kuih-Muih Under a Roadside Umbrella",
+      "localTitle": "Gerai Kuih Pagi Bawah Payung",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "warm",
+      "memory": "On the way to school or work, a makcik's folding table beneath a faded rainbow beach umbrella glows like a jewel box of traditional kuih. Selecting emerald seri muka, pink-and-white striped kuih lapis, flaky karipap, and sugar-filled onde-onde with stainless tongs always felt like choosing tiny edible treasures.",
+      "visualBrief": "Foreground: Plastic-sheeted folding roadside table lined with gleaming aluminum trays packed with distinct colorful Malaysian kuih—emerald-and-white diamond seri muka, layered pink-and-cream kuih lapis, coconut-rolled green onde-onde, golden crimped curry puffs (karipap), and palm-leaf wrapped pulut panggang—with silver tongs resting across a tray. Midground: Huge striped red-yellow-blue-green roadside beach umbrella casting soft colored shade over a friendly makcik in a patterned baju kurung tying a small clear plastic bag. Background: Lush dewy roadside tropical ferns, red laterite verge, and sunlit neighborhood trees. Lighting: Dappled jewel-toned morning light filtering through the colorful canvas umbrella onto glossy kuih surfaces. Thumbnail silhouette: Bright rainbow canopy arching over orderly gleaming trays of emerald, pink, and golden pastries.",
+      "palette": [
+        "#3D8C4F",
+        "#E66789",
+        "#F0B429",
+        "#2F6EA3",
+        "#F4EAD5"
+      ],
+      "tags": [
+        "kuih",
+        "food",
+        "roadside-stall",
+        "morning",
+        "malay-heritage"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "uncle-newspaper-kopi-o",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 2,
+      "col": 4,
+      "title": "Morning Broadsheet & Kopi O Kaw",
+      "localTitle": "Surat Khabar Pagi & Kopi O",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "serene",
+      "memory": "At the corner table of an old town kopitiam, time slows to the gentle turn of newsprint pages and the lazy drone of an overhead ceiling fan. A thick green-floral porcelain cup of steaming black kopi O sits beside gold-rimmed spectacles as golden dust motes dance inside a diagonal sunbeam.",
+      "visualBrief": "Foreground: Close-up quiet composition of a classic thick-walled white-and-jade floral kopitiam coffee cup brimming with glossy pitch-black kopi O kaw with delicate rising steam curls, sitting on its matching saucer beside folded broadsheet newspaper pages and wire-framed reading glasses on cool cream marble. Midground: Vintage bentwood kopitiam chairs tucked around empty tables, antique wall mirror with faded gold Chinese/Malay lettering, and mosaic wall tiles. Background: Tall arched timber-shuttered doorway spilling a radiant golden shaft of morning sun across the shadowed café interior. Lighting: Cinematic chiaroscuro morning sunbeam illuminating floating dust particles and swirling steam against cool jade shadows. Thumbnail silhouette: Luminous diagonal sunbeam slicing across a dark steaming porcelain cup and open newspaper on cool marble.",
+      "palette": [
+        "#241812",
+        "#4E7A62",
+        "#E8C374",
+        "#E6DEC8",
+        "#7A553A"
+      ],
+      "tags": [
+        "kopitiam",
+        "serene",
+        "kopi-o",
+        "morning",
+        "heritage"
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "sabah-sunday-tamu",
+      "chapterId": "kopitiam-mornings",
+      "chapterIndex": 1,
+      "row": 2,
+      "col": 5,
+      "title": "Sunday Morning Tamu in Sabah",
+      "localTitle": "Tamu Pagi di Sabah",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "bustling",
+      "memory": "Waking at sunrise for the weekly Sunday tamu meant cool highland mist, rows of hand-woven wakid baskets, and the sweet perfume of wild tarap and bambangan fruit. Beneath blue tarps and towering palms, distant purple ridges of Mount Kinabalu watched over laughter, hill rice, and Bornean craft.",
+      "visualBrief": "Foreground: Handwoven bamboo mats and rattan wakid baskets brimming with earthy Sabahan produce—spiky green tarap fruit, round brown bambangan, ruby-red hill rice in sacks, fresh ferns, and beaded handicrafts—arranged along a sunlit market ground. Midground: Rows of colorful blue and orange canvas canopies bustling with Kadazandusun and Bajau stallholders wearing woven conical sun hats (sirung). Background: Sweeping misty valley framed by coconut palms rising dramatically toward the unmistakable jagged granite silhouette of Mount Kinabalu glowing in soft pink-gold morning light. Lighting: Crisp cool mountain-morning light with pearlescent mist separating foreground vibrancy from majestic peaks. Thumbnail silhouette: Jagged sunlit mountain crest rising behind colorful woven baskets and market canopies.",
+      "palette": [
+        "#4E6B8A",
+        "#D98E32",
+        "#3E7A48",
+        "#B54A3C",
+        "#F0E2C8"
+      ],
+      "tags": [
+        "sabah",
+        "borneo",
+        "tamu",
+        "kinabalu",
+        "morning",
+        "market"
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "bottle-soccer-slipper-goalposts",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 3,
+      "col": 1,
+      "title": "Plastic Bottle Soccer & Slipper Goalposts",
+      "localTitle": "Bola Botol Plastik & Gol Selipar",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "playful",
+      "memory": "Who needed a leather football or a stadium when a half-crushed 1.5-liter mineral water bottle rattled wildly across hot tarmac and two pairs of rubber selipar Jepun marked the goalposts? Arguments over whether a high shot cleared the invisible crossbar lasted until sunset painted the terrace roofs amber.",
+      "visualBrief": "Foreground: Low dynamic ground-level perspective on sunlit neighborhood asphalt and patchy grass showing a battered, crunched clear plastic water bottle with a blue cap tumbling mid-kick with crisp scuff lines and golden rim-light; immediately behind it sit two iconic white-and-blue rubber Japanese flip-flops (selipar Jepun) planted wide apart as goalposts. Midground: Energetic silhouettes of barefoot and sneakered kids in oversized jerseys chasing the bottle across a Malaysian housing estate lane (lorong) and grassy padang edge. Background: Row of pastel-stucco terrace houses, metal gates, parked Perodua Kancil, and swaying palms backlit by a blazing late-afternoon sun. Lighting: Warm low golden-hour backlight casting long stretched shadows across the road and making the flying plastic bottle sparkle like glass. Thumbnail silhouette: Crisp ground-level blue-and-white slippers framing a glowing crushed bottle in motion against long golden sunset shadows.",
+      "palette": [
+        "#E8943A",
+        "#2C6EA8",
+        "#4D7C46",
+        "#5E5A57",
+        "#FCE2A6"
+      ],
+      "tags": [
+        "games",
+        "childhood",
+        "soccer",
+        "selipar",
+        "padang",
+        "golden-hour"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "playing-batu-seremban",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 3,
+      "col": 2,
+      "title": "Playing Batu Seremban",
+      "localTitle": "Bermain Batu Seremban",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Sitting cross-legged on cool vintage mosaic tiles, five plump hand-sewn batik cloth pouches filled with green beans or rice click softly against your palm in a hypnotizing rhythm. Tossing one high into a shaft of afternoon sunlight while deftly sweeping two, then three, then all four from the floor felt like pure childhood sorcery.",
+      "visualBrief": "Foreground: Intimate angled top-down composition of five handcrafted tetrahedral cloth batu seremban pouches stitched from vibrant mismatched Malaysian batik and floral calico scraps (crimson, indigo, saffron, emerald, magenta)—four resting scattered across vintage turquoise-and-cream checkered mosaic floor tiles, and the fifth suspended mid-air above an outstretched child's hand catching sunlit dust motes. Midground: Folded knees of two friends seated opposite each other in casual cotton shorts and batik skirt, shadows lengthening across the smooth tiled porch. Background: Shaded terrace house verandah grille, potted money plant, and warm afternoon sun streaming across the threshold. Lighting: Warm slanted afternoon sunbeam highlighting fabric weave, hand-stitched seams, and the soaring cloth stone against cool shadowed floor tiles. Thumbnail silhouette: Five bright geometric fabric pyramids—one soaring above a graceful cupped hand—popping over retro turquoise mosaic tiles.",
+      "palette": [
+        "#2E8A8C",
+        "#D64045",
+        "#F0B63A",
+        "#3D4B7A",
+        "#EFE9D8"
+      ],
+      "tags": [
+        "games",
+        "batu-seremban",
+        "traditional",
+        "childhood",
+        "porch"
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "zero-point-rubber-band",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 3,
+      "col": 3,
+      "title": "Zero Point Rubber Band Skipping",
+      "localTitle": "Main Getah Zero Point",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Hours were spent looping hundreds of tan, red, and yellow rubber bands into one stretchy braided rope before meeting on the shaded corridor or grassy lawn. Starting effortlessly at ankle height, the stakes climbed knee, waist, shoulder, ear, and finally 'merdeka' high above outstretched heads.",
+      "visualBrief": "Foreground: A taut, vibrant braided chain of interlocking amber, crimson, and green rubber bands stretching horizontally across the frame at waist height, trembling slightly from impact. Midground: Joyful silhouette of a schoolgirl in a pinafore or t-shirt suspended mid-leap with legs tucked cleanly over the colorful elastic rope, while two friends anchor each end on a concrete porch beside a shady mango tree. Background: Warm stucco terrace house facade with metal security grilles, drying laundry, and bright tropical blue sky with puffy afternoon cumulus clouds. Lighting: Bright sun-drenched tropical afternoon with crisp shadows on the concrete apron below the soaring jumper. Thumbnail silhouette: Mid-air leaping figure framed cleanly above a vivid horizontal braided rubber-band arc.",
+      "palette": [
+        "#D94A38",
+        "#EBB642",
+        "#4C9154",
+        "#6AB0DE",
+        "#F4ECE0"
+      ],
+      "tags": [
+        "games",
+        "zero-point",
+        "rubber-band",
+        "childhood",
+        "afternoon"
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "flicking-guli-red-dirt",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 3,
+      "col": 4,
+      "title": "Flicking Guli in the Red Dirt",
+      "localTitle": "Main Guli di Tanah Merah",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Crouched in the dappled shade beneath a fruiting rambutan tree, every prized glass marble inside your Milo tin felt like a jewel—cat's-eye swirls of cobalt, jade, and milky gold. One sharp knuckle flick sent your shooter skimming across the scratched red-earth ring with a crisp, triumphant glass clack.",
+      "visualBrief": "Foreground: Macro ground-level view of terracotta-red sandy kampung earth etched with a hand-drawn circle holding a cluster of luminous translucent glass guli marbles containing swirling ribbons of turquoise, crimson, yellow, and cobalt; a thumb-and-forefinger hand poised at the left edge preparing to flick a giant 'king' glass marble with sparkling internal caustics. Midground: A weathered vintage green tin can resting nearby filled with spare marbles and a pair of dusty rubber slippers. Background: Low mossy roots of a rambutan tree, fallen red feathery fruit skins, and golden sunlight dappling the village yard. Lighting: Dappled afternoon sunlight piercing leaves to ignite jewel-like refractions inside each glass sphere. Thumbnail silhouette: Luminous jewel-toned glass spheres glowing inside a dusty circle on warm terracotta earth.",
+      "palette": [
+        "#B85A3A",
+        "#268BA8",
+        "#E6B83C",
+        "#2E7D5B",
+        "#F2E3C9"
+      ],
+      "tags": [
+        "games",
+        "guli",
+        "marbles",
+        "kampung",
+        "childhood"
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "galah-panjang-golden-hour",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 3,
+      "col": 5,
+      "title": "Galah Panjang at Golden Hour",
+      "localTitle": "Galah Panjang Waktu Petang",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "playful",
+      "memory": "On a chalk-lined court drawn across the kampung compound, feet drummed wildly as runners feinted left and bolted right past guards patrolling every line with wide-flung arms. Cheers echoed through the golden evening breeze until one last breathless sprint crossed the finish line untouched.",
+      "visualBrief": "Foreground: Crisp white chalk grid lines receding in dramatic perspective across warm dusk-lit cement/packed earth, scattered with long golden shadows. Midground: Dynamic silhouetted kids in motion—two defenders straddling horizontal chalk lines with arms outstretched like wings while an agile runner leans sharply to dart through a narrow gap. Background: Timber kampung rooftops, swaying coconut palms, and a huge glowing amber-apricot sun dipping toward distant hazy hills. Lighting: Radiant rim-lit golden hour casting heroic long violet-brown shadows across the chalk court. Thumbnail silhouette: Bold white geometric court grid crisscrossed by dynamic outstretched silhouettes against blazing sunset orange.",
+      "palette": [
+        "#F29938",
+        "#D95638",
+        "#4A3248",
+        "#F7E7C4",
+        "#6E8547"
+      ],
+      "tags": [
+        "games",
+        "galah-panjang",
+        "traditional",
+        "golden-hour",
+        "kampung"
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "afternoon-congkak-porch",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 4,
+      "col": 1,
+      "title": "Afternoon Congkak on the Wooden Porch",
+      "localTitle": "Bermain Congkak di Beranda",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "serene",
+      "memory": "While the midday heat hummed lazily outside, cool breezes drifted across the timber verandah where an heirloom teak congkak board lay over a woven mengkuang mat. Counting rapid clicks of crimson saga seeds and polished cowrie shells into fourteen carved hollows brought generations together in quiet glee.",
+      "visualBrief": "Foreground: Graceful boat-shaped dark carved mahogany congkak board angled across a golden-tan diamond-woven mengkuang pandanus mat, its fourteen round hollows and twin end 'rumah' bowls overflowing with glossy crimson saga seeds, cream cowrie shells, and smooth pebbles; two graceful hands dropping seeds sequentially. Midground: Polished wooden verandah floorboards, a brass tray with two glasses of iced sirap rose, and carved wooden porch railings. Background: Lush sunlit tropical hibiscus and banana fronds framing soft kampung greenery beyond the open porch. Lighting: Warm indirect tropical afternoon light reflecting softly off polished wood grain and gleaming red seeds. Thumbnail silhouette: Classic symmetrical boat-shaped dark wood board punctuated by jewel-bright red seeds over woven tan matting.",
+      "palette": [
+        "#5E3622",
+        "#C92E2E",
+        "#D6B785",
+        "#437544",
+        "#F2E9D5"
+      ],
+      "tags": [
+        "games",
+        "congkak",
+        "traditional",
+        "kampung",
+        "serene"
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "wau-bulan-padi-fields",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 4,
+      "col": 2,
+      "title": "Wau Bulan Soaring Over Padi Fields",
+      "localTitle": "Wau Bulan di Bendang",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "serene",
+      "memory": "After the rice harvest, east-coast winds carried the unmistakable deep humming drone of a traditional wau bulan high above golden stubble fields. Holding the taut bamboo-spooled string, you craned your neck to watch its ornate crescent tail and floral paper wings dance across towering white clouds.",
+      "visualBrief": "Foreground: Dramatic hero silhouette and intricate cutout detail of a traditional Kelantanese Wau Bulan moon-kite soaring diagonally across the upper sky—featuring sweeping symmetrical wings and iconic crescent-moon lower tail adorned in crimson, gold, cobalt, and emerald floral paper motifs, trailing a taut fine string down to the lower corner. Midground: Towering sunlit cumulus clouds drifting across a vivid cerulean tropical sky. Background: Low horizon of expansive bright emerald-and-gold paddy fields dotted with tiny wooden pondok huts, slender coconut palms, and small figures watching from below. Lighting: Crisp breezy coastal afternoon sunlight glowing semi-translucently through the thin colored tissue paper of the kite. Thumbnail silhouette: Unmistakable ornate curved crescent-tail Wau Bulan floating boldly against brilliant blue sky and white clouds.",
+      "palette": [
+        "#2E7CC2",
+        "#D93832",
+        "#F2BE32",
+        "#4B8E44",
+        "#F5F2EA"
+      ],
+      "tags": [
+        "kelantan",
+        "wau-bulan",
+        "heritage",
+        "games",
+        "padi-fields"
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "teng-teng-chalk-hopscotch",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 4,
+      "col": 3,
+      "title": "Teng-Teng Chalk Hopscotch",
+      "localTitle": "Main Teng-Teng di Kaki Lima",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Armed with a nub of stolen classroom chalk and a smooth broken floor-tile shard called a gundu, any shady housing lane turned into a kingdom of numbered boxes. Hopping carefully on one foot without touching a single chalk line felt like balancing on a tightrope above lava.",
+      "visualBrief": "Foreground: Overhead-angled view of a hand-drawn chalk Teng-Teng (hopscotch) grid of crisp numbered squares and a rounded 'rumah' crown sketched in pastel white, pink, and yellow chalk across weathered grey-ochre concrete, with a small flat blue-patterned ceramic tile shard (gundu) resting inside square 7 and two dusty white chalk stubs beside it. Midground: A child's canvas sneaker mid-hop landing squarely inside box 4, casting a crisp sunlit shadow. Background: Low mosaic garden wall overflowing with vivid magenta bougainvillea blossoms and warm afternoon shade along a Malaysian terrace lane. Lighting: Warm slanted afternoon sun throwing dappled leaf patterns over chalk-dusted concrete. Thumbnail silhouette: Clean pastel chalk numbered grid and hopping foot accented by magenta flowers on warm concrete.",
+      "palette": [
+        "#7E8287",
+        "#F2EFE9",
+        "#E87A90",
+        "#F0C84B",
+        "#4B8350"
+      ],
+      "tags": [
+        "games",
+        "teng-teng",
+        "hopscotch",
+        "taman",
+        "childhood"
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "baling-selipar-pyramid",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 4,
+      "col": 4,
+      "title": "Baling Selipar Pyramid",
+      "localTitle": "Main Baling Selipar",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "playful",
+      "memory": "Three foam rubber slippers carefully leaned together into an upright pyramid stood at the center of pure neighborhood chaos. The instant a spinning throw knocked them tumbling, everybody bolted shrieking across the cul-de-sac—dodging flying slippers while desperately trying to rebuild the tower.",
+      "visualBrief": "Foreground: Dramatic close-up action shot of three classic colorful Malaysian foam flip-flops (green, blue, red) balanced upright into a precarious triangular pyramid on sun-baked tarmac, just as a fourth spinning white-and-blue rubber slipper hurtles through the air inches from shattering the stack, complete with subtle motion arcs. Midground: Blurred silhouettes of laughing children scattering in every direction across a residential cul-de-sac lined with chain-link fences and potted calamansi trees. Background: Warm cream terrace houses glowing in golden late-afternoon sunlight beneath powerlines and tropical palms. Lighting: Crisp low golden sunlight accentuating rubber textures, dust specks, and airborne motion. Thumbnail silhouette: Upright colorful slipper pyramid targeted by a flying mid-air slipper against warm golden asphalt.",
+      "palette": [
+        "#E6943C",
+        "#2C75B0",
+        "#D1463E",
+        "#4D8A54",
+        "#6B645E"
+      ],
+      "tags": [
+        "games",
+        "baling-selipar",
+        "childhood",
+        "taman",
+        "golden-hour"
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "catching-ikan-laga-stream",
+      "chapterId": "padang-kampung-games",
+      "chapterIndex": 2,
+      "row": 4,
+      "col": 5,
+      "title": "Catching Ikan Laga in the Kampung Stream",
+      "localTitle": "Tangkap Ikan Laga di Parit Kampung",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "serene",
+      "memory": "Wading knee-deep into a cool, leaf-dappled kampung stream behind the rubber estate, you scanned the still roots of wild ferns for the flash of a tiny wild fighting fish. Lifting your clear recycled Nescafé jar toward the sun revealed shimmering turquoise and crimson fins flaring proudly inside.",
+      "visualBrief": "Foreground: Two sun-tanned child's hands holding up a clear glass jar filled with sunlit stream water and a sprig of green aquatic weed, framing a vivid jewel-like wild Malaysian fighting fish (ikan laga) with flowing iridescent cobalt-blue and ruby-red fins flaring cleanly in the center. Midground: Shallow amber-clear jungle stream rippling over smooth pebbles and dangling fern fronds, with a makeshift bamboo-ringed mesh net resting on the mossy bank. Background: Lush emerald kampung undergrowth, towering bamboo stalks, and sparkling golden sunbeams filtering down through tropical canopy leaves. Lighting: Backlit emerald-and-gold forest sunlight turning the water jar into a glowing lantern around the iridescent fish. Thumbnail silhouette: Radiant sunlit glass jar held aloft containing a vivid blue-and-crimson fish over lush jungle green.",
+      "palette": [
+        "#2E6E46",
+        "#1C76B8",
+        "#C92E42",
+        "#C9A84C",
+        "#DCECF0"
+      ],
+      "tags": [
+        "kampung",
+        "nature",
+        "ikan-laga",
+        "childhood",
+        "stream"
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "milo-truck-sports-day",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 5,
+      "col": 1,
+      "title": "The Green Milo Truck at Sports Day",
+      "localTitle": "Lori Milo Hari Sukan Sekolah",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "festive",
+      "memory": "No kitchen recipe on earth could ever replicate the icy, impossibly thick chocolate magic poured straight from the silver tap of a parked green Milo van. Sweaty from the 100-meter sprint in colored house shirts, queuing twice for those tiny green-and-white paper cups was the true trophy of Hari Sukan.",
+      "visualBrief": "Foreground: Iconic glossy forest-green Malaysian beverage truck side hatch swung open like an awning, chrome dispensers pouring dark creamy icy chocolate into neat rows of tiny green-and-white paper cups on a stainless counter as eager hands reach up. Midground: Joyful queue of primary school kids wearing bright red, blue, yellow, and green Rumah Sukan t-shirts standing on lush sunlit grass beside a painted white track line. Background: Sun-drenched sekolah kebangsaan field lined with fluttering triangular colored house pennants, shaded canopy tents, and cream-walled two-story classroom blocks under towering clouds. Lighting: Bright exuberant Malaysian morning sunshine bouncing off gleaming green truck paint and crisp white tent roofs. Thumbnail silhouette: Unmistakable vibrant green truck hatch pouring chocolate into tiny paper cups framed by colorful sports-day flags.",
+      "palette": [
+        "#1E6B38",
+        "#F2E9D5",
+        "#5C351E",
+        "#E6B428",
+        "#347BC4"
+      ],
+      "tags": [
+        "school",
+        "milo-van",
+        "sports-day",
+        "childhood",
+        "iconic"
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "chalking-white-school-shoes",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 5,
+      "col": 2,
+      "title": "Chalking White School Shoes on Sunday Night",
+      "localTitle": "Kapur Kasut Sekolah Malam Ahad",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "Every Sunday evening smelled sharply of wet canvas and sweet chalk paste as muddy school shoes were scrubbed clean and painted blinding white for Monday's inspection. Left leaning upright against the warm porch wall to dry overnight, you silently prayed no midnight rain would blow in.",
+      "visualBrief": "Foreground: Pair of classic Malaysian white canvas low-top school shoes (Bata style) with crisp freshly chalked toe caps resting upright on old newspaper sheets beside a bright blue-labeled bottle of liquid white shoe cleaner with sponge applicator, a solid white chalk block, and faint dusty white smears. Midground: Weathered cement terrace porch apron next to a green garden hose and damp concrete drain edge. Background: Warm amber glow spilling out from an open house screen door into the humid dark-blue Sunday night porch. Lighting: Intimate warm porch bulb glow illuminating the stark chalk-white canvas shoes against cool night shadows. Thumbnail silhouette: Bright chalk-white pair of tilted canvas shoes glowing beside a vivid blue chalk bottle on spread newspaper.",
+      "palette": [
+        "#F7F6F2",
+        "#2668B2",
+        "#E6A94C",
+        "#2C384A",
+        "#8F8578"
+      ],
+      "tags": [
+        "school",
+        "kapur-kasut",
+        "sunday-night",
+        "childhood",
+        "domestic"
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "lawan-pemadam-eraser-battle",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 5,
+      "col": 3,
+      "title": "Lawan Pemadam Flag Eraser Battles",
+      "localTitle": "Lawan Pemadam Bendera",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Flag erasers were never actually meant to erase pencil mistakes—they were prized gladiators of recess and relief periods. One deft thumb press launched Malaysia or Brazil flipping through the air to pin your rival's eraser flat on the graffiti-carved wooden school desk.",
+      "visualBrief": "Foreground: Macro close-up across a scratched honey-brown wooden classroom desk dusted with tiny grey eraser shavings: colorful miniature rectangular rubber erasers printed with vivid country flags (Jalur Gemilang, Brazil, Japan, England) facing off, with the Malaysian flag eraser caught mid-flip arching cleanly above a rival eraser, flanked by a striped yellow-black 2B pencil and blue exercise book corner. Midground: Rows of pale blue wooden chairs and green chalkboard dimly visible across the sunlit classroom. Background: Open glass louvered classroom windows revealing lush tropical schoolyard greenery outside. Lighting: Bright warm classroom window light catching rubber edges, wood scratches, and airborne eraser dust. Thumbnail silhouette: Colorful flying flag eraser mid-somersault over rival flag erasers on a warm wooden desk.",
+      "palette": [
+        "#B8824A",
+        "#CC2E36",
+        "#23549E",
+        "#F0C330",
+        "#EAE4D3"
+      ],
+      "tags": [
+        "school",
+        "pemadam",
+        "games",
+        "classroom",
+        "90s"
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "magnetic-pencil-case",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 5,
+      "col": 4,
+      "title": "The Swiss-Army Magnetic Pencil Case",
+      "localTitle": "Kotak Pensel Magnet Berbutang",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "playful",
+      "memory": "Nothing commanded greater primary-school prestige than snapping open a double-sided magnetic pencil case armed with pop-out sharpeners, hidden eraser drawers, and a tiny built-in magnifying glass. Inside nestled shiny glittery gel pens, scented strawberry erasers, and a carefully colored class timetable.",
+      "visualBrief": "Foreground: Crisp three-quarter tabletop hero view of an iconic retro 1990s glossy cobalt-blue and coral-pink multi-compartment magnetic plastic pencil case opened wide on a squared mathematics exercise book—buttons popped up revealing a built-in side pencil sharpener, flip-up magnifying lens, neatly lined rainbow glitter gel pens, a bright pink scented fruit eraser, plastic ruler, and miniature paper class schedule tucked inside the lid. Midground: Wooden school desk surface with a corner of a Bahasa Melayu textbook. Background: Soft sunlit classroom bokeh in pale cream and chalkboard green. Lighting: Crisp bright morning daylight highlighting glossy molded plastic sheen and shimmering metallic ink tubes. Thumbnail silhouette: Iconic colorful gadget-filled open pencil case brimming with rainbow pens and pop-up buttons.",
+      "palette": [
+        "#2E6EC2",
+        "#E85D78",
+        "#F4C438",
+        "#3EA67E",
+        "#F5F1E6"
+      ],
+      "tags": [
+        "school",
+        "stationery",
+        "90s",
+        "pencil-case",
+        "childhood"
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "recess-school-canteen",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 5,
+      "col": 5,
+      "title": "Recess Rush at the School Canteen",
+      "localTitle": "Waktu Rehat di Kantin Sekolah",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "bustling",
+      "memory": "The second the electric recess bell shrilled at 10:15 AM, corridors thundered with white sneakers racing to beat the canteen queue. Gripping warm fifty-sen coins, you claimed a plastic bowl of mee goreng, two fishball skewers, and a cold bag of ruby-red air sirap ikat tepi swinging from your pinky.",
+      "visualBrief": "Foreground: Long tiled Malaysian school canteen table holding a bright pink-red plastic bag of iced air sirap tied cleanly at one corner with a red rubber band and green straw, a small melamine plate of dark fried mee with fishcake, a skewer of golden fishballs, and shiny silver 20-sen and 50-sen coins. Midground: Stainless-steel canteen counter behind metal grilles with makcik ladling noodles while energetic kids in crisp white uniforms crowd happily along tiled benches. Background: Open sunlit school canteen pillars painted cream and maroon overlooking a tropical rain tree and green field. Lighting: Bright overhead tropical morning daylight mixing with cool shady concrete eaves. Thumbnail silhouette: Iconic glowing ruby-red tied plastic drink bag with straw beside a plate of noodles and silver coins.",
+      "palette": [
+        "#E03A5C",
+        "#F2C64B",
+        "#D98338",
+        "#E8E4DA",
+        "#3C6E4E"
+      ],
+      "tags": [
+        "school",
+        "canteen",
+        "recess",
+        "air-sirap",
+        "food"
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "morning-perhimpunan-flag",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 6,
+      "col": 1,
+      "title": "Morning Perhimpunan & Jalur Gemilang",
+      "localTitle": "Perhimpunan Pagi & Negaraku",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "serene",
+      "memory": "Standing straight in neat class rows under the warming 7:30 AM sun, hundreds of voices swelled together into Negaraku as the Jalur Gemilang climbed slowly up the white flagpole. Every starched collar, tucked tie, and braided ribbon shared a quiet early-morning pride before lessons began.",
+      "visualBrief": "Foreground: Neat receding rows of Malaysian primary schoolchildren seen from slightly behind—crisp white baju kurung with turquoise kain, navy-blue pinafores, and white shirts with school badges—standing attentively on a painted assembly square. Midground: Tall gleaming white flagpole rising centrally as the red-and-white striped Jalur Gemilang with golden crescent and 14-point star unfurls vibrantly against a morning breeze beside a shaded wooden podium. Background: Classic symmetrical cream-and-terracotta Malaysian school building with open corridors, hibiscus hedges, and luminous soft blue dawn-morning sky streaked with warm golden clouds. Lighting: Crisp low golden morning sun casting long diagonal lines across tidy uniform rows and backlighting the waving flag. Thumbnail silhouette: Radiant Jalur Gemilang soaring high above orderly white-and-navy school assembly rows.",
+      "palette": [
+        "#1E4A8C",
+        "#D63232",
+        "#F4C22C",
+        "#F5F4EF",
+        "#6AA9D9"
+      ],
+      "tags": [
+        "school",
+        "perhimpunan",
+        "jalur-gemilang",
+        "patriotic",
+        "morning"
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "wrapping-school-textbooks",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 6,
+      "col": 2,
+      "title": "Wrapping Textbooks in Clear Plastic",
+      "localTitle": "Balut Buku Teks Awal Tahun",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "The crisp rustle of transparent plastic wrap and the earthy scent of brand-new Buku Teks signaled that December holidays were ending. Sitting cross-legged on the living room floor with your parents, trimming corners carefully with scissors and sticking neatly printed name labels made a fresh school year feel hopeful.",
+      "visualBrief": "Foreground: Overhead cozy view of a living room floor mat scattered with glossy colorful Malaysian school textbooks and striped brown-cover exercise books (Buku Latihan), a partially unrolled tube of clear shiny plastic book-wrapper catching reflections, silver scissors, a roll of cellophane tape, and handwritten white adhesive name labels reading 'Nama / Tahun / Subjek'. Midground: Two pairs of hands—a parent's and a child's—smoothing crisp triangular plastic folds neatly around a bright textbook cover. Background: Warm yellow lamplight illuminating a wooden coffee table leg and tiled Malaysian living room floor. Lighting: Soft warm indoor ceiling glow creating crisp glossy highlights along the clear plastic sheets and sharp creases. Thumbnail silhouette: Tidy stacked colorful textbooks framed by a glossy diagonal roll of clear wrap, scissors, and name stickers.",
+      "palette": [
+        "#D89B4E",
+        "#3B77B5",
+        "#D65042",
+        "#F4EFE2",
+        "#527D5C"
+      ],
+      "tags": [
+        "school",
+        "textbooks",
+        "family",
+        "cozy",
+        "childhood"
+      ]
+    },
+    {
+      "id": 28,
+      "slug": "orange-bas-sekolah",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 6,
+      "col": 3,
+      "title": "Squeezing Into the Orange Bas Sekolah",
+      "localTitle": "Naik Bas Sekolah Oren",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "warm",
+      "memory": "Clambering up the steep metal step into the rattling amber-orange school van after the final bell meant squeezing five to a bench with bulky bags on your lap. Wind whipped through wide-open sliding windows as Uncle navigated sleepy taman lanes, shouting out each kid's stop while cassettes hummed up front.",
+      "visualBrief": "Foreground: Iconic boxy Malaysian amber-orange bas sekolah (school bus/van) painted with bold black 'BAS SEKOLAH' lettering along its flank, cruising down a sunlit tree-lined residential road with wide-open louvered windows revealing grinning uniformed kids waving and resting elbows on sills. Midground: Lush roadside rain trees arching over warm asphalt, pastel link houses with shaded porches, and dappled afternoon leaf shadows dancing across the bus hood. Background: Soft humid tropical sky with sunlit clouds and distant neighborhood hill ridge. Lighting: Warm bright afternoon sunlight bouncing off weathered amber paint and chrome bumper details. Thumbnail silhouette: Unmistakable bright amber-orange rectangular school bus filled with sunlit windows rolling under green arched trees.",
+      "palette": [
+        "#E88A24",
+        "#2B323B",
+        "#4C8547",
+        "#7DBAE0",
+        "#F4EAD6"
+      ],
+      "tags": [
+        "school",
+        "bas-sekolah",
+        "transport",
+        "taman",
+        "childhood"
+      ]
+    },
+    {
+      "id": 29,
+      "slug": "year-end-biodata-book",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 6,
+      "col": 4,
+      "title": "Passing Around the Year-End Biodata Book",
+      "localTitle": "Buku Biodata Akhir Tahun",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "bittersweet",
+      "memory": "Once final exams ended in November, classrooms turned noisy and tender as pastel spiral biodata books circulated from desk to desk. Friends carefully wrote their home landline numbers, favorite songs, ambitions, and shy parting wishes in scented purple and turquoise gel pens—our analog promise never to forget each other.",
+      "visualBrief": "Foreground: Open pastel-pink and lavender spiral-bound biodata notebook resting on a wooden school desk, lined pages playfully decorated with hand-drawn doodle hearts, shiny foil star stickers, and neat colorful gel-pen fields ('Nama', 'Hobi', 'Cita-cita', 'No. Tel', 'Ucapan'); a turquoise and metallic-pink gel pen resting diagonally across the crease beside folded paper origami stars in a tiny glass jar. Midground: Sunlit empty rows of desks after exams, soft breeze stirring a classroom curtain. Background: Warm November afternoon light glowing golden through open glass louver windows onto a distant school field. Lighting: Soft nostalgic golden afternoon light casting gentle shadows across inked pages and sparkling stickers. Thumbnail silhouette: Open pastel illustrated notebook framed by colorful gel pens and glowing star stickers on warm wood.",
+      "palette": [
+        "#E89BB2",
+        "#7AB8CC",
+        "#F4CF58",
+        "#B58756",
+        "#FAF5EA"
+      ],
+      "tags": [
+        "school",
+        "biodata",
+        "friendship",
+        "90s",
+        "bittersweet"
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "susu-kotak-school-milk",
+      "chapterId": "sekolah-rendah-days",
+      "chapterIndex": 3,
+      "row": 6,
+      "col": 5,
+      "title": "Stomping Empty Susu Kotak Cartons",
+      "localTitle": "Susu Kotak Program Sekolah",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "playful",
+      "memory": "Half the thrill of Program Susu Sekolah was sipping the sweet chilled UHT milk through its miniature bent white straw; the other half was blowing the empty rectangular carton taut like a balloon. One coordinated sneaker stomp down the echoing corridor produced a thunderous 'POP!' that sent prefects sprinting.",
+      "visualBrief": "Foreground: Crisp close-up along a sunlit school corridor ledge showing a neat cluster of iconic white-and-cobalt-blue rectangular UHT school milk cartons with tiny tucked clear-wrapped bendy straws, plus one inflated empty carton resting on the smooth concrete corridor floor directly beneath a poised white canvas Bata school shoe ready to stomp. Midground: Receding painted school corridor lined with classroom doors, pastel noticeboards, and wooden louvered windows. Background: Bright sunlit courtyard garden framed by square concrete columns. Lighting: Crisp bright morning corridor light casting neat geometric shadows from pillars and milk cartons. Thumbnail silhouette: Iconic blue-and-white rectangular milk cartons paired with a poised white sneaker over an inflated box.",
+      "palette": [
+        "#2462AD",
+        "#F7F6F0",
+        "#D9A441",
+        "#5E8A58",
+        "#7A8794"
+      ],
+      "tags": [
+        "school",
+        "susu-kotak",
+        "playful",
+        "childhood",
+        "corridor"
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "racing-tamiya-retro-shop",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 7,
+      "col": 1,
+      "title": "Racing Tamiya Mini 4WD in Retro Shops",
+      "localTitle": "Lumba Kereta Tamiya di Kedai Mainan",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "bustling",
+      "memory": "Saving pocket money all month for a Hyper-Dash motor, gold aluminum rollers, and fresh AA batteries led straight to the crowded retro hobby shop at the neighborhood mall or shophouse. When the plastic cars snapped into the banked 3-lane track, their high-pitched electric whine and glowing streaks felt faster than Formula One.",
+      "visualBrief": "Foreground: Dynamic sweeping banked curve of a classic light-grey three-lane plastic Tamiya Mini 4WD race track featuring sleek customized 90s racing cars (iconic white-blue-red Magnum Saber and yellow-black Dash Emperor silhouettes with glowing metallic guide rollers and spoiler fins) streaking around the bend with crisp electric motion trails and tiny sparks. Midground: Lean-in silhouettes of excited kids gripping screwdrivers, spare AA batteries, and plastic toolboxes beside the track barrier. Background: Crowded warm-lit retro Malaysian hobby shop wall stacked floor-to-ceiling with colorful illustrated Mini 4WD model boxes, hanging blister packs of motors and gear sets, and buzzing fluorescent tube lighting. Lighting: Vivid warm-cool fluorescent shop lighting glinting off glossy car decals, brass rollers, and smooth grey track rails. Thumbnail silhouette: Sweeping banked grey race-track loop with bright red-blue-yellow mini racers streaking past colorful stacked toy-shop shelves.",
+      "palette": [
+        "#1E68C8",
+        "#E33238",
+        "#F4C430",
+        "#C5CBD4",
+        "#2B3242"
+      ],
+      "tags": [
+        "toys",
+        "tamiya",
+        "90s",
+        "hobby-shop",
+        "racing",
+        "childhood"
+      ]
+    },
+    {
+      "id": 32,
+      "slug": "kedai-runcit-snack-haul",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 7,
+      "col": 2,
+      "title": "50-Sen Haul at the Kedai Runcit",
+      "localTitle": "Jajan 50 Sen di Kedai Runcit",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Stepping into the cool dim sundry shop smelled of gunny-sack rice, dried salted fish, and pure childhood paradise hanging in colorful strips by the counter. Fifty sen bought orange-fingered Super Ring, pastel-topped Ice Gems biscuits from giant glass jars, Haw Flakes coin rolls, and crispy Mamee Monster.",
+      "visualBrief": "Foreground: Crowded wooden kedai runcit counter overflowing with unmistakable Malaysian retro snacks—vibrant orange-and-purple cheese ring packets, tall red-lidded glass biscuit jars brimming with tiny round biscuits crowned with pink, yellow, green, and white icing swirls (Ice Gems), bright red cylindrical rolls of Haw Flakes, blue-and-white wrapped milky candies, and golden chocolate wafer packs beside loose brass-and-silver Malaysian coins. Midground: Hanging plastic strips of colorful snack bags and old metal tin displays framing an uncle's smiling face behind a hanging wire-basket cash pulley. Background: Warm cluttered wooden sundry shop shelves packed with Milo tins, condensed milk cans, and soy sauce bottles in cozy dim shade. Lighting: Warm afternoon daylight entering from the front five-foot way illuminating glossy foil packets and jewel-colored glass biscuit jars. Thumbnail silhouette: Iconic red-lidded glass biscuit jars and vivid orange-blue-red retro snack packets crammed on a warm shop counter.",
+      "palette": [
+        "#F07D24",
+        "#D93842",
+        "#67B882",
+        "#3C72B8",
+        "#F4E5C8"
+      ],
+      "tags": [
+        "kedai-runcit",
+        "snacks",
+        "90s",
+        "childhood",
+        "food"
+      ]
+    },
+    {
+      "id": 33,
+      "slug": "aiskrim-malaysia-tubes",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 7,
+      "col": 3,
+      "title": "Aiskrim Malaysia Frozen Tubes",
+      "localTitle": "Aiskrim Malaysia 20 Sen",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Walking home from afternoon religious school under blazing equatorial sun, nothing beat knocking on the neighbor makcik's wooden screen door for twenty-sen Aiskrim Malaysia. Reaching into the frosty chest freezer revealed knotted slender tubes of icy pink bandung, tangy amber asam boi, creamy corn, and rich Milo.",
+      "visualBrief": "Foreground: Close-up overhead angle looking into an open frosty white chest freezer lined with crystalline ice vapor and neat bundles of slender knotted transparent plastic tubes frozen solid in vivid tropical stripes—rose-pink sirap bandung, amber-gold with dark preserved plum (asam boi), deep cocoa Milo, bright sweetcorn yellow, and cool emerald pandan—one frosty pink tube lifted in hand. Midground: Crisp cool mist curling gently over the steel freezer rim onto warm wooden kitchen tiles. Background: Warm afternoon sunlight glinting through a doorway screen behind the freezer. Lighting: Crisp cool icy highlight against warm humid tropical afternoon air, sparkling frost crystals along every frozen tube. Thumbnail silhouette: Radiant fan of rainbow pastel frozen knotted plastic tubes rising out of frosty white vapor.",
+      "palette": [
+        "#EE6D92",
+        "#F2C646",
+        "#D98A36",
+        "#66402B",
+        "#D8EEF5"
+      ],
+      "tags": [
+        "snacks",
+        "aiskrim-malaysia",
+        "childhood",
+        "afternoon",
+        "kampung"
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "beyblade-plastic-stadium",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 7,
+      "col": 4,
+      "title": "Beyblade Battles in the Plastic Stadium",
+      "localTitle": "Lawan Beyblade di Beranda",
+      "era": "Early 2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "'Three, two, one—Let it rip!' Pulling the jagged plastic ripcord sent heavy metal weight-disk tops clashing violently across the scratched blue dish stadium on the living room tiles. When sparks flew off the attack rings and one opponent flew clean into the knockout pocket, the whole porch erupted.",
+      "visualBrief": "Foreground: Centered top-three-quarter view of a classic glossy cobalt-blue octagonal plastic spinning-top stadium (beystadium) with corner knockout pockets sitting on pale mosaic porch tiles; inside, two fiercely spinning red-and-blue mechanical tops with metallic weight rings collide at high velocity, throwing crisp circular motion blurs and miniature golden clash sparks. Midground: Two jagged plastic ripcord launchers dropped beside the stadium edge and crouched kids' sneakers framing the arena. Background: Warm afternoon sunlight falling across a Malaysian terrace porch floor and front gate bars. Lighting: Bright slanted afternoon sunlight reflecting brightly off curved blue stadium plastic and metallic clash sparks. Thumbnail silhouette: Bright blue dish arena with two glowing spinning motion rings colliding in bright sparks.",
+      "palette": [
+        "#256BC4",
+        "#E6393E",
+        "#F5CA38",
+        "#C8D1DC",
+        "#2B3648"
+      ],
+      "tags": [
+        "toys",
+        "beyblade",
+        "2000s",
+        "games",
+        "childhood"
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "cybercafe-lan-night",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 7,
+      "col": 5,
+      "title": "Smoky Cybercafe LAN Night",
+      "localTitle": "Malam LAN di Cybercafe (CC)",
+      "era": "Early 2000s",
+      "timeOfDay": "night",
+      "mood": "bustling",
+      "memory": "Paying RM2 an hour at the dimly lit upstairs shophouse cybercafe meant roaring Counter-Strike callouts, frantic Dota clicks, and bulky padded headsets leaking early-2000s rock ballads. The air smelled faintly of warm CRT electronics, stale air-cond, and a piping-hot cup of instant noodles balanced beside a clicking ball mouse.",
+      "visualBrief": "Foreground: Perspective receding down a tight row of partitioned wood-laminate cubicles packed with chunky cream-beige CRT monitors glowing vibrant cyan, amber desert tones, and emerald RPG palettes; mechanical beige keyboards, corded ball mice, coiled black headsets, and a steaming paper cup of instant curry noodles with plastic fork sitting on the foreground desk. Midground: Silhouettes of teenagers leaning intently toward glowing screens, one raising a hand in victory across the aisle. Background: Dim blue-violet cybercafe interior lined with glowing framed game posters, tangle of Ethernet cables, and neon 'CYBER CAFE RM2/JAM' window glow. Lighting: Moody dark room lit almost entirely by cool electric monitor glow contrasting with warm red-amber desk lamp accents. Thumbnail silhouette: Perspective row of glowing electric-blue chunky CRT monitors cutting deep into a moody cybercafe night.",
+      "palette": [
+        "#141D2E",
+        "#2ED4E8",
+        "#F09B38",
+        "#D94052",
+        "#D9D2C0"
+      ],
+      "tags": [
+        "cybercafe",
+        "2000s",
+        "gaming",
+        "retro-tech",
+        "night"
+      ]
+    },
+    {
+      "id": 36,
+      "slug": "tazos-digimon-keychain",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 8,
+      "col": 1,
+      "title": "Trading Tazos & Digimon Virtual Pets",
+      "localTitle": "Koleksi Tazo & Digimon",
+      "era": "Late 1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Every foil chip packet opened at recess was less about corn puffs and more about fishing out a shiny holographic Tazo disc to expand your towering stack. Clipped secretly inside your pocket sat a translucent brick-cased virtual pet waiting to connect prong-to-prong for an after-school monster duel.",
+      "visualBrief": "Foreground: Intimate flat-lay composition on a retro patterned tabletop featuring a fanned constellation of glossy colorful circular plastic Tazo discs (vivid yellow, crimson, cobalt, metallic holographic gleams) alongside two chunky translucent-blue and translucent-orange brick-style handheld virtual pet keychains with monochrome pixelated green-grey LCD screens and chrome ball chains linked top-to-top. Midground: Crumpled shiny foil chip wrapper edge and a small plastic storage tube of stacked discs. Background: Soft warm sunlight across a childhood desk mat with comic book edges. Lighting: Crisp afternoon daylight flashing prismatic specular glints across metallic Tazo discs and clear colored plastic shells. Thumbnail silhouette: Radiant fanned circle of colorful glossy discs beside glowing translucent retro brick keychains.",
+      "palette": [
+        "#F2C22E",
+        "#2C8CE0",
+        "#E85638",
+        "#8DA87B",
+        "#2F3542"
+      ],
+      "tags": [
+        "toys",
+        "tazos",
+        "digimon",
+        "90s",
+        "collectibles"
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "sunday-morning-tv-cartoons",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 8,
+      "col": 2,
+      "title": "Sunday Morning Anime on TV2 & NTV7",
+      "localTitle": "Kartun Pagi Ahad di TV",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "cozy",
+      "memory": "Waking effortlessly at 8:00 AM on Sunday—when Monday mornings felt impossible—meant sprawling on the cool living room floor mat in front of a buzzing curved-glass television. With a mug of hot Milo and Malay-dubbed opening songs filling the room, every magical robot cat and spiky-haired hero felt utterly real.",
+      "visualBrief": "Foreground: Back-view silhouettes of two children lying propped on elbows across a woven pandanus floor mat beside a ceramic Milo mug and cushion, gazing happily up at a classic boxy silver-and-grey curved CRT television resting on a teak cabinet crowned with V-shaped rabbit-ear metal antennae and a knitted doily. Midground: Bright colorful animated sky-and-action glow radiating warmly from the curved glass television screen onto the children's faces and floor tiles. Background: Cozy Malaysian terrace living room with tropical sheer curtains glowing softly with morning sunlight and family photos on the pastel wall. Lighting: Vibrant cyan-gold television screen glow blending softly with gentle sunlit morning curtains. Thumbnail silhouette: Iconic boxy CRT TV with V-antennae glowing brilliantly before two cozy floor-lounging kid silhouettes.",
+      "palette": [
+        "#4EBCE8",
+        "#F4C244",
+        "#7C5234",
+        "#E6724C",
+        "#F2EAD8"
+      ],
+      "tags": [
+        "cartoons",
+        "tv",
+        "90s",
+        "sunday-morning",
+        "cozy"
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "aiskrim-motor-rainbow-bread",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 8,
+      "col": 3,
+      "title": "Aiskrim Motor & Rainbow Bread",
+      "localTitle": "Aiskrim Roti Pelangi Pakcik Motor",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "warm",
+      "memory": "That distant chiming bell rolling down the hot afternoon road triggered an instant sprint inside to beg for one ringgit. Watching the uncle lift the frosty stainless lid of his motorbike box and fold a cold scoop of sweetcorn or yam ice cream inside soft pastel-swirled rainbow bread felt like pure luxury.",
+      "visualBrief": "Foreground: Hero close-up of a fluffy marbled pastel rainbow slice of Malaysian roti aiskrim (soft swirls of pink, mint-green, butter-yellow, and white bread) folded lovingly around a generous creamy scoop of golden sweetcorn and purple yam ice cream starting to melt gently inside a small wax paper wrapper. Midground: Classic motorbike parked under a shady roadside rain tree with a gleaming insulated stainless-steel ice cream box strapped to the rear rack, colorful flavor sticker chart, and brass handbell. Background: Sunlit Malaysian school gate and warm afternoon tamarind/angsana foliage. Lighting: Crisp bright golden afternoon sun catching frosty scoops and soft pastel bread colors in cool dappled tree shade. Thumbnail silhouette: Unmistakable pastel rainbow-swirled folded bread cradling creamy purple-and-gold ice cream beside a shiny motorbike box.",
+      "palette": [
+        "#F28BA8",
+        "#7CD4B2",
+        "#F5D76E",
+        "#8B62A8",
+        "#C8D4DE"
+      ],
+      "tags": [
+        "street-vendor",
+        "aiskrim-motor",
+        "roti-aiskrim",
+        "childhood",
+        "food"
+      ]
+    },
+    {
+      "id": 39,
+      "slug": "speedy-video-vcd-rack",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 8,
+      "col": 4,
+      "title": "Browsing VCDs at Speedy Video",
+      "localTitle": "Cari VCD di Kedai Video",
+      "era": "Late 1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "cozy",
+      "memory": "Friday evenings at the shopping mall always detoured into the icy air-conditioning of Speedy Video or the neighborhood VCD shop, fingers flicking rhythmically across rows of glossy jewel cases. Choosing between Stephen Chow comedies, P. Ramlee classics, or two-disc anime adventures felt like the week's biggest decision.",
+      "visualBrief": "Foreground: Perspective aisle of bright retro canary-yellow and crimson video-shop display racks tightly lined with glossy jewel-cased VCDs and DVDs featuring stylized vintage Hong Kong action, Malay classic, and anime cover art, with one gleaming iridescent rainbow-purple disc edge peeking beside a red plastic shopping basket. Midground: Overhead suspended glowing yellow-and-red category signs ('MELAYU', 'HONG KONG', 'ANIME') and a customer browsing thoughtfully. Background: Crisp checkered mall shop floor reflecting cool white fluorescent tube ceiling lights and colorful movie standees. Lighting: Cool crisp air-conditioned shop fluorescent lighting creating prismatic shimmers across plastic cases and shiny discs. Thumbnail silhouette: Vivid yellow-and-red receding VCD shop aisles packed with jewel cases and glowing signage.",
+      "palette": [
+        "#F0C424",
+        "#D42A30",
+        "#2A5BA8",
+        "#8A4EC2",
+        "#E6ECF2"
+      ],
+      "tags": [
+        "90s",
+        "2000s",
+        "vcd",
+        "mall",
+        "retro-pop-culture"
+      ]
+    },
+    {
+      "id": 40,
+      "slug": "telekom-coin-payphone-booth",
+      "chapterId": "kedai-runcit-retro-toys",
+      "chapterIndex": 4,
+      "row": 8,
+      "col": 5,
+      "title": "Telekom Coin Payphone at Dusk",
+      "localTitle": "Pondok Telefon Awam Telekom",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "bittersweet",
+      "memory": "Before smartphones lived in every pocket, you queued outside the weathered orange-and-grey Telekom booth after tuition clutching a fistful of warm 10-sen coins to call home for a ride. The rapid beeping warning that your final ten sen was almost up made every 'Ma, come pick me up!' rush out in one breath.",
+      "visualBrief": "Foreground: Iconic boxy Malaysian weathered bright-orange and steel-grey curved street payphone hood mounted on a sidewalk post, featuring the chunky silver metal push-button keypad, heavy coiled armored cord with charcoal handset, yellow-blue Telekom-style striped graphic decal, coin slot with 10-sen coins balanced on the ledge, and tiny backlit green LCD display. Midground: Wet twilight concrete pavement beside a neighborhood shoplot five-foot way and parked scooter. Background: Deep indigo-violet evening dusk sky glowing warmly with orange sodium streetlights and distant silhouetted shoplot roofs. Lighting: Warm overhead booth light glowing inside the orange hood against deep cool twilight blue. Thumbnail silhouette: Unmistakable glowing orange curved public payphone hood standing vividly against deep indigo dusk.",
+      "palette": [
+        "#E86B24",
+        "#232F4A",
+        "#F2B84B",
+        "#8D96A3",
+        "#4F648C"
+      ],
+      "tags": [
+        "90s",
+        "payphone",
+        "retro-tech",
+        "dusk",
+        "bittersweet"
+      ]
+    },
+    {
+      "id": 41,
+      "slug": "monsoon-rain-zinc-roof",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 9,
+      "col": 1,
+      "title": "Heavy Monsoon Rain on a Zinc Roof",
+      "localTitle": "Hujan Lebat di Atas Bumbung Zink",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "rainy",
+      "mood": "cozy",
+      "memory": "Nothing sounds more like Malaysian safety than the deafening roar of a November monsoon hammering corrugated zinc just inches above the kitchen porch. As thick silver curtains pour off the gutter into bubbling drains, the sudden cool breeze carries wet earth indoors while warm yellow house lamps flick on early.",
+      "visualBrief": "Foreground: Slanted edge of a weathered corrugated zinc roof awning shimmering with bouncing white raindrops, a solid glistening curtain of rainwater cascading off its lip into a flooded brick-edged drain below. Midground: Looking out from a sheltered Malaysian house porch—warm golden tungsten light glowing behind wooden louvered windows and potted ferns swaying furiously in wind-driven diagonal silver rain streaks. Background: Blurred misty silhouettes of neighboring red rooftops and bending dark-green banana and coconut trees swallowed in dramatic slate-blue storm clouds. Lighting: Cozy amber interior lamp warmth contrasting deeply with cool stormy slate-indigo rain sheets and bright silver splash highlights. Thumbnail silhouette: Dramatic diagonal silver rain curtain pouring off a zinc roof edge beside glowing warm window light.",
+      "palette": [
+        "#2E3E52",
+        "#6A8296",
+        "#F0A842",
+        "#2D523A",
+        "#CBD9E4"
+      ],
+      "tags": [
+        "rain",
+        "monsoon",
+        "zinc-roof",
+        "cozy",
+        "weather"
+      ]
+    },
+    {
+      "id": 42,
+      "slug": "chasing-fogging-smoke",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 9,
+      "col": 2,
+      "title": "Chasing the Aedes Fogging Smoke",
+      "localTitle": "Kejar Asap Fogging Nyamuk",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "playful",
+      "memory": "The unmistakable roaring sputter of the municipal dengue fogging engine turned an ordinary quiet evening into pure cinematic chaos. Ignoring mothers screaming from front porches to shut the windows, every kid on the block bolted straight into the billowing white smoke clouds like tiny stunt heroes vanishing in fog.",
+      "visualBrief": "Foreground: Dense, luminous billowing clouds of opaque creamy-white fogging smoke rolling low across a Malaysian residential street, pierced by dramatic glowing amber rays of late-afternoon sunlight; dark joyful silhouettes of three children running headlong into the mist with arms flung wide. Midground: A municipal health worker in visor and boots walking along the kerb carrying a roaring metal thermal fogger spewing a bright cone of thick white vapor. Background: Pastel terrace houses partially dissolved in smoky haze, hurried silhouettes shutting louvered windows, and warm golden evening palms. Lighting: Ethereal backlit golden-hour god-rays cutting vividly through dense swirling white smoke clouds. Thumbnail silhouette: Radiant backlit clouds of white smoke engulfing joyful running kid silhouettes down a suburban lane.",
+      "palette": [
+        "#F2EDE2",
+        "#E8A24A",
+        "#5A6B78",
+        "#3B4A3C",
+        "#C96A3A"
+      ],
+      "tags": [
+        "taman",
+        "fogging",
+        "childhood",
+        "90s",
+        "golden-hour"
+      ]
+    },
+    {
+      "id": 43,
+      "slug": "astro-storm-signal-loss",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 9,
+      "col": 3,
+      "title": "Astro Dish Losing Signal in a Storm",
+      "localTitle": "Piring Astro Tiada Isyarat Waktu Ribut",
+      "era": "Late 1990s–2000s",
+      "timeOfDay": "rainy",
+      "mood": "bittersweet",
+      "memory": "The universal Malaysian thunderstorm warning wasn't thunder—it was the television freezing mid-climax into that dreaded blue banner: 'Service Currently Not Available.' Out on the drenched red terracotta roof, the trusty grey elliptical satellite dish braved bruised purple clouds and jagged forks of monsoon lightning.",
+      "visualBrief": "Foreground: Crisp silhouetted profile of an iconic grey elliptical Astro-style rooftop satellite dish with its angled feed horn bolted to the terracotta-tiled eaves of a Malaysian house, glistening with rain streaks. Midground: Rows of wet scalloped terracotta terrace roofs and dripping rain gutters receding across a suburban taman. Background: Towering dramatic bruised-violet and charcoal monsoon storm sky split diagonally by a brilliant jagged electric-white bolt of tropical lightning illuminating billowing cloud edges. Lighting: Dramatic moody storm twilight pierced by stark violet-white lightning glare glinting cleanly off the curved metal dish. Thumbnail silhouette: Unmistakable angled elliptical rooftop satellite dish silhouetted starkly against a glowing lightning-split violet storm sky.",
+      "palette": [
+        "#24233B",
+        "#524E78",
+        "#E8EEFF",
+        "#A8523A",
+        "#8B96A6"
+      ],
+      "tags": [
+        "monsoon",
+        "astro",
+        "2000s",
+        "storm",
+        "rooftops"
+      ]
+    },
+    {
+      "id": 44,
+      "slug": "paper-boats-in-longkang",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 9,
+      "col": 4,
+      "title": "Floating Paper Boats in the Longkang",
+      "localTitle": "Lumba Sampan Kertas di Longkang",
+      "era": "1990s–2000s",
+      "timeOfDay": "rainy",
+      "mood": "playful",
+      "memory": "When the torrential downpour finally eased to a cool drizzle, the concrete storm drain along the terrace lane swelled into a roaring miniature river. Squatting in rubber slippers, we launched folded newspaper and lined-notebook sampans to see whose vessel survived the swirling culvert rapids.",
+      "visualBrief": "Foreground: Close low-angle view of a rain-swollen concrete neighborhood longkang channel rushing with swirling tea-brown water reflecting bright patches of clearing sky; three crisp origami paper boats—one folded from lined blue-ruled school notebook paper, one from newsprint, one from pastel yellow craft paper—bobbing and racing forward with delicate V-ripples. Midground: Mossy wet concrete kerb lined with fallen bougainvillea petals and two crouched pairs of colorful rubber flip-flops following along the edge. Background: Freshly washed asphalt lane shimmering with puddles, dripping hibiscus hedges, and soft silver post-rain sky. Lighting: Cool luminous overcast sky reflections dancing on rushing brown water contrasting with bright crisp white paper folds. Thumbnail silhouette: Crisp triangular white-and-newsprint origami boats skimming swiftly along a swirling reflected drain channel.",
+      "palette": [
+        "#7A6048",
+        "#F4F1E8",
+        "#8AB4CC",
+        "#4D7A4E",
+        "#D95F84"
+      ],
+      "tags": [
+        "rain",
+        "games",
+        "paper-boats",
+        "longkang",
+        "childhood"
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "maggi-kari-rainy-afternoon",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 9,
+      "col": 5,
+      "title": "Hot Maggi Kari During a Downpour",
+      "localTitle": "Maggi Kari Panas Waktu Hujan",
+      "era": "1990s–2000s",
+      "timeOfDay": "rainy",
+      "mood": "cozy",
+      "memory": "As rain lashed coolly against the frosted glass louvers, nothing tasted more heavenly than a steaming ceramic bowl of curry instant noodles cooked with a swirling poached egg and crisp green sawi. Slurping spicy orange broth in an oversized t-shirt turned any stormy afternoon into pure Malaysian comfort.",
+      "visualBrief": "Foreground: Classic floral porcelain bowl resting on a wooden kitchen sill brimming with glistening wavy yellow curry noodles submerged in rich fiery-orange spiced broth, crowned with a soft glossy poached egg yolk, crisp emerald sawi leaves, red chili slices, and a pair of lifted chopsticks raising steaming noodles with swirling warm vapor. Midground: Frosted glass louver window panels (tingkap nako) beaded with sliding raindrops and metal security grille bars. Background: Rain-blurred deep tropical green banana leaves and cool misty silver-blue downpour outside. Lighting: Cozy warm kitchen amber glow highlighting spicy orange broth and rising steam against cool blue-grey rain outside the window. Thumbnail silhouette: Radiant steaming orange curry noodle bowl with lifted chopsticks framed cleanly before rain-beaded glass louvers.",
+      "palette": [
+        "#E36624",
+        "#F2C641",
+        "#3D7D47",
+        "#486075",
+        "#F2ECE0"
+      ],
+      "tags": [
+        "food",
+        "maggi-kari",
+        "rain",
+        "cozy",
+        "comfort"
+      ]
+    },
+    {
+      "id": 46,
+      "slug": "swallows-before-monsoon",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 10,
+      "col": 1,
+      "title": "Swooping Swallows Before the Storm",
+      "localTitle": "Burung Layang-Layang Sebelum Ribut",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "rainy",
+      "mood": "serene",
+      "memory": "Before the first drop fell, a sudden cool gust raced across the housing estate and turned the sky a breathtaking, eerie slate-blue. Scores of tiny black swallows dipped wildly over terracotta roofs and lined the sagging black telephone wires, signaling everyone to bring in the laundry fast.",
+      "visualBrief": "Foreground: Graceful sweeping black telephone wires strung diagonally across the upper sky dotted with rows of tiny silhouetted swallows perched tightly together, while a dynamic flock of forked-tail swallows banks and swoops dramatically through the rushing air. Midground: Warm terracotta scalloped terrace rooftops, brick chimneys, and swaying palm fronds bending into the cool wind. Background: Monumental billowing storm wall of bruised indigo, slate-grey, and pewter thunderclouds illuminated along one dramatic sunlit horizon seam by eerie pale lemon-gold light. Lighting: Theatrical pre-storm contrast—glowing pale amber roof edges popping vividly beneath heavy steel-blue skies. Thumbnail silhouette: Sweeping telephone wires and darting black swallow silhouettes cutting cleanly across massive luminous thunderheads.",
+      "palette": [
+        "#2E3E54",
+        "#6C8096",
+        "#E8C66B",
+        "#B55B3D",
+        "#1E2530"
+      ],
+      "tags": [
+        "weather",
+        "monsoon",
+        "birds",
+        "taman",
+        "serene"
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "shophouse-rain-puddles",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 10,
+      "col": 2,
+      "title": "Puddles Reflecting Neon Shophouses",
+      "localTitle": "Lopak Hujan di Jalan Pekan Lama",
+      "era": "1990s–2000s",
+      "timeOfDay": "rainy",
+      "mood": "serene",
+      "memory": "After a dusk cloudburst over an old Malaysian town—Ipoh, Klang, Melaka, or Penang—the wet asphalt transforms into an impressionist mirror. Glowing red, jade, and warm yellow kopitiam and pharmacy signboards ripple across rain puddles as solitary umbrellas drift beneath colonial five-foot arches.",
+      "visualBrief": "Foreground: Wide glistening rain-drenched tarmac street and deep mirror-like roadside puddle rippling with elongated glowing reflections of crimson, emerald, and gold shopfront signage and concentric raindrop rings. Midground: Row of stately two-story pre-war Malaysian shophouses with ornate pastel plaster facades, arched kaki lima colonnades, retro hanging signboards in Malay and Chinese script, and two pedestrians crossing beneath a bright yellow and clear umbrella. Background: Misty blue-violet twilight sky with lingering drizzle and glowing distant streetlamps receding down the avenue. Lighting: Rich wet specular reflections multiplying warm neon and fluorescent glows across dark damp street surfaces. Thumbnail silhouette: Luminous multicolored signboard reflections rippling dramatically inside dark wet streets below colonial shophouse arches.",
+      "palette": [
+        "#1E283C",
+        "#E33D3D",
+        "#38A88A",
+        "#F2BD44",
+        "#6A82A8"
+      ],
+      "tags": [
+        "rain",
+        "shophouses",
+        "heritage",
+        "twilight",
+        "reflections"
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "laundry-dash-rain-clouds",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 10,
+      "col": 3,
+      "title": "Drying Laundry Dash Under Dark Clouds",
+      "localTitle": "Angkat Kain Sebelum Hujan",
+      "era": "1990s–2000s",
+      "timeOfDay": "rainy",
+      "mood": "bustling",
+      "memory": "'Hujan! Angkat kain cepat!' That urgent maternal cry echoing from the back porch triggered an Olympic sprint down the driveway. Snatching billowing batik sarongs, crisp white school shirts, and colorful bath towels off plastic hangers as the first fat warm raindrops splattered the concrete was every child's household duty.",
+      "visualBrief": "Foreground: Diagonal steel clothesline stretched across a Malaysian car porch fluttering dramatically sideways in a sharp pre-storm wind—hung with bright floral Javanese batik sarongs, crisp white school uniforms, striped towels, and colorful plastic clothespins snapping brightly against dark air. Midground: Silhouette of a mother and child reaching up hastily to gather billowing fabric into a woven plastic laundry basket while spotted dark rain marks dot the cement yard. Background: Looming dark pewter-indigo monsoon cloudbank rolling swiftly behind green hibiscus hedges and neighboring zinc roofs. Lighting: Crisp bright side-lit fabrics glowing dramatically like colorful sails against heavy ominous storm-blue clouds. Thumbnail silhouette: Vibrant wind-whipped batik sarongs and white shirts snapping brilliantly across a dark stormy diagonal sky.",
+      "palette": [
+        "#354459",
+        "#E65245",
+        "#F2C64B",
+        "#F5F3EE",
+        "#3D7E6E"
+      ],
+      "tags": [
+        "domestic",
+        "rain",
+        "laundry",
+        "batik",
+        "family"
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "tarmac-petrichor-sunbreak",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 10,
+      "col": 4,
+      "title": "Steaming Tarmac Petrichor After Rain",
+      "localTitle": "Wap Jalan Tar Selepas Hujan Panas",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "golden-hour",
+      "mood": "serene",
+      "memory": "When fierce tropical sun bursts right back out after a sudden afternoon shower—hujan panas—shimmering wisps of steam lift off the black tarmac into the air. That warm, mineral, earth-soaked scent of petrichor drifting past sparkling wet bunga raya flowers smells unmistakably like coming home to Malaysia.",
+      "visualBrief": "Foreground: Wet glistening charcoal-black kampung road winding gently forward, translucent white wisps of warm mist rising gently off sun-struck asphalt puddles, bordered on the verge by dewy crimson Malaysian hibiscus blossoms (bunga raya) sparkling with water droplets. Midground: Wooden power poles, lush emerald coconut palms, and a cyclist coasting leisurely down the steaming sunlit lane. Background: Dramatic parting rainclouds giving way to blinding radiant golden sunbeams (crepuscular rays) and a faint pastel rainbow arc above misty green hills. Lighting: Radiant golden sunbreak illuminating rising road steam and glistening wet tropical foliage. Thumbnail silhouette: Glowing golden crepuscular sunbeams pouring down onto a steaming wet road framed by red hibiscus and palms.",
+      "palette": [
+        "#F4C454",
+        "#3B7A47",
+        "#D9363E",
+        "#4A586B",
+        "#E6EFF5"
+      ],
+      "tags": [
+        "weather",
+        "petrichor",
+        "hujan-panas",
+        "kampung",
+        "serene"
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "kelekatu-porch-light",
+      "chapterId": "tropical-skies-monsoon",
+      "chapterIndex": 5,
+      "row": 10,
+      "col": 5,
+      "title": "Kelekatu Circling the Porch Light",
+      "localTitle": "Kelekatu Mengelilingi Lampu Beranda",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "On humid evenings right after heavy monsoon rain, delicate translucent-winged kelekatu materialized by the hundreds around the warm porch bulb. Without a word, grandma set a red plastic basin of water right beneath the lamp so their dizzy reflections lured them safely down before shedding silvery wings across the tiles.",
+      "visualBrief": "Foreground: Glowing warm golden bare tungsten porch bulb hanging from a ceiling fixture, surrounded by a mesmerizing concentric swirling halo of dozens of tiny delicate golden-lit flying termites (kelekatu) with shimmering translucent double wings and delicate spiral motion trails. Midground: Directly beneath on the patterned porch tiles rests a bright crimson plastic basin filled with still water gleaming with the bulb's mirrored golden orb and tiny floating wings. Background: Deep velvety indigo post-rain tropical night visible beyond the wrought-iron house grille and wet dark garden fronds. Lighting: Luminous golden point-light radiating warmly through swirling insect wings into deep nocturnal blue-indigo shadows. Thumbnail silhouette: Radiant golden orb haloed by swirling delicate wings mirrored directly inside a glowing water basin below.",
+      "palette": [
+        "#192136",
+        "#F7C854",
+        "#FFF2BD",
+        "#C43B3B",
+        "#46587A"
+      ],
+      "tags": [
+        "night",
+        "rain",
+        "kelekatu",
+        "domestic",
+        "kampung"
+      ]
+    },
+    {
+      "id": 51,
+      "slug": "pasar-malam-canopy-glow",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 11,
+      "col": 1,
+      "title": "Bare Bulbs & Canopies of the Pasar Malam",
+      "localTitle": "Suasana Meriah Pasar Malam",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "bustling",
+      "memory": "Every week the sleepy residential street transformed overnight into a glowing labyrinth of striped canvas tarps, sputtering portable generators, and warm hanging bulbs. Weaving past friendly shouts of 'Mari, mari!' with arms hooked full of knotted plastic bags felt like Malaysia's happiest weekly carnival.",
+      "visualBrief": "Foreground: One-point perspective looking straight down a lively packed Malaysian night-market lane framed overhead by a dense patchwork of cobalt-blue, crimson, and red-white striped canvas stall canopies strung with glowing bare amber tungsten bulbs and curled black power wires. Midground: Warmly lit crowds of families and kids strolling shoulder-to-shoulder carrying red-and-pink plastic bags beside stalls trailing savory white cooking steam. Background: Endless vanishing tunnel of glowing market bulbs beneath a deep velvety indigo evening sky and silhouetted tropical palms. Lighting: Rich radiant golden tungsten canopy glow contrasting vividly against royal-blue tarps and dark twilight skies. Thumbnail silhouette: Luminous converging tunnel of colorful striped market canopies sparkling with warm dangling bulbs.",
+      "palette": [
+        "#192138",
+        "#F7B738",
+        "#D93832",
+        "#2866B0",
+        "#F7E6C4"
+      ],
+      "tags": [
+        "pasar-malam",
+        "night-market",
+        "community",
+        "night",
+        "bustling"
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "charcoal-satay-smoke",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 11,
+      "col": 2,
+      "title": "Fanning Charcoal Satay Smoke",
+      "localTitle": "Bakar Sate Arang Berasap",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "warm",
+      "memory": "You smelled the satay stall two streets before you saw it—turmeric, lemongrass, and caramelized sugar sizzling over fierce white-hot charcoal embers. The rhythmic whoosh of a woven bamboo fan sent glowing orange sparks and aromatic curls of smoke drifting past stacks of ketupat and thick peanut gravy.",
+      "visualBrief": "Foreground: Long blackened stainless-steel satay trough grill packed with glowing fiery red-orange charcoal embers; dozens of neatly lined wooden skewers of golden-glazed charred chicken and beef satay sizzling side-by-side as a hand sweeps a woven tan mengkuang rectangular fan (kipas sate) sending luminous curls of white smoke and tiny bright embers rising upward. Midground: A tin pot of chunky ochre peanut kuah kacang, sliced red onions, cucumber chunks, and woven ketupat rice cakes stacked on a stall shelf. Background: Warm blurred night-market bulbs and dark evening sky glowing behind billowing smoke plumes. Lighting: Intense under-lighting from fiery red-amber coals illuminating billowing translucent white smoke against dark night air. Thumbnail silhouette: Fiery glowing red ember bed beneath lined golden skewers and billowing backlit plumes of fragrant smoke.",
+      "palette": [
+        "#1E1918",
+        "#F25822",
+        "#F4B438",
+        "#E8E2D5",
+        "#7A3B1E"
+      ],
+      "tags": [
+        "food",
+        "satay",
+        "pasar-malam",
+        "charcoal",
+        "night"
+      ]
+    },
+    {
+      "id": 53,
+      "slug": "ramly-burger-special",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 11,
+      "col": 3,
+      "title": "Sizzling Ramly Burger Special",
+      "localTitle": "Burger Ramly Special Jalanan",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "warm",
+      "memory": "Standing beside the glowing roadside burger cart at 9 PM, you watched transfixed as the abang chopped a sizzling patty on the iron griddle, splashed Maggi seasoning, and swaddled it inside a lacy golden egg omelet. Zigzags of sweet chili sauce, mayonnaise, and black pepper made the paper-wrapped masterpiece drip gloriously down your fingers.",
+      "visualBrief": "Foreground: Close-up hero view across a gleaming dark seasoned steel burger griddle under a bright fluorescent tube: a plump beef patty snugly wrapped inside a ruffled golden-yellow fried egg blanket crowned with crisp zigzags of glossy vermilion chili sauce and creamy white mayonnaise, nestled beside butter-toasted sesame buns, shredded cabbage, and twin stainless steel scrapers (kuali spatulas). Midground: Classic Malaysian roadside stainless steel burger stall with glowing yellow-red menu signboard ('BURGER AYAM / DAGING SPECIAL') and red-and-yellow squeeze sauce bottles lined neatly on the ledge. Background: Nighttime neighborhood shoplot road and passing motorcycle headlight bokeh. Lighting: Crisp bright overhead stall tube glow gleaming off sizzling oil, glossy red chili streaks, and brushed steel. Thumbnail silhouette: Golden omelet-wrapped burger crossed with bold red-and-white sauce zigzags on a gleaming dark griddle.",
+      "palette": [
+        "#F2B830",
+        "#D9342B",
+        "#F5F2E8",
+        "#303642",
+        "#4E9454"
+      ],
+      "tags": [
+        "food",
+        "ramly-burger",
+        "street-food",
+        "night",
+        "iconic"
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "crispy-apam-balik-stall",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 11,
+      "col": 4,
+      "title": "Crispy Apam Balik Folded in Half",
+      "localTitle": "Apam Balik Panas Rangup",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "warm",
+      "memory": "Warm vanilla-and-butter perfume drifted from the row of heavy blackened brass pans whistling over bright blue gas flames. Watching the vendor scatter crushed roasted peanuts, golden creamed corn, and sugar across bubbling honeycomb batter before snapping it into a crisp half-moon made the wait agonizingly sweet.",
+      "visualBrief": "Foreground: Diagonal row of five heavy circular blackened brass apam balik pans lined over flickering cobalt-blue gas burner rings; the hero foreground pan showcases a freshly baked golden-amber honeycomb-textured pancake generously heaped with crushed tan peanuts, glistening bright yellow sweetcorn kernels, and melted margarine, while beside it a metal scraper folds a crisp caramel-edged half-moon onto brown greaseproof paper. Midground: Clear plastic tubs of crushed peanuts, sugar, and tinned sweetcorn lined behind the warm stall counter. Background: Warm amber glow of bustling night-market silhouettes receding into dark twilight. Lighting: Warm golden overhead bulb light contrasting cleanly with crisp electric-blue gas flame jets licking beneath dark brass pans. Thumbnail silhouette: Glowing golden half-moon pancake bursting with yellow corn and peanuts over blue gas burner rings.",
+      "palette": [
+        "#E6A832",
+        "#9E5B24",
+        "#2E86DE",
+        "#F7DF74",
+        "#242228"
+      ],
+      "tags": [
+        "food",
+        "apam-balik",
+        "pasar-malam",
+        "street-food",
+        "night"
+      ]
+    },
+    {
+      "id": 55,
+      "slug": "cendol-van-rain-tree",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 11,
+      "col": 5,
+      "title": "Cendol & ABC Under the Rain Tree",
+      "localTitle": "Cendol Bawah Pokok Hujan",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "warm",
+      "memory": "At 2 PM when tropical heat shimmered off the road, everyone drifted toward the massive shady rain tree where the weathered cendol van parked every afternoon. Spoonfuls of icy shaved mountain drenched in smoky dark gula Melaka, rich coconut milk, emerald pandan strands, and sweet red beans melted the heat away instantly.",
+      "visualBrief": "Foreground: Classic retro enamel bowl resting on a weathered blue folding stool, piled high with a crystalline white shaved-ice dome drenched in glossy dark-caramel gula Melaka syrup, swirling snowy coconut milk, vivid emerald pandan cendol droplets, plump maroon red beans, and golden sweetcorn with a metal spoon tucked into the peak. Midground: Charming weathered white-and-blue roadside cendol truck with hand-painted lettering, hand-crank iron ice shaver, and plastic tables set on grassy roots beneath a sprawling giant angsana rain tree. Background: Dappled golden afternoon sunlight bursting through sweeping emerald canopy branches onto sunlit Malaysian tarmac. Lighting: Cool leafy green shade illuminated by sparkling dappled sunbeams hitting translucent icy syrup crystals. Thumbnail silhouette: Towering icy white-and-emerald dome streaked with dark caramel syrup framed beneath giant overarching green branches.",
+      "palette": [
+        "#388E4A",
+        "#6E351A",
+        "#F5F2EB",
+        "#A82E3A",
+        "#8CC462"
+      ],
+      "tags": [
+        "food",
+        "cendol",
+        "dessert",
+        "afternoon",
+        "roadside-stall"
+      ]
+    },
+    {
+      "id": 56,
+      "slug": "char-kuey-teow-wok-hei",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 12,
+      "col": 1,
+      "title": "Wok Hei Char Kuey Teow Flames",
+      "localTitle": "Api Char Kuey Teow Berapi",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "bustling",
+      "memory": "Standing back a step from the Penang hawker cart, you heard the ferocious roar of the charcoal stove and the rhythmic steel clatter of spatula against iron wok. Suddenly an orange tongue of flame leaped up to kiss the flying ribbons of smoky flat rice noodles, plump prawns, blood cockles, and emerald chives.",
+      "visualBrief": "Foreground: Dramatic dynamic close-up of a dark seasoned curved cast-iron wok held over a blazing charcoal hawker burner as a fierce curling sheet of luminous amber-orange wok hei flame rises around mid-air tossed ribbons of glossy soy-glazed flat rice noodles, curled coral-pink prawns, crisp white bean sprouts, bright green Chinese chives, and beaten egg streaks. Midground: Silhouetted uncle gripping a steel wok spatula beside stacked porcelain plates lined with banana leaf squares, blue ceramic bowls of dark soy sauce, and chili paste jars. Background: Warm blurred hawker-center night glow with vintage hanging signage and bustling diners. Lighting: Explosive theatrical orange-gold firelight illuminating flying noodles, oil droplets, and billowing aromatic smoke against deep night shadows. Thumbnail silhouette: Dramatic curling tongue of orange flame cradling flying golden noodles and pink prawns over a dark curved wok.",
+      "palette": [
+        "#1E1A1C",
+        "#F26419",
+        "#F7C548",
+        "#E65C50",
+        "#4A9E52"
+      ],
+      "tags": [
+        "food",
+        "penang",
+        "char-kuey-teow",
+        "hawker",
+        "night"
+      ]
+    },
+    {
+      "id": 57,
+      "slug": "pasar-malam-balang-drinks",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 12,
+      "col": 2,
+      "title": "Tied Bags of Air Tebu & Air Balang",
+      "localTitle": "Air Balang Warna-Warni Pasar Malam",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "Like illuminated stained-glass aquariums along the night-market lane, rows of giant square acrylic balang tanks glowed electric pink, emerald sugarcane, golden sweetcorn, and amber mata kucing. Watching the long-handled ladle plunge past clinking icebergs to fill a plastic bag knotted cleanly with a bright red straw was pure thirst-quenching theatre.",
+      "visualBrief": "Foreground: Crisp row of five glowing translucent square acrylic drink dispensers (balang air) backlit like stained-glass lanterns on a night-market table—vibrant rose-pink air bandung, luminous pale-green sugarcane juice (air tebu), sunny creamy corn yellow (air jagung), rich amber longan mata kucing with floating fruit, and sparkling purple grape—each packed with faceted floating ice cubes and long stainless ladles; in front sits a freshly tied clear plastic bag of ruby sirap selasih with a striped straw. Midground: Hand-lettered neon price cards ('RM1.50 / RM2.00') clipped to tank lids and smiling vendor silhouette pouring smoothly. Background: Warm nocturnal pasar malam bokeh of hanging bulbs and crowds. Lighting: Backlit translucent liquid radiance glowing jewel-bright against deep night darkness. Thumbnail silhouette: Radiant stained-glass row of glowing rainbow iced-drink tanks sparkling vividly in the night market.",
+      "palette": [
+        "#E84A78",
+        "#7BC950",
+        "#F5C836",
+        "#C9722A",
+        "#1C2438"
+      ],
+      "tags": [
+        "drinks",
+        "air-balang",
+        "pasar-malam",
+        "night",
+        "colorful"
+      ]
+    },
+    {
+      "id": 58,
+      "slug": "pisang-goreng-keropok-lekor",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 12,
+      "col": 3,
+      "title": "4 PM Pisang Goreng & Keropok Lekor",
+      "localTitle": "Pisang Goreng & Keropok Lekor Petang",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "warm",
+      "memory": "Every Malaysian afternoon around 4:30 PM belongs to the wooden roadside fryer stall smelling of bubbling oil and sweet ripe pisang tanduk. Scooping out lacy golden-brown banana fritters and crispy sliced Terengganu keropok lekor to dip into fiery sweet-garlicky crimson chili sauce turned the drive home into a feast.",
+      "visualBrief": "Foreground: Giant blackened cast-iron kuali brimming with shimmering golden frying oil as a long wire-mesh skimmer lifts a batch of lacy crispy golden-amber pisang goreng fritters glistening with hot bubbles; right beside it on an angled wire draining tray lined with brown paper sit heaps of freshly fried dark-brown sliced keropok lekor sticks next to a clear bowl of bright crimson chili dipping sauce (sos keropok). Midground: Weathered wooden roadside stall frame shaded by a corrugated zinc roof and hand-painted wooden menu board ('PISANG GORENG PANAS • KEROPOK LEKOR'). Background: Warm sunlit kampung roadside trees, passing scooter silhouette, and golden 4:30 PM tropical sunbeams. Lighting: Rich warm late-afternoon golden light glinting off shimmering frying oil, crispy batter crumbs, and bright red chili dip. Thumbnail silhouette: Glowing wire scoop of golden banana fritters rising from a dark bubbling wok beside crisp keropok and bright red sauce.",
+      "palette": [
+        "#E69B2E",
+        "#F7CE5B",
+        "#C82D28",
+        "#6B4226",
+        "#467542"
+      ],
+      "tags": [
+        "food",
+        "pisang-goreng",
+        "keropok-lekor",
+        "terengganu",
+        "afternoon"
+      ]
+    },
+    {
+      "id": 59,
+      "slug": "kacang-putih-bicycle-cart",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 12,
+      "col": 4,
+      "title": "The Kacang Putih Pushcart",
+      "localTitle": "Kereta Tolak Kacang Putih",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "warm",
+      "memory": "Stationed outside the old cinema hall or town padang at dusk, the gleaming glass-fronted kacang putih pushcart glowed warmly from a single bare bulb inside. Choosing scoops of crunchy spiced murukku, steamed white chickpeas, roasted groundnuts, and sweet crispy crackers poured straight into rolled newspaper cones tasted like old-town magic.",
+      "visualBrief": "Foreground: Iconic hand-crafted Malaysian Kacang Putih wooden-and-glass pushcart mounted on spoked bicycle wheels, its crystal-clear compartmentalized glass display box glowing warmly from an interior yellow bulb—revealing orderly golden mounds of twisted crispy murukku, pale steamed chickpeas, roasted peanuts, bright orange chili-dusted peas, and tapioca chips, with neatly rolled pointed cones made from old newspaper resting atop the counter. Midground: Friendly white-haired Indian Malaysian uncle wearing a white cotton shirt scooping nuts cleanly with a shiny tin scoop. Background: Twilight silhouette of a vintage heritage cinema marquee, five-foot way pillars, and warm indigo-violet dusk sky. Lighting: Warm intimate golden showcase glow radiating out from the glass snack box into cool blue-violet twilight. Thumbnail silhouette: Luminous warm golden glass snack display cart perched on spoked wheels topped with crisp rolled newspaper cones.",
+      "palette": [
+        "#F2B844",
+        "#D97A2E",
+        "#E6D9BE",
+        "#2B344D",
+        "#C83E32"
+      ],
+      "tags": [
+        "indian-malaysian",
+        "kacang-putih",
+        "street-vendor",
+        "heritage",
+        "dusk"
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "roadside-durian-stall",
+      "chapterId": "pasar-malam-street-flavors",
+      "chapterIndex": 6,
+      "row": 12,
+      "col": 5,
+      "title": "Piling Durian at a Roadside Bamboo Stall",
+      "localTitle": "Gerai Durian Tepi Jalan Malam",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "When durian season struck in July, bamboo-framed lean-tos sprouted overnight along trunk roads, blazing with bare bulbs above spiky green mountains. Squatting at plastic tables eating rich bittersweet custard straight from freshly pried shells—then washing warm fingers with water poured right into the empty white husk—was pure Malaysian communion.",
+      "visualBrief": "Foreground: Generous split-open thorny olive-green durian shell held open on a red-clothed folding table unveiling plump, glossy, deeply rich butter-yellow custard lobes (Musang King gold) beside a heavy parang cleaver, crumpled tissue box, and tall stack of discarded pale shells. Midground: Towering rustic pyramid of spiky green-brown durians piled along woven bamboo shelves beneath a wooden roadside canopy strung with bright warm incandescent bulbs; smiling families seated on red plastic stools eating bare-handed. Background: Deep emerald nighttime kampung foliage and distant glowing highway headlights. Lighting: Warm bare-bulb amber light glistening off creamy golden fruit and sharp spiky green husks against deep tropical night. Thumbnail silhouette: Radiant cracked spiky green fruit revealing vivid butter-yellow lobes framed by warm bare-bulb canopy light.",
+      "palette": [
+        "#F4C430",
+        "#4A7038",
+        "#D98E32",
+        "#C93632",
+        "#1B241E"
+      ],
+      "tags": [
+        "food",
+        "durian",
+        "roadside-stall",
+        "night",
+        "community"
+      ]
+    },
+    {
+      "id": 61,
+      "slug": "roti-canai-tissue-tower",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 13,
+      "col": 1,
+      "title": "Flying Roti Canai & Roti Tissue Tower",
+      "localTitle": "Roti Canai Terbang & Roti Tisu",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "playful",
+      "memory": "Kids gasped every time the mamak chef stretched a lump of dough into a gossamer sheet and sent it spinning cleanly overhead before slapping it onto the hot iron plate. Moments later, a gleaming skyscraper cone of paper-thin Roti Tissue drizzled with condensed milk and sparkling sugar arrived tall enough to shadow the whole table.",
+      "visualBrief": "Foreground: Towering dramatic conical spire of crispy golden-caramelized Roti Tissue standing proudly upright on a gleaming round stainless-steel tray, glistening with translucent ribbons of sweetened condensed milk and amber sugar crystals, flanked by a pair of tiny steel bowls of yellow dhal curry and orange sambal. Midground: Behind the gleaming open stainless griddle, an energetic mamak chef in patterned apron spins a wide paper-thin circular sheet of white roti canai dough soaring mid-air above sizzling flaky squares. Background: Bright white-tiled corner mamak interior lined with stacked silver mugs and warm evening streetlife outside. Lighting: Bright lively fluorescent and warm griddle sheen accentuating delicate golden caramel edges and soaring circular dough. Thumbnail silhouette: Iconic soaring golden conical tower beside a flying spinning disc of dough over a bright mamak griddle.",
+      "palette": [
+        "#D99232",
+        "#F7E5C0",
+        "#C84B28",
+        "#C8D2DC",
+        "#2A3342"
+      ],
+      "tags": [
+        "mamak",
+        "roti-canai",
+        "roti-tissue",
+        "supper",
+        "night"
+      ]
+    },
+    {
+      "id": 62,
+      "slug": "mamak-football-projector",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 13,
+      "col": 2,
+      "title": "Big-Screen Football Night at the Mamak",
+      "localTitle": "Tengok Bola Malam di Mamak",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "At 11:30 PM on a Saturday, the corner mamak turned into Malaysia's unofficial national stadium as plastic tables spilled right onto the roadside parking bays. Strangers in red, blue, and white jerseys leaped simultaneously out of green plastic chairs, rattling teh tarik mugs as a last-minute goal lit up the giant fluttering projector screen.",
+      "visualBrief": "Foreground: Packed rows of iconic Malaysian green and red plastic chairs and stainless folding tables cluttered with tall frothy teh tarik glasses, iced teh o ais limau, and plates of roti canai; exuberant silhouettes of diverse friends in football jerseys jumping upright with arms raised in collective roar. Midground: Huge glowing outdoor white projector screen hung along the corner shophouse facade beaming a vibrant emerald football pitch, stadium floodlights, and white goal net through humid night air, with a dramatic conical projector light beam slicing overhead. Background: Bustling illuminated corner mamak shopfront and dark night neighborhood palms. Lighting: Radiant electric-green-and-white projector beam flooding over jubilant crowd silhouettes against warm orange mamak interior lights. Thumbnail silhouette: Brilliant glowing green-pitch projector screen beaming down over an erupting crowd of cheering silhouettes and plastic tables.",
+      "palette": [
+        "#2ECC71",
+        "#1B263B",
+        "#F2A83B",
+        "#D93838",
+        "#E8F4F8"
+      ],
+      "tags": [
+        "mamak",
+        "football",
+        "community",
+        "night",
+        "supper"
+      ]
+    },
+    {
+      "id": 63,
+      "slug": "milo-dinosaur-supper",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 13,
+      "col": 3,
+      "title": "Milo Dinosaur & Maggi Goreng Mamak",
+      "localTitle": "Milo Dinosaur & Maggi Goreng Tengah Malam",
+      "era": "Late 1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "After late-night study sessions or badminton games, ordering a Milo Dinosaur felt like winning adulthood: an ice-packed tall glass of chocolate crowned with an audacious, crumbly mountain of dry Milo powder. Paired with smoky red-spiced Maggi Goreng topped with a runny mata kerbau egg and fresh lime, midnight never tasted better.",
+      "visualBrief": "Foreground: Hero tabletop duo on a cool steel mamak table—a tall sweating clear glass of iced chocolate Milo overflowing with an unmistakable spiky volcanic mountain of rich cocoa-brown dry Milo powder and a long metal spoon tucked in; beside it sits an oval stainless platter of glistening fiery-red wok-fried Maggi Goreng Mamak tangled with green mustard leaves, tofu cubes, fried egg with golden yolk, and a halved bright green calamansi lime (limau kasturi). Midground: Green plastic tissue dispenser box and tall condiment bottle on the table edge. Background: Softly blurred midnight mamak lights, humming fans, and glowing teal-and-amber night bokeh. Lighting: Warm vibrant overhead cafe light sparkling off icy glass condensation droplets, powdery chocolate grains, and glossy red noodles. Thumbnail silhouette: Towering frosted iced-chocolate mountain glass paired with a gleaming silver platter of spicy fried noodles and green lime.",
+      "palette": [
+        "#5E361E",
+        "#A66A3E",
+        "#D94A28",
+        "#4D9448",
+        "#E8E2D5"
+      ],
+      "tags": [
+        "mamak",
+        "milo-dinosaur",
+        "maggi-goreng",
+        "supper",
+        "night"
+      ]
+    },
+    {
+      "id": 64,
+      "slug": "nasi-kandar-kuah-campur",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 13,
+      "col": 4,
+      "title": "Nasi Kandar Flooded With Kuah Campur",
+      "localTitle": "Nasi Kandar Kuah Banjir Penang",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "bustling",
+      "memory": "Standing in the winding Penang supper queue past midnight, your eyes darted across twenty steaming aluminum trays of jewel-toned curries, crisp spiced fried chicken, golden sotong, and braised cabbage. Watching the server swoop ladles from five separate curry pots in one hypnotic rhythm—'kuah campur banjir, bos!'—was pure culinary choreography.",
+      "visualBrief": "Foreground: Close-up hero plate of steaming white rice completely 'flooded' (banjir) in rich overlapping marbled rivers of crimson fish curry, deep ochre-brown beef kicap, and golden dhal, crowned proudly with a crispy turmeric-red ayam goreng berempah drumstick, bright green okra pods (bendi), yellow spiced cabbage, and half a salted duck egg. Midground: Gleaming tiered stainless-steel Nasi Kandar display counter behind glass filled with deep copper-toned curry trays and multiple long brass ladles mid-pour. Background: Warm heritage Penang tiled restaurant walls glowing with vintage gilded frames and lively late-night patrons. Lighting: Rich warm amber overhead bulbs highlighting glossy spiced oils and vivid curry hues. Thumbnail silhouette: Vividly marbled crimson-and-gold flooded curry plate crowned by crisp fried chicken and emerald okra before steaming steel trays.",
+      "palette": [
+        "#9E2A1C",
+        "#D98A24",
+        "#4D8A44",
+        "#F4EFE2",
+        "#592A18"
+      ],
+      "tags": [
+        "penang",
+        "nasi-kandar",
+        "food",
+        "supper",
+        "night"
+      ]
+    },
+    {
+      "id": 65,
+      "slug": "lok-lok-midnight-van",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 13,
+      "col": 5,
+      "title": "Lok-Lok Skewer Van at Midnight",
+      "localTitle": "Van Lok-Lok Tengah Malam",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "bustling",
+      "memory": "Parked beside a quiet shoplot corner past 11 PM, the brightly painted supper van swung its rear doors wide to reveal a glowing altar of skewered delights. Dipping color-tipped bamboo sticks of fishballs, quail eggs, and crisp broccoli straight into bubbling boiling pots—then coating them in spicy peanut satay sauce—united midnight wanderers shoulder to shoulder.",
+      "visualBrief": "Foreground: Back end of a classic colorful retro Malaysian lok-lok van flung open like a stage under glowing halogen lights: tiered icy racks brimming with dozens of color-coded bamboo skewers holding bouncy white fishballs, golden fried tofu, red sausages, leafy greens, and quail eggs, right above steaming partitioned stainless boiling pots and jars of crimson sweet chili and chunky satay sauce. Midground: Circle of friends standing casually in slippers around the open van ledge holding small plastic plates and dipping skewers into swirling white steam. Background: Deep dark tropical city street with shuttered shophouses and warm glowing streetlamps. Lighting: Bright theatrical warm-white van floodlights illuminating thick rising boiling steam against pitch-blue midnight air. Thumbnail silhouette: Illuminated open-back retro food van radiating clouds of steam above rainbow rows of skewered treats.",
+      "palette": [
+        "#F7C442",
+        "#E64638",
+        "#3CA872",
+        "#1B2234",
+        "#F5F0E4"
+      ],
+      "tags": [
+        "supper",
+        "lok-lok",
+        "street-food",
+        "night",
+        "community"
+      ]
+    },
+    {
+      "id": 66,
+      "slug": "five-foot-way-supper",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 14,
+      "col": 1,
+      "title": "Supper Under the Five-Foot Way",
+      "localTitle": "Makan Malam di Kaki Lima",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "serene",
+      "memory": "Long after shop shutters rattled down for the night, a few low wooden tables still glowed along the tiled colonial kaki lima archway. Under softly humming fluorescent tubes, friends lingered over steaming noodle bowls while a friendly neighborhood ginger cat curled peacefully beside somebody's rubber slippers.",
+      "visualBrief": "Foreground: Textured vintage geometric encaustic tiles of a Malaysian heritage five-foot way (kaki lima) where a plump ginger tabby cat sleeps curled beside a pair of rubber flip-flops underneath a small wooden supper table set with two porcelain bowls, chopsticks, and glasses of iced Chinese tea. Midground: Graceful receding colonnade of pastel cream-and-jade plaster colonial arches, folding green wooden accordion shop grilles, and two silhouetted friends chatting softly under a glowing white ceiling fluorescent tube. Background: Quiet moonlit heritage street beyond the stone arches with a lone parked bicycle and warm distant sodium lamp. Lighting: Cool-warm fluorescent corridor pools alternating rhythmically down arched columns into hushed night shadows. Thumbnail silhouette: Repeating illuminated colonial five-foot-way arches framing an intimate midnight table and sleeping ginger cat.",
+      "palette": [
+        "#4F8278",
+        "#E8A64B",
+        "#D97538",
+        "#1F2A38",
+        "#EDE6D5"
+      ],
+      "tags": [
+        "heritage",
+        "kaki-lima",
+        "supper",
+        "serene",
+        "night"
+      ]
+    },
+    {
+      "id": 67,
+      "slug": "claypot-chicken-rice-charcoal",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 14,
+      "col": 2,
+      "title": "Claypot Chicken Rice Over Charcoal",
+      "localTitle": "Nasi Ayam Claypot Arang",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "Hearing the gentle hiss and crackle of scorched golden rice crust forming inside a wire-bound earthenware pot was half the pleasure of dinner. Lifting the hot terracotta lid sent an intoxicating cloud of dark soy sauce, sweet Chinese lap cheong sausage, ginger, and salty dried fish billowing straight across the table.",
+      "visualBrief": "Foreground: Wire-bound blackened terracotta claypot resting over a glowing ring of charcoal embers, its domed lid lifted dramatically to one side as thick aromatic white steam swirls upward—revealing glistening dark-caramel soy-glazed chicken pieces, ruby-and-white sliced lap cheong sausage, crisp golden rice crust clinging along the pot rim, bright green choy sum, and chopped spring onions. Midground: Row of five neighboring sizzling claypots aligned across glowing charcoal clay stoves tended with heavy tongs. Background: Warm bustling night kopitiam corner with red lanterns and dim timber rafters. Lighting: Warm fiery red-gold charcoal embers rising beneath swirling illuminated white steam clouds. Thumbnail silhouette: Lifted earthenware pot releasing glowing plumes of steam above dark glossy chicken, crimson sausage, and glowing red coals.",
+      "palette": [
+        "#2E211C",
+        "#C9402B",
+        "#E89B38",
+        "#4A8C4A",
+        "#F4EFE4"
+      ],
+      "tags": [
+        "food",
+        "claypot",
+        "chinese-malaysian",
+        "supper",
+        "night"
+      ]
+    },
+    {
+      "id": 68,
+      "slug": "dim-sum-bamboo-steamers",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 14,
+      "col": 3,
+      "title": "Dim Sum Bamboo Steamers & Tea",
+      "localTitle": "Dim Sum Bakul Buluh & Teh Cina",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "bustling",
+      "memory": "Whether on a bustling Sunday morning in Ipoh or a lively late-night supper session in KL, nothing matched the cheerful clatter of rolling stainless trolleys stacked sky-high with woven bamboo baskets. Lifting each round lid unveiled translucent shrimp har gow, golden siew mai, and pillowy char siew bao beside endless pots of fragrant Pu-erh tea.",
+      "visualBrief": "Foreground: Round white-clothed table spread with open circular woven bamboo dim sum steamers billowing translucent curls of fragrant white steam—revealing pleated pearlescent shrimp har gow, sunny golden-wrapped siew mai topped with bright orange roe, fluffy split-top snow-white char siew bao, and crisp golden egg tarts beside a porcelain teapot pouring amber tea into handleless cups. Midground: Smiling auntie pushing a shiny stainless dim sum pushcart piled high with towering bamboo steamer stacks between bustling family tables. Background: Warm nostalgic Malaysian dim sum parlor with red-gold carved wood lattice panels and softly rotating ceiling fans. Lighting: Bright airy warm-lit interior light glowing softly through swirling translucent clouds of rising bamboo steam. Thumbnail silhouette: Iconic stacked and open circular tan bamboo steamers radiating luminous curls of steam around bright golden and pearlescent dumplings.",
+      "palette": [
+        "#D4A86A",
+        "#F2C641",
+        "#D63B32",
+        "#F5F2EB",
+        "#6E4224"
+      ],
+      "tags": [
+        "food",
+        "dim-sum",
+        "chinese-malaysian",
+        "family",
+        "ipoh"
+      ]
+    },
+    {
+      "id": 69,
+      "slug": "rojak-pasembur-cart",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 14,
+      "col": 4,
+      "title": "Rojak Mamak & Pasembur Corner Cart",
+      "localTitle": "Rojak Mamak & Pasembur Jalanan",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "warm",
+      "memory": "Watching the rhythmic snip-snip of heavy steel scissors slicing crispy golden prawn fritters, fried tofu, boiled potato, and crunchy cucumber onto a plate was hypnotizing at dusk. Drenched generously in thick glossy sweet-spicy peanut gravy and showered with sesame seeds, every bite captured Malaysia's joyful blend of flavors.",
+      "visualBrief": "Foreground: Vibrant close-up of a metal plate piled generously with chopped golden cucur udang prawn fritters, shredded crisp green cucumber, pale jicama (sengkuang), yellow hard-boiled egg quarters, and fried tofu bathed richly in glossy deep-amber sweet peanut kuah rojak sprinkled with crushed peanuts. Midground: Classic Malaysian roadside wooden-and-glass rojak pushcart lit by a glowing bulb, displaying mounds of crimson-orange crispy fritters, hanging stainless scissors, and a deep pot of thick peanut sauce. Background: Warm violet-amber twilight sky over a coastal Penang/town esplanade with swaying casuarina trees and glowing streetlights. Lighting: Warm tungsten showcase glow glistening off rich thick peanut sauce and crispy golden fritters against dusky violet skies. Thumbnail silhouette: Glowing glass roadside snack cart piled with fiery golden fritters beside a saucy vibrant plate.",
+      "palette": [
+        "#B85D28",
+        "#E6A634",
+        "#4E9448",
+        "#353B5C",
+        "#F4EAD6"
+      ],
+      "tags": [
+        "food",
+        "rojak",
+        "pasembur",
+        "penang",
+        "dusk"
+      ]
+    },
+    {
+      "id": 70,
+      "slug": "mamak-guitar-lepak",
+      "chapterId": "mamak-nights-supper",
+      "chapterIndex": 7,
+      "row": 14,
+      "col": 5,
+      "title": "3 AM Acoustic Guitar Lepak Session",
+      "localTitle": "Lepak Gitar Akustik 3 Pagi",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "serene",
+      "memory": "Long after the football crowd went home and the street fell hushed to distant insects and a lone ceiling fan, the best talks happened at 3 AM over half-empty teh tarik glasses. Someone pulled a scuffed acoustic guitar from a car boot and strummed old Malay rock ballads and Mandarin classics softly beneath a pale tropical moon.",
+      "visualBrief": "Foreground: Intimate quiet circle of four old friends seated relaxed in iconic Malaysian red and blue plastic chairs around a corner outdoor metal table cluttered with half-finished teh tarik mugs, an old silver Nokia-era phone, and car keys; one friend cradles a warm honey-wood acoustic guitar mid-chord, head tilted softly in song. Midground: Quiet empty corner mamak awning with softly dimmed warm fluorescent tube and stray reflections along damp sleeping tarmac. Background: Deep serene midnight-indigo sky cradling a luminous pale crescent moon and tall slender silhouettes of roadside palms. Lighting: Soft intimate pool of warm cafe light wrapping around the wooden guitar and friends' silhouettes inside vast peaceful night blue. Thumbnail silhouette: Warm lit circle of friends with an acoustic guitar glowing peacefully beneath a dark tropical moonlit sky.",
+      "palette": [
+        "#161F33",
+        "#D98E42",
+        "#C93E3E",
+        "#F4DFB0",
+        "#4A648C"
+      ],
+      "tags": [
+        "mamak",
+        "lepak",
+        "friendship",
+        "music",
+        "night"
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "balik-kampung-highway-jam",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 15,
+      "col": 1,
+      "title": "Red Tail Lights on the Balik Kampung Highway",
+      "localTitle": "Lampu Merah Lebuhraya Balik Kampung",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "bittersweet",
+      "memory": "Even crawled to a standstill along the North-South Expressway the night before Hari Raya or Chinese New Year, nobody truly minded the jam because every car carried the same longing to go home. Twin rivers of ruby brake lights and pearly headlights wound endlessly between dark forested hills while festive songs played from every radio.",
+      "visualBrief": "Foreground: Elevated sweeping viewpoint overlooking a graceful S-curve of Malaysia's North-South Expressway (Lebuhraya Utara-Selatan) stretching from foreground deep into misty hills; the northbound lanes blaze into an unbroken hypnotic ribbon of glowing crimson taillight trails and sparkling red orbs, balanced by a slender parallel ribbon of crisp white-gold oncoming headlights beside green highway distance signage ('IPOH / ALOR SETAR'). Midground: Lush dark emerald rainforest ridges and misty jungle slopes flanking the illuminated asphalt ribbon. Background: Breathtaking deep twilight blue-violet sky melting into a soft lingering apricot horizon glow with a faint silver crescent moon. Lighting: Luminous long-exposure crimson and pearl light rivers carving dramatically through deep velvet dusk landscape. Thumbnail silhouette: Iconic glowing S-curve river of bright crimson taillights winding gracefully through dark misty twilight hills.",
+      "palette": [
+        "#192138",
+        "#E82C2A",
+        "#F7E4B5",
+        "#2B4A3C",
+        "#6A5480"
+      ],
+      "tags": [
+        "balik-kampung",
+        "highway",
+        "journey",
+        "dusk",
+        "iconic"
+      ]
+    },
+    {
+      "id": 72,
+      "slug": "old-penang-ferry-deck",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 15,
+      "col": 2,
+      "title": "Crossing the Sea on the Old Penang Ferry",
+      "localTitle": "Feri Lama Pulau Pinang",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "bittersweet",
+      "memory": "Rolling down the car window on the rumbling lower deck or climbing straight up to lean against the iconic yellow-and-green railing of the old Penang double-decker ferry was pure homecoming magic. Warm salty breeze whipped your hair as white foam churned below and George Town's glowing shoreline drifted closer in sunset gold.",
+      "visualBrief": "Foreground: Standing on the weathered planked upper deck beside the unmistakable bright saffron-yellow and forest-green painted iron railings, life buoy ring, and wooden bench of the historic double-decker Penang ferry; a silhouetted family leans peacefully along the rail looking out across sparkling water. Midground: Rippling turquoise-and-gold Penang Strait waves churning with white wake trails and swooping white sea gulls. Background: Iconic sunset silhouette of George Town's heritage waterfront, slender cylindrical Komtar tower, distant graceful cables of the Penang Bridge, and a blazing golden-coral sky melting into sea horizon. Lighting: Radiant warm golden-hour sunset casting rich amber reflections across waves and classic painted yellow ferry rails. Thumbnail silhouette: Iconic yellow-and-green double-decker ferry railing framing sparkling golden waves and distant bridge and island skyline.",
+      "palette": [
+        "#F2B830",
+        "#2A6B46",
+        "#E87A3C",
+        "#2C5E8A",
+        "#F7E4BD"
+      ],
+      "tags": [
+        "penang",
+        "ferry",
+        "journey",
+        "heritage",
+        "golden-hour"
+      ]
+    },
+    {
+      "id": 73,
+      "slug": "proton-saga-kancil-trip",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 15,
+      "col": 3,
+      "title": "Family Road Trip in a Proton Saga & Kancil",
+      "localTitle": "Proton Saga & Kancil Jalan Kampung",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "warm",
+      "memory": "Somehow five family members, three bags of baju raya, and tins of festive biscuits always fit inside dad's trusty boxy first-generation Proton Saga or mum's zippy metallic-teal Perodua Kancil. With windows cracked for fresh kampung air and old cassette ballads crackling from the dashboard, the trunk road stretched joyfully beneath endless palms.",
+      "visualBrief": "Foreground: Crisp nostalgic rear-three-quarter view of an unmistakable boxy 1990s first-generation silver-white Proton Saga sedan cruising smoothly down a sunlit two-lane Malaysian coastal/trunk road, followed cheerfully by a cute compact teal Perodua Kancil; through the rear Saga window peek luggage bags, a hanging decorative ketupat charm on the mirror, and waving kid hands. Midground: Sweeping roadside groves of slender green coconut palms, wooden roadside fruit stall, and warm sunlit asphalt painted with crisp white center stripes. Background: Majestic piled white tropical cumulus clouds floating over a vivid cerulean sky and hazy blue mountain ridge ahead. Lighting: Bright optimistic tropical road-trip sunshine glinting cleanly off vintage boxy car silhouettes and windshield glass. Thumbnail silhouette: Iconic retro boxy white Proton Saga and tiny teal Kancil rolling along a sunny palm-fringed highway.",
+      "palette": [
+        "#5AA3D9",
+        "#ECE9E2",
+        "#2C8A88",
+        "#3F7D42",
+        "#E8B654"
+      ],
+      "tags": [
+        "proton-saga",
+        "kancil",
+        "road-trip",
+        "90s",
+        "balik-kampung"
+      ]
+    },
+    {
+      "id": 74,
+      "slug": "rr-tapah-midnight-stop",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 15,
+      "col": 4,
+      "title": "Pit Stop at R&R Tapah at Midnight",
+      "localTitle": "Singgah R&R Tapah Tengah Malam",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "Half-asleep in the backseat at 1 AM, the sudden splash of warm amber highway lights meant only one thing: R&R Tapah. Stepping out barefoot into cool Perak night air to stretch stiff legs, smell fresh grilled corn, buy hot kopi and local pomelo fruit, and climb back beneath a cozy blanket felt strangely comforting.",
+      "visualBrief": "Foreground: Wide warm-lit parking bay of a classic Malaysian PLUS highway R&R rest area at midnight—a family stretching peacefully beside an open-doored sedan under glowing tall orange sodium floodlights, holding steaming paper coffee cups and a bag of sweet corn. Midground: Iconic pitched-roof open-air R&R food court pavilion glowing warmly with bright stall signs ('BUAH-BUAHAN TEMPATAN', 'SURAU', 'MEDAN SELERA'), vending machines, and a gleaming idling intercity express bus parked alongside. Background: Dark towering emerald-black silhouette of the Titiwangsa rainforest hills rising mysteriously behind the lit sanctuary beneath a starry indigo night sky. Lighting: Warm comforting amber oasis glow carved dramatically out of cool deep jungle midnight darkness. Thumbnail silhouette: Glowing pitched-roof highway rest pavilion and warm sodium lamps nestled beneath massive dark rainforest hills.",
+      "palette": [
+        "#161E2E",
+        "#F2A438",
+        "#F7E2B2",
+        "#2C5E44",
+        "#546B8C"
+      ],
+      "tags": [
+        "highway",
+        "rr-tapah",
+        "balik-kampung",
+        "night",
+        "journey"
+      ]
+    },
+    {
+      "id": 75,
+      "slug": "ktm-jungle-railway-window",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 15,
+      "col": 5,
+      "title": "Swaying Through Jungle on the KTM Sleeper",
+      "localTitle": "Tingkap Keretapi KTM Merentas Hutan",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "serene",
+      "memory": "Rocked gently by the metallic 'clackety-clack' of old KTM intercity rails, you woke inside the blue-curtained sleeper berth as mist parted over Kelantan and Pahang's ancient limestone cliffs. Watching endless oil palms, rustic timber bridges, and wooden stations glide slowly past the humming carriage window felt timeless.",
+      "visualBrief": "Foreground: Framing view from inside a vintage Keretapi Tanah Melayu passenger carriage looking straight out a wide rounded-corner aluminum train window draped with a softly fluttering retro sky-blue fabric curtain; on the narrow fold-down seat table rests a paper cup of hot teh tarik and a crisp red-and-white printed KTM train ticket. Midground: Sweeping outside vista of dewy emerald oil palm estates, wooden kampung houses beside red-earth tracks, and lush tropical riverbanks gently motion-blurred by travel. Background: Towering dramatic pale limestone karst hills rising majestically through ribbons of golden morning mist beneath pale apricot-blue dawn light. Lighting: Luminous golden morning light pouring directly through the framed train window across cool blue interior seat fabric. Thumbnail silhouette: Classic rounded train window with fluttering blue curtain framing misty dramatic limestone cliffs and emerald palms.",
+      "palette": [
+        "#3A72A8",
+        "#3B7A4A",
+        "#F2C66D",
+        "#8FA8B8",
+        "#E8E4D8"
+      ],
+      "tags": [
+        "ktm",
+        "train",
+        "journey",
+        "pahang",
+        "kelantan",
+        "serene"
+      ]
+    },
+    {
+      "id": 76,
+      "slug": "kedah-sekinchan-paddy-fields",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 16,
+      "col": 1,
+      "title": "Golden Paddy Fields of Kedah & Sekinchan",
+      "localTitle": "Sawah Padi Menguning Waktu Senja",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "golden-hour",
+      "mood": "serene",
+      "memory": "Nothing captures the open-hearted expanse of Malaysia like cycling down a narrow earthen bund between rippling seas of ripening golden-emerald rice stalks. As warm breeze bowed the heavy grain heads in silent waves, flocks of snowy egrets lifted toward distant violet peaks under a blazing amber sky.",
+      "visualBrief": "Foreground: Lush textured sea of heavy golden-yellow and fresh lime-green ripening paddy stalks swaying in gentle wind waves on both sides of a narrow straight earthen bund path leading into the distance, with a classic retro mint-green bicycle resting peacefully along the grassy edge beside a tiny wooden stilts shelter (pondok sawah). Midground: Crisp glassy irrigation canal reflecting fiery sunset clouds and a graceful flock of white egrets taking flight above the golden sea. Background: Majestic distant purple-blue mountain silhouette (Gunung Jerai style) crowned by sweeping apricot, tangerine, and rose sunset clouds. Lighting: Radiant low golden-hour backlight making every individual rice stalk glow like spun gold across an expansive horizon. Thumbnail silhouette: Straight vanishing bund road and parked bicycle cutting through a glowing golden paddy ocean beneath a dramatic violet peak.",
+      "palette": [
+        "#E8B634",
+        "#6B9C3E",
+        "#E67238",
+        "#5E4F7A",
+        "#F7E5B8"
+      ],
+      "tags": [
+        "kedah",
+        "sekinchan",
+        "paddy-fields",
+        "landscape",
+        "golden-hour"
+      ]
+    },
+    {
+      "id": 77,
+      "slug": "sarawak-river-ferry-crossing",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 16,
+      "col": 2,
+      "title": "Crossing a Sarawak River by Wooden Ferry",
+      "localTitle": "Feri Sungai Sarawak Waktu Senja",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "serene",
+      "memory": "Before concrete bridges spanned Sarawak's mighty rivers, every journey home slowed down to the comforting diesel rumble of the open river ferry. Stepping out onto the creaking steel-and-timber deck beside lined-up pickup trucks and motorbikes, cool dusk wind carried the earthy scent of wide brown waters and lush nipah palms.",
+      "visualBrief": "Foreground: Open weathered steel-and-wooden-plank vehicular deck of a classic 1990s Sarawak river ferry (Batang Lupar / Rajang style) chugging steadily across broad calm water—two compact cars and a line of local kapcai motorbikes parked snugly behind the heavy iron safety chain while passengers lean peacefully by the rail. Midground: Vast glassy golden-amber-and-chocolate expanse of the mighty Bornean river reflecting fiery pink-orange sunset streaks and white ferry wake ripples. Background: Lush wild shoreline silhouette of feathery nipah palms, towering rainforest canopy, and warm tiny yellow porch lights beginning to twinkle from a wooden riverside kampung. Lighting: Soft nostalgic dusk glow gilding the immense river surface while warm ferry wheelhouse bulbs flicker awake. Thumbnail silhouette: Open timber-and-steel river ferry deck loaded with cars crossing a vast golden-pink Bornean sunset river.",
+      "palette": [
+        "#C96E3C",
+        "#7A5236",
+        "#2E5442",
+        "#F2BD5C",
+        "#3A3B5E"
+      ],
+      "tags": [
+        "sarawak",
+        "borneo",
+        "river-ferry",
+        "journey",
+        "dusk"
+      ]
+    },
+    {
+      "id": 78,
+      "slug": "cameron-highlands-tea-mist",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 16,
+      "col": 3,
+      "title": "Misty Morning Tea Hills of Cameron Highlands",
+      "localTitle": "Bukit Teh Berkabut Cameron Highlands",
+      "era": "1990s–2000s",
+      "timeOfDay": "dawn",
+      "mood": "serene",
+      "memory": "Winding up narrow mossy mountain bends with the car air-conditioning switched off and windows rolled all the way down meant cool sweater weather had arrived. Stepping onto a balcony above velvety emerald waves of tea bushes half-draped in pearlescent dawn mist while sipping hot Boh tea felt like touching heaven.",
+      "visualBrief": "Foreground: Flowing sculptural rolling terraces of plush velvety emerald-and-chartreuse tea bushes sculpted organically across steep hillsides, glistening with crisp morning dew and crisscrossed by tiny red-earth plucking paths. Midground: Translucent silvery-white mountain mist drifting softly through the green valley folds, partially cradling a charming white-and-terracotta timber highland tea house perched along a ridge. Background: Layered receding jade-to-slate mountain ranges of Pahang rising gently into cool pearlescent dawn clouds broken by soft pale golden rays. Lighting: Cool crisp mountain dawn mist illuminated gently by warm pale sunlight sliding across velvety emerald ridges. Thumbnail silhouette: Sweeping sculptural emerald waves of terraced tea hills laced with luminous white valley mist.",
+      "palette": [
+        "#2E6E46",
+        "#7AB85C",
+        "#DCE8ED",
+        "#B84C38",
+        "#F4DFB0"
+      ],
+      "tags": [
+        "cameron-highlands",
+        "pahang",
+        "tea-plantation",
+        "landscape",
+        "dawn"
+      ]
+    },
+    {
+      "id": 79,
+      "slug": "genting-cable-car-fog",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 16,
+      "col": 4,
+      "title": "Drifting Into Clouds on the Genting Cable Car",
+      "localTitle": "Kereta Kabel Genting Menembusi Awan",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "playful",
+      "memory": "Hands pressed wide against chilly scratched Perspex windows, every Malaysian kid thrilled as the bright yellow-and-red gondola climbed swiftly up steel cables above ancient rainforest treetops. Suddenly thick milky highland clouds swallowed the glass completely, turning the quiet swing into a magical voyage into the sky.",
+      "visualBrief": "Foreground: Iconic cheerful bright-crimson and sunshine-yellow 1990s Genting Skyway gondola cabin suspended diagonally along taut dark steel suspension cables, gliding directly into swirling luminous white mountain cloud banks; faint excited kid silhouettes peering out through beaded cool windows. Midground: Massive tall steel cable-car pylon fading gracefully upward into dense pearl-white mountain fog as a second tiny colorful gondola disappears ahead into the mist. Background: Deep misty emerald rainforest canopy falling steeply below into cool blue-grey mountain depths. Lighting: Ethereal cool glowing cloud-light enveloping bright primary-colored gondola panels in dreamlike misty contrast. Thumbnail silhouette: Bright red-and-yellow cable car suspended on diagonal steel lines drifting straight into glowing white highland clouds.",
+      "palette": [
+        "#D93232",
+        "#F4C430",
+        "#E4EDF2",
+        "#355E4B",
+        "#6A8296"
+      ],
+      "tags": [
+        "genting",
+        "cable-car",
+        "family-trip",
+        "90s",
+        "clouds"
+      ]
+    },
+    {
+      "id": 80,
+      "slug": "kampung-baru-klcc-dusk",
+      "chapterId": "journeys-malaysian-landscapes",
+      "chapterIndex": 8,
+      "row": 16,
+      "col": 5,
+      "title": "Twin Towers From a Kampung Baru Porch",
+      "localTitle": "Menara Berkembar dari Kampung Baru",
+      "era": "Late 1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "warm",
+      "memory": "Nowhere else captures Malaysia's heart quite like twilight in Kampung Baru, where carved wooden Malay house roofs, swaying banana fronds, and sizzling satay stalls sit directly beneath the gleaming silver spires of the Petronas Twin Towers. Old warmth and soaring dreams glow side by side under the same violet evening sky.",
+      "visualBrief": "Foreground: Silhouette and warmly lit eaves of a traditional wooden Kampung Baru house with scalloped wooden fascia trim (papan cantik), lush dark coconut palm fronds, tangled neighborhood utility wires, and warm amber glowing porch lamps. Midground: Cozy cluster of pitched terracotta and zinc village rooftops nestled amid tropical greenery with wisps of evening cooking smoke rising softly. Background: Rising dramatically and unmistakably directly behind the village rooftops stand the iconic gleaming silver-blue Petronas Twin Towers connected by their luminous skybridge, glowing proudly against a rich royal-violet, magenta, and deep amber Malaysian twilight sky. Lighting: Warm intimate golden village lamps in the foreground contrasting harmoniously with radiant cool-silver skyscraper illumination against violet dusk. Thumbnail silhouette: Traditional wooden kampung roofs and swaying palms framing the unmistakable glowing silver Petronas Twin Towers against violet twilight.",
+      "palette": [
+        "#2E264A",
+        "#C45B78",
+        "#DCE8F2",
+        "#F2A842",
+        "#264034"
+      ],
+      "tags": [
+        "kl",
+        "kampung-baru",
+        "petronas-towers",
+        "heritage",
+        "dusk"
+      ]
+    },
+    {
+      "id": 81,
+      "slug": "lighting-pelita-malam-raya",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 17,
+      "col": 1,
+      "title": "Lighting Pelita & Panjut Before Raya",
+      "localTitle": "Nyalakan Pelita Malam Tujuh Likur",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "During the final ten nights of Ramadan, cousins scrambled with kerosene bottles and matchboxes to line the entire kampung fence with tin and bamboo pelita lamps. The moment each cloth wick caught fire, golden dancing flames transformed the dark village path into a constellation welcoming everyone home for Raya.",
+      "visualBrief": "Foreground: Close-up warm glowing tin and split-bamboo kerosene oil lamps (pelita buluh) mounted atop wooden stakes lining both sides of a curving kampung earth path, bright teardrop amber-gold flames flickering softly with wisps of smoke as a wooden matchstick touches a freshly lit wick. Midground: Glowing golden ribbon of dozens of twinkling pelita lamps winding right up toward the wooden stairs of a traditional stilt Malay house lit warmly from within. Background: Deep velvety midnight-blue tropical sky framed by dark coconut palm silhouettes and a crisp luminous silver crescent moon. Lighting: Enchanting warm golden firelight pools illuminating dark garden greenery and casting magical starry halos in the humid night. Thumbnail silhouette: Glowing curving constellation of warm golden flickering pelita flames leading up to a lit kampung house beneath a crescent moon.",
+      "palette": [
+        "#141D33",
+        "#F7B538",
+        "#FFDF78",
+        "#C85A24",
+        "#2B4A38"
+      ],
+      "tags": [
+        "hari-raya",
+        "pelita",
+        "kampung",
+        "festive",
+        "night"
+      ]
+    },
+    {
+      "id": 82,
+      "slug": "weaving-ketupat-rendang",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 17,
+      "col": 2,
+      "title": "Weaving Ketupat & Simmering Rendang",
+      "localTitle": "Anyam Ketupat & Kacau Rendang",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "warm",
+      "memory": "The Eve of Raya smelled richly of toasted coconut kerisik, lemongrass, and slow-simmering beef rendang stirred lazily in a giant iron kawah behind the house. Up on the shaded wooden porch, nimble grandmothers guided clumsy small fingers twisting pale-green young coconut fronds into neat diamond ketupat pouches.",
+      "visualBrief": "Foreground: Hands weaving fresh glossy chartreuse-and-ivory young coconut palm ribbons (daun palas / daun kelapa) into crisp diamond-patterned ketupat casings atop a woven mengkuang mat surrounded by completed bundles of hanging ketupat tied in bunches. Midground: In the sunlit kampung backyard just beyond the porch, a massive blackened iron kawah wok sits over crackling firewood while rich dark-amber caramelized beef rendang simmers gently, stirred with a long wooden paddle sending warm fragrant steam into golden light. Background: Rustic timber kampung kitchen walls, banana leaves, and warm afternoon foliage. Lighting: Warm sunlit golden-green porch glow balancing rich dark woodfire hearth tones. Thumbnail silhouette: Crisp woven diamond green ketupat pouches gleaming beside a steaming backyard woodfire rendang wok.",
+      "palette": [
+        "#7BB844",
+        "#5E321C",
+        "#D98A32",
+        "#E8DFC8",
+        "#355E34"
+      ],
+      "tags": [
+        "hari-raya",
+        "ketupat",
+        "rendang",
+        "family",
+        "heritage"
+      ]
+    },
+    {
+      "id": 83,
+      "slug": "bunga-api-sparklers-yard",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 17,
+      "col": 3,
+      "title": "Sparklers (Bunga Api) in the Front Yard",
+      "localTitle": "Main Bunga Api di Halaman Rumah",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "Whether celebrating Hari Raya, Chinese New Year, or Deepavali, the happiest sound after dinner was the sharp metallic hiss of handheld iron sparklers igniting in the front yard. Cousins raced barefoot across the porch tracing bright golden figure-eights and glowing hearts into the dark tropical sky.",
+      "visualBrief": "Foreground: Joyful silhouettes of Malaysian children in colorful festive baju kurung, baju Melayu, and casual tees holding slender iron wire sparklers (bunga api) bursting into dazzling star-shaped starbursts of white-gold sparks and swirling luminous long-exposure golden light ribbons etched across the night air. Midground: Front porch of a cozy suburban house glowing warmly with fairy lights, open sliding doors, and stacked red plastic open-house chairs beside potted plants. Background: Deep indigo starry festive evening sky accented by tiny distant colorful fireworks blooming softly above neighborhood rooftops. Lighting: Brilliant radiant white-gold sparkler starbursts illuminating laughing faces against velvety indigo night. Thumbnail silhouette: Dazzling golden-white sparkler starbursts and glowing swirling light trails danced across an indigo yard.",
+      "palette": [
+        "#161C33",
+        "#FFF3B0",
+        "#F7B538",
+        "#E66838",
+        "#3D6E8C"
+      ],
+      "tags": [
+        "festive",
+        "bunga-api",
+        "sparklers",
+        "childhood",
+        "night"
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "lion-dance-cny-street",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 17,
+      "col": 4,
+      "title": "Lion Dance & Shredded Red Firecrackers",
+      "localTitle": "Tarian Singa & Mercun Tahun Baru Cina",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "festive",
+      "memory": "Before you even saw the troupe round the corner, thunderous bass drums and clashing brass cymbals rattled the neighborhood windows and brought everyone rushing to the gate. The gleaming red-and-gold Southern lion leaped high to pluck lucky green lettuce and an ang pow, leaving trails of smoky crimson firecracker confetti across the tarmac.",
+      "visualBrief": "Foreground: Dynamic leaping ornate Malaysian Southern Lion Dance head painted in blazing imperial crimson, metallic gold, white fluffy fur trim, and wide expressive blinking eyes, reaching gracefully upward toward a suspended bunch of crisp green lettuce and a red ang pow packet dangling from a shop awning; festive shredded scarlet firecracker paper confetti flutters everywhere through faint white celebratory smoke. Midground: Troupe musicians beating a massive red-and-gold Chinese drum and clashing bright brass cymbals surrounded by cheering neighborhood families. Background: Sunlit heritage shophouse street hung diagonally with glowing crimson paper lanterns and golden calligraphy banners. Lighting: Bright exuberant morning sunshine catching sparkling gold sequins, crimson silks, and drifting celebratory smoke. Thumbnail silhouette: Radiant red-and-gold leaping lion head surrounded by fluttering crimson confetti and glowing red lanterns.",
+      "palette": [
+        "#D92323",
+        "#F4C22C",
+        "#F5F2EB",
+        "#3E8C44",
+        "#2B2628"
+      ],
+      "tags": [
+        "cny",
+        "lion-dance",
+        "chinese-malaysian",
+        "festive",
+        "morning"
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "tossing-yee-sang-reunion",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 17,
+      "col": 5,
+      "title": "Tossing Yee Sang at Reunion Dinner",
+      "localTitle": "Lou Hei Yee Sang Makan Besar",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "'Huat ah! Lou hei!' Reaching simultaneously from every side of the giant round dining table, three generations lifted wooden chopsticks skyward in joyful chaos, shouting blessings louder with every toss. Rainbow ribbons of shredded radish, coral salmon, emerald pickled ginger, and crunchy golden pillows rained joyfully across the red tablecloth.",
+      "visualBrief": "Foreground: Vibrant dynamic overhead / high-angle composition of a giant round Chinese reunion platter resting on an imperial red tablecloth: seven pairs of wooden chopsticks reaching radially inward from every edge, lifting an exuberant swirling vortex of rainbow Malaysian Yee Sang ingredients high into the air—vivid magenta pickled ginger, bright orange carrot ribbons, white radish shreds, coral salmon slices, emerald lime zest, golden crispy pok chui crackers, and glossy plum sauce glints. Midground: Porcelain tea cups, tiny red ang pow envelopes tucked beside bowls, and gleaming mandarin oranges framing the round tabletop. Background: Warm festive red-and-gold dining room glow surrounding the lively circle of family arms. Lighting: Bright joyful warm dining chandelier light making rainbow shredded vegetables and golden crackers sparkle mid-toss. Thumbnail silhouette: Radial burst of crossed chopsticks tossing a brilliant rainbow explosion of festive ribbons over a circular red table.",
+      "palette": [
+        "#C9262B",
+        "#F2A82E",
+        "#E6528C",
+        "#4CA65A",
+        "#F7EFE0"
+      ],
+      "tags": [
+        "cny",
+        "yee-sang",
+        "reunion",
+        "food",
+        "festive"
+      ]
+    },
+    {
+      "id": 86,
+      "slug": "mid-autumn-cellophane-lanterns",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 18,
+      "col": 1,
+      "title": "Mid-Autumn Cellophane Lanterns (Tanglung)",
+      "localTitle": "Perarakan Tanglung Pesta Kuih Bulan",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "serene",
+      "memory": "On the bright full-moon night of Mid-Autumn, kids marched proudly around the neighborhood taman carrying wire-framed cellophane lanterns shaped like ruby goldfish, rabbits, and starfruits. Inside each fragile glowing shell flickered a real melting wax candle—requiring careful steps so the wind wouldn't blow it out or set the paper alight.",
+      "visualBrief": "Foreground: Three luminous handcrafted wire-and-cellophane traditional Malaysian Mid-Autumn lanterns suspended from slender bamboo sticks carried at child height—a glowing translucent crimson-and-gold goldfish lantern, a bright sapphire-and-emerald butterfly lantern, and a classic pleated accordion paper lantern—each radiating warm real candle-flame light from inside its delicate translucent walls. Midground: Silhouettes of smiling kids strolling gently down a quiet Malaysian taman lane lined with tiny melted wax candles perched along brick garden fences. Background: Vast luminous deep midnight-blue sky dominated by a giant glowing silver-pearl harvest full moon veiled by delicate wispy clouds. Lighting: Jewel-like stained-glass cellophane glow radiating intimately against tranquil silver moonlight and deep indigo twilight. Thumbnail silhouette: Radiant glowing red goldfish and colorful cellophane lanterns floating gracefully beneath a huge silver full moon.",
+      "palette": [
+        "#192340",
+        "#E8383B",
+        "#F7C844",
+        "#2E9E8A",
+        "#F2F4F8"
+      ],
+      "tags": [
+        "mid-autumn",
+        "tanglung",
+        "lanterns",
+        "childhood",
+        "night"
+      ]
+    },
+    {
+      "id": 87,
+      "slug": "morning-deepavali-kolam",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 18,
+      "col": 2,
+      "title": "Drawing Morning Deepavali Kolam",
+      "localTitle": "Melukis Kolam Pagi Deepavali",
+      "era": "1990s–2000s",
+      "timeOfDay": "morning",
+      "mood": "festive",
+      "memory": "Even before breakfast on Deepavali morning, the front tiled porch bloomed with intricate symmetry as colored rice grains trickled smoothly between pinched fingers. Completing the vibrant peacock and lotus kolam beside rows of flickering clay agal oil lamps and fresh mango-leaf doorway garlands made the whole house glow with welcome.",
+      "visualBrief": "Foreground: Crisp elevated three-quarter view of a breathtaking symmetrical Malaysian Deepavali kolam spread across cool cream porch tiles—an ornate mandala of stylized peacock feathers and blooming lotus petals crafted from vivid granular dyed rice in radiant magenta, turquoise, marigold gold, emerald, and snowy white, with small brass bowls of colored rice nearby and a gentle hand pinching the final golden border detail. Midground: Neatly arranged terracotta clay oil lamps (agal vilakku) flickering gently along the kolam rim beneath a doorway hung with fresh green mango leaves and bright orange marigold garlands. Background: Warm golden Deepavali morning sunlight flooding across the welcoming open front porch. Lighting: Bright festive morning sunshine highlighting vibrant colored rice texture and soft golden clay-lamp flames. Thumbnail silhouette: Radiant symmetrical multicolor peacock-and-lotus rice mandala ringed by glowing clay oil lamps.",
+      "palette": [
+        "#D92B7A",
+        "#1C9E9A",
+        "#F4B424",
+        "#388E46",
+        "#F5EFE0"
+      ],
+      "tags": [
+        "deepavali",
+        "kolam",
+        "indian-malaysian",
+        "festive",
+        "morning"
+      ]
+    },
+    {
+      "id": 88,
+      "slug": "festive-kuih-jars-table",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 18,
+      "col": 3,
+      "title": "Red-Lid Jars of Kuih Raya, Murukku & Kapit",
+      "localTitle": "Balang Kuih Raya, Murukku & Kuih Kapit",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "cozy",
+      "memory": "Every Malaysian festival announced itself on the living room coffee table the instant transparent plastic jars crowned with iconic red screw-top lids marched out in proud formation. Sneaking extra buttery pineapple tarts, crispy folded kuih kapit love letters, and spiral murukku while adults chatted was a cross-cultural childhood art.",
+      "visualBrief": "Foreground: Classic nostalgic Malaysian living room coffee table draped in a delicate embroidered white lace runner lined tightly with iconic clear cylindrical festive cookie jars topped with bright scarlet screw-on lids—distinctly showing golden jam-centered pineapple tarts (tart nenas), pale-green floral kuih bangkit, folded triangular crispy kuih kapit love letters, swirling golden-spiced murukku, and chocolate almond London cookies, flanked by crisp emerald green duit raya packets and scarlet ang pow envelopes. Midground: Vintage floral cushioned teak sofa edge and tall glass carafe of icy pink sirap bandung. Background: Sunlit festive Malaysian living room curtains catching warm afternoon breeze. Lighting: Warm afternoon daylight sparkling cleanly off glossy red plastic jar lids and golden buttery pastries. Thumbnail silhouette: Iconic lineup of bright red-lidded clear jars brimming with diverse golden festive treats on lace cloth.",
+      "palette": [
+        "#D62B2B",
+        "#E8B03C",
+        "#2E7D4E",
+        "#F5EFE2",
+        "#8C522E"
+      ],
+      "tags": [
+        "festive",
+        "kuih-raya",
+        "murukku",
+        "kuih-kapit",
+        "muhibbah"
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "gawai-kaamatan-longhouse-night",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 18,
+      "col": 4,
+      "title": "Gawai & Kaamatan Harvest Glow",
+      "localTitle": "Malam Gawai & Kaamatan di Ruai",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "festive",
+      "memory": "As May and June harvest winds swept across Sabah and Sarawak, bronze gongs echoed warmly through the timber hills and longhouse ruai galleries came alive with shared abundance. Seated on hand-woven rattan mats framed by intricate crimson-and-gold pua kumbu textiles, families toasted the new harvest beneath endless Bornean stars.",
+      "visualBrief": "Foreground: Long warmly lit polished timber gallery (ruai) of a traditional Bornean longhouse laid with intricately patterned woven rattan mats, gleaming hand-beaten brass gongs hanging from carved wooden beams, steaming green bamboo tubes of pansuh harvest cooking, and colorful woven trays of fragrant hill rice and cakes. Midground: Graceful silhouettes of celebrants in traditional black-gold-crimson Bornean woven beadwork and feathered headgear sharing joyful harvest dances and warm music beneath hung crimson-and-ochre pua kumbu textiles. Background: Open timber verandah overlooking dark misty rainforest silhouettes illuminated by a vast luminous starry Bornean night sky. Lighting: Rich warm amber lantern and hearth glow animating polished hardwood, burnished bronze gongs, and woven crimson textiles. Thumbnail silhouette: Warm timber longhouse gallery glowing with suspended brass gongs, crimson woven textiles, and starry rainforest night.",
+      "palette": [
+        "#B83228",
+        "#E8A838",
+        "#5E3822",
+        "#1B2636",
+        "#3E7548"
+      ],
+      "tags": [
+        "sabah",
+        "sarawak",
+        "gawai",
+        "kaamatan",
+        "borneo",
+        "festive"
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "malaysian-rumah-terbuka",
+      "chapterId": "festive-lights-open-houses",
+      "chapterIndex": 9,
+      "row": 18,
+      "col": 5,
+      "title": "The Malaysian Open House (Rumah Terbuka)",
+      "localTitle": "Kemeriahan Rumah Terbuka Muhibbah",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "festive",
+      "memory": "No invitation card was ever needed—just wide-open iron gates, rented white canopies strung with warm fairy lights, and plastic chairs spilling cheerfully onto the front lawn. Neighbors and school friends in baju Melayu, cheongsam, saree, kurta, and batik piled plates high together, proving belonging is best tasted side by side.",
+      "visualBrief": "Foreground: Welcoming wide-open Malaysian suburban car porch and front lawn transformed for a festive Open House (Rumah Terbuka)—long cloth-draped buffet table gleaming with silver chafing trays of lemang, rendang, satay skewers, murukku, and tall glass dispensers of icy sirap bandung and teh tarik. Midground: Warm joyful gathering of diverse Malaysian friends and multi-generational neighbors dressed in colorful emerald baju kurung, crimson cheongsam, royal-blue kurta, and bright batik shirts laughing around plastic tables under glowing strings of warm yellow bulb garlands. Background: Cozy illuminated link-house facade opening onto a soft coral-violet Malaysian twilight sky and neighboring palms. Lighting: Radiant strings of warm golden fairy lights casting an enveloping glow of fellowship across vibrant traditional colors against soft evening blue. Thumbnail silhouette: Illuminated wide-open front porch and glowing fairy-light canopy uniting colorful multicultural silhouettes around a festive feast.",
+      "palette": [
+        "#F4B83E",
+        "#2A8562",
+        "#D93848",
+        "#3B5EA8",
+        "#2B2C4A"
+      ],
+      "tags": [
+        "open-house",
+        "muhibbah",
+        "unity",
+        "festive",
+        "community"
+      ]
+    },
+    {
+      "id": 91,
+      "slug": "nap-under-kdk-fan",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 19,
+      "col": 1,
+      "title": "Afternoon Nap Under the Green KDK Fan",
+      "localTitle": "Tidur Petang Bawah Kipas KDK",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "serene",
+      "memory": "On sweltering 3 PM afternoons after school, stretching flat on the cool speckled terrazzo living room floor felt like sinking into ice. Looking straight up as the trusty vintage seafoam-green KDK ceiling fan whirred hypnotically at speed 4, sunbeams filtered slowly through wooden louvers until your eyelids surrendered completely.",
+      "visualBrief": "Foreground: Dreamy upward / tilted room perspective from floor level looking up past the edge of a woven pandanus mat and floral bolster toward an iconic vintage Malaysian seafoam-green metal three-blade KDK ceiling fan centered overhead, its spinning blades rendered in a soft translucent circular motion blur with brass central medallion. Midground: Cream plaster ceiling molding, pale mint-and-cream painted wall with vintage framed batik art, and tilted wooden window louvers slicing warm golden afternoon sunlight into parallel glowing diagonal bands across the airy room. Background: Dappled swaying green leaf shadows dancing gently across the cool ceiling plaster. Lighting: Warm hypnotic golden-afternoon slatted sunbeams floating softly through a tranquil shaded tropical room. Thumbnail silhouette: Iconic spinning vintage seafoam-green three-blade ceiling fan radiating calm motion circles framed by warm slatted sunbeams.",
+      "palette": [
+        "#5E9E8C",
+        "#F4EFE0",
+        "#E8B85C",
+        "#85A89B",
+        "#4A665E"
+      ],
+      "tags": [
+        "domestic",
+        "kdk-fan",
+        "afternoon",
+        "serene",
+        "childhood"
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "spiraling-ubat-nyamuk-coil",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 19,
+      "col": 2,
+      "title": "Spiraling Green Ubat Nyamuk Coil",
+      "localTitle": "Lingkaran Ubat Nyamuk Waktu Senja",
+      "era": "1990s–2000s",
+      "timeOfDay": "dusk",
+      "mood": "cozy",
+      "memory": "As dusk settled across the kampung verandah, lighting a dark-green spiraling ubat nyamuk coil tucked safely under the dining table marked the quiet transition into night. That unmistakable earthy, faintly smoky incense curling silver through cool twilight air somehow still brings instant childhood peace.",
+      "visualBrief": "Foreground: Intimate quiet low close-up of an unmistakable dark forest-green spiral mosquito coil (ubat nyamuk) balanced delicately atop its tiny stamped tin stand resting on a vintage porcelain saucer across patterned mosaic verandah tiles; its burnt outer tip glows a vivid fiery-orange ember with delicate pale grey ash and a graceful hypnotic wisp of translucent silver-blue smoke spiraling upward. Midground: Turned wooden leg of a teak verandah chair and worn doorstep threshold. Background: Deep velvety indigo-teal Malaysian evening twilight glowing softly beyond open wooden screen doors with distant warm house light. Lighting: Delicate glowing pinpoint ember illuminating curling smoke wisps against cool deep twilight blues. Thumbnail silhouette: Crisp iconic dark-green geometric spiral tipped with a glowing orange ember releasing a graceful silver smoke ribbon.",
+      "palette": [
+        "#2E5438",
+        "#F25E24",
+        "#A8C0CF",
+        "#1B263B",
+        "#D9CDB8"
+      ],
+      "tags": [
+        "domestic",
+        "ubat-nyamuk",
+        "dusk",
+        "kampung",
+        "cozy"
+      ]
+    },
+    {
+      "id": 93,
+      "slug": "nenek-kampung-house-stilts",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 19,
+      "col": 3,
+      "title": "Grandma's Wooden Kampung House on Stilts",
+      "localTitle": "Rumah Kayu Bertiang Nenek di Kampung",
+      "era": "1990s–2000s",
+      "timeOfDay": "golden-hour",
+      "mood": "warm",
+      "memory": "Rounding the final bend of the red-earth village lane and seeing Nenek's weathered timber stilt house framed by blooming crimson bougainvillea made every adult exhale like a child again. Warm yellow light spilled through open carved wooden shutters while the scent of fried curry leaves welcomed you up the tiled front steps.",
+      "visualBrief": "Foreground: Iconic traditional Malaysian wooden kampung house raised gracefully on sturdy timber stilts with intricately carved decorative eaves (papan cantik), wide-open tall slatted timber window shutters draped in breezy lace curtains, and a welcoming front staircase flanked by terracotta pots of magenta bougainvillea and ferns; beneath the stilts rest stacked firewood, a parked retro bicycle, and two pecking kampung hens. Midground: Lush sandy village yard shaded by arching coconut palms, a fruiting rambutan tree, and a wooden bench. Background: Radiant golden-apricot late afternoon Malaysian sky glowing warmly behind soft green village hills. Lighting: Warm honeyed golden-hour sunlight bathing weathered cinnamon timber boards while cozy amber lamps glow softly inside open windows. Thumbnail silhouette: Classic elevated pitched-roof wooden stilt house with welcoming front stairs glowing golden beneath swaying palms.",
+      "palette": [
+        "#7D4E30",
+        "#E8A646",
+        "#3E7A46",
+        "#D9447A",
+        "#F5E2B8"
+      ],
+      "tags": [
+        "kampung",
+        "architecture",
+        "nenek",
+        "home",
+        "golden-hour"
+      ]
+    },
+    {
+      "id": 94,
+      "slug": "pounding-sambal-lesung-batu",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 19,
+      "col": 4,
+      "title": "Pounding Sambal Belacan in the Lesung Batu",
+      "localTitle": "Tumbuk Sambal Belacan Lesung Batu",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "afternoon",
+      "mood": "warm",
+      "memory": "Every Malaysian kitchen carries its own heartbeat: the steady, rhythmic 'tuk-tuk-tuk' of heavy granite pestle pounding fiery red chilies, toasted belacan, and salt inside a well-worn lesung batu. One squeeze of fragrant green calamansi lime turned the whole kitchen fragrant before lunch even hit the table.",
+      "visualBrief": "Foreground: Heavy speckled dark-grey granite Malaysian mortar and pestle (lesung batu) cushioned atop a folded checkered kitchen towel on a sunlit vintage tiled kitchen counter; inside gleams freshly crushed fiery crimson-orange sambal belacan flecked with chili seeds, surrounded by glossy fresh red bird's-eye chilies (cili padi), halved bright green calamansi limes (limau kasturi), roasted brown belacan cube, and sliced shallots on a weathered wooden chopping board. Midground: Sunlit mosaic kitchen wall with hanging brass strainer and open enamel tin of coarse salt. Background: Warm sunlit kitchen louver window overlooking swaying bright green pandan and curry-leaf shrubs outside. Lighting: Crisp warm tropical window light accentuating speckled rough granite texture, vibrant red chilies, and glossy lime juice droplets. Thumbnail silhouette: Sturdy speckled granite mortar and angled pestle glowing with fiery red sambal surrounded by vivid green limes.",
+      "palette": [
+        "#5A5E63",
+        "#D93228",
+        "#4D9442",
+        "#E6A844",
+        "#F2EAD8"
+      ],
+      "tags": [
+        "kitchen",
+        "sambal",
+        "lesung-batu",
+        "home-cooking",
+        "heritage"
+      ]
+    },
+    {
+      "id": 95,
+      "slug": "kedai-gunting-barber-chair",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 19,
+      "col": 5,
+      "title": "The Old Kedai Gunting Barber Chair",
+      "localTitle": "Kerusi Kedai Gunting Rambut Lama",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "cozy",
+      "memory": "Sitting nervously perched on a smoothed wooden booster plank laid across the chrome armrests of Uncle's emerald-green leather barber chair was a rite of passage before every new school term. Between the rhythmic snip of silver scissors, the cool cloud of fragrant talcum powder, and the slow spin of the striped pole outside, time stood still.",
+      "visualBrief": "Foreground: Iconic heavy vintage Malaysian barber chair upholstered in worn emerald-green vinyl with gleaming chrome armrests fitted with a classic removable smoothed wooden kid-booster plank across the arms and a draped checkered cloth cape. Midground: Wide wooden-framed barbershop mirror reflecting glass bottles of green hair tonic, shiny metal clippers, fluffy wooden talcum-powder brush, framed retro hairstyle poster chart, and a wall-mounted Chinese-Malay lunar tear-off calendar. Background: Open sunny glass-door shopfront framing a classic spinning red-white-and-blue striped barber pole outside against bright warm street light. Lighting: Soft warm shaded barbershop interior contrasting with crisp bright afternoon daylight streaming past the striped spinning pole. Thumbnail silhouette: Classic retro emerald-and-chrome barber chair with wooden booster plank framed before a warm sunlit mirror and striped pole.",
+      "palette": [
+        "#2E6E58",
+        "#C93636",
+        "#E8B654",
+        "#C8D0D8",
+        "#4A3B32"
+      ],
+      "tags": [
+        "heritage",
+        "kedai-gunting",
+        "indian-malaysian",
+        "childhood",
+        "retro"
+      ]
+    },
+    {
+      "id": 96,
+      "slug": "beloved-bantal-busuk-bed",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 20,
+      "col": 1,
+      "title": "Tucking In With a Well-Loved Bantal Busuk",
+      "localTitle": "Peluk Bantal Busuk Waktu Malam",
+      "era": "1990s–2000s",
+      "timeOfDay": "night",
+      "mood": "cozy",
+      "memory": "Faded pale from a thousand nights, slightly lumpy in the middle, and fiercely guarded against anyone threatening to wash it, the childhood bantal busuk held an irreplaceable magic. Hugging that soft, familiar cotton bolster while sheer curtains billowed softly by the grilled window guaranteed safe sleep through any tropical night.",
+      "visualBrief": "Foreground: Tender intimate view of a cozy bedroom bed dressed in a vintage pastel checkered cotton bedspread featuring an unmistakably well-loved, slightly crumpled, faded-floral cylindrical Malaysian bolster pillow (bantal busuk) with soft frayed fabric ties resting warmly beside a folded batik-print blanket and tiny bedside alarm clock. Midground: Tall louvered bedroom window protected by geometric retro wrought-iron grilles with sheer translucent white curtains gently billowing inward on a cool night breeze. Background: Serene silvery-indigo tropical moonlight pouring diagonally across the bedsheets from a peaceful starry sky framed by dark palm leaves outside. Lighting: Soft dreamy silver-blue moonlight blending gently with a tiny warm amber nightlight glow from the hallway crack. Thumbnail silhouette: Soft moonlit bed and beloved faded floral bolster framed cleanly beneath fluttering sheer grilled-window curtains.",
+      "palette": [
+        "#1E2B45",
+        "#8FAAC9",
+        "#F4DFB8",
+        "#D99AA6",
+        "#E8E4DA"
+      ],
+      "tags": [
+        "childhood",
+        "bantal-busuk",
+        "bedroom",
+        "cozy",
+        "night"
+      ]
+    },
+    {
+      "id": 97,
+      "slug": "sarong-buaiyan-porch",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 20,
+      "col": 2,
+      "title": "Swinging in a Sarong Buaiyan on the Porch",
+      "localTitle": "Buaiyan Kain Batik di Beranda",
+      "era": "1990s–2000s",
+      "timeOfDay": "afternoon",
+      "mood": "serene",
+      "memory": "Long before high-tech baby cribs, every Malaysian toddler knew the gentle vertical bounce of a patterned batik sarong hammock hung from a coiled steel spring under the shady porch beam. With a grandmother humming soft lullabies from her rattan chair and bougainvillea petals drifting by, the afternoon melted into timeless calm.",
+      "visualBrief": "Foreground: Vibrant indigo, ochre, and crimson traditional batik sarong folded gracefully into a snug cradle hammock suspended centrally from a coiled metal buaiyan spring and triangular iron hanger hooked to an overhead timber porch beam; a gentle warm hand rests lovingly on its fabric edge to rock it softly. Midground: Classic woven rattan rocking chair tucked beside cool patterned floor tiles scattered with a few fallen magenta bougainvillea petals and a wooden porch railing. Background: Sun-dappled quiet kampung garden overflowing with lush green tropical leaves and warm hazy afternoon sunlight. Lighting: Soft warm shaded porch light illuminating intricate golden batik patterns against sunlit emerald greenery outside. Thumbnail silhouette: Graceful crescent batik sarong cradle hanging centrally from a coiled metal spring in warm porch shade.",
+      "palette": [
+        "#2E4A78",
+        "#D98A36",
+        "#C8424A",
+        "#4A7D4A",
+        "#F2E9D8"
+      ],
+      "tags": [
+        "family",
+        "batik",
+        "buaiyan",
+        "kampung",
+        "serene"
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "maghrib-sky-mosque-silhouette",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 20,
+      "col": 3,
+      "title": "Evening Azan & Mosque Silhouette at Maghrib",
+      "localTitle": "Langit Senja Maghrib & Kubah Masjid",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "dusk",
+      "mood": "serene",
+      "memory": "Every Malaysian child knew the unspoken curfew: the instant the sky ignited in blazing crimson, tangerine, and deep indigo and the resonant Maghrib call floated across rooftops, games ended immediately. Grabbing slippers and bicycles, kids pedaled briskly home as warm porch lights blinked awake beneath the glowing dome.",
+      "visualBrief": "Foreground: Dark peaceful silhouettes of children walking bikes and strolling homeward along a gentle curving kampung lane bordered by slender tall coconut palms and warm glowing wooden house windows. Midground: Graceful architectural silhouette of a traditional Malaysian neighborhood mosque / surau featuring an onion dome crowned with crescent finial and slender minaret softly lit by warm emerald-and-gold interior arches. Background: Breathtaking monumental Malaysian Maghrib twilight sky sweeping smoothly from blazing vermilion-apricot at the horizon through glowing magenta-rose into deep celestial indigo speckled with the first evening star. Lighting: Dramatic awe-inspiring silhouetted foreground popping cleanly against a luminous jewel-toned crimson-to-indigo dusk sky. Thumbnail silhouette: Iconic graceful mosque dome, minaret, and swaying palms silhouetted starkly against a blazing crimson-and-indigo dusk sky.",
+      "palette": [
+        "#241E42",
+        "#C93B52",
+        "#F28B38",
+        "#F7C854",
+        "#1A2230"
+      ],
+      "tags": [
+        "maghrib",
+        "dusk",
+        "mosque",
+        "kampung",
+        "serene"
+      ]
+    },
+    {
+      "id": 99,
+      "slug": "kampung-fireflies-river",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 20,
+      "col": 4,
+      "title": "Fireflies Along the Dark Kampung River",
+      "localTitle": "Kelip-Kelip di Sungai Kampung",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "night",
+      "mood": "serene",
+      "memory": "Drifting silently in a small wooden sampan along a midnight mangrove river in Kuala Selangor or Sabah, the dark berembang trees suddenly began breathing in synchronized golden light. Hundreds of tiny kelip-kelip flickered like living fairy lights mirrored across the black glassy water—reminding you how magical this land truly is.",
+      "visualBrief": "Foreground: Graceful dark silhouette of the curved wooden prow of a quiet Malaysian sampan boat gliding silently across pitch-dark mirror-still river water, parting gentle rippling silver reflections. Midground: Overarching dark silhouettes of riverside berembang mangrove branches lining both banks, magically alive with hundreds of tiny luminous chartreuse-and-golden fireflies (kelip-kelip) pulsing softly like constellations and casting shimmering vertical golden reflection trails across the glossy river surface. Background: Deep velvety starry indigo tropical night sky melting gently into dark misty river bends in the distance. Lighting: Magical bioluminescent golden-lime firefly glow sparkling softly against tranquil midnight emerald-and-indigo darkness. Thumbnail silhouette: Dark wooden sampan gliding between overhanging mangrove banks ablaze with glowing golden fireflies and mirrored water sparkles.",
+      "palette": [
+        "#0F1A2B",
+        "#1E3B36",
+        "#EBF56B",
+        "#F7C844",
+        "#4A7872"
+      ],
+      "tags": [
+        "nature",
+        "kelip-kelip",
+        "fireflies",
+        "river",
+        "serene",
+        "night"
+      ]
+    },
+    {
+      "id": 100,
+      "slug": "coming-home-dinner-table",
+      "chapterId": "quiet-home-coming-back",
+      "chapterIndex": 10,
+      "row": 20,
+      "col": 5,
+      "title": "Coming Home to Dinner on the Table",
+      "localTitle": "Pulang ke Rumah, Lauk Bawah Tudung Saji",
+      "era": "Timeless Malaysia",
+      "timeOfDay": "night",
+      "mood": "warm",
+      "memory": "No matter how far away life carries you, coming home always looks like stepping through the unlocked wooden door from the warm tropical night into a quiet amber-lit kitchen. There on the floral oilcloth table waits a brightly woven tudung saji food cover lifted gently at one rim, shielding warm rice and mother's dishes saved just for you.",
+      "visualBrief": "Foreground: Iconic heartwarming focal composition inside a cozy Malaysian home dining area—a classic circular hand-woven colorful pandanus tudung saji (traditional dome food cover patterned in crimson, turquoise, saffron, and cream geometric diamonds) resting on a floral-printed table oilcloth, tilted slightly open to reveal glowing porcelain bowls of home-cooked curry, fried fish, stir-fried greens, and a single warm steaming plate of white rice waiting beside a ceramic mug and spoon. Midground: Warm wooden dining chairs tucked neatly around the table and a classic framed family wall clock reading late evening. Background: Slightly ajar front wooden house door revealing cool deep-blue starry tropical night and swaying palms outside, emphasizing the tender sanctuary of arriving home. Lighting: Enveloping golden-amber domestic pendant light wrapping the woven tudung saji and steaming meal in deep emotional warmth against cool midnight blue outside the door. Thumbnail silhouette: Radiant colorful geometric woven tudung saji dome lifted gently over steaming warm dishes under an intimate golden lamp.",
+      "palette": [
+        "#F2A842",
+        "#C93B3B",
+        "#2C8582",
+        "#1B263B",
+        "#F7EBD5"
+      ],
+      "tags": [
+        "home",
+        "balik-kampung",
+        "tudung-saji",
+        "family",
+        "belonging",
+        "finale"
+      ]
+    }
+  ]
+}

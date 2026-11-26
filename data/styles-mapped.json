@@ -1,0 +1,1924 @@
+{
+  "version": 1,
+  "styleFamilies": [
+    "Watercolor & Wash",
+    "Woodblock & Print",
+    "Ink & Engraving",
+    "Pop, Comic & Poster",
+    "Folk, Textile & Craft",
+    "Film, Photo & Retro",
+    "Painterly & Mural",
+    "Ceramic, Glass & Mosaic",
+    "Diagram, Map & Code",
+    "Atmospheric & Light"
+  ],
+  "mappings": [
+    {
+      "sceneId": 1,
+      "sceneSlug": "peeling-nasi-lemak",
+      "brushArenaIndex": 94,
+      "brushArenaTitle": "gongbi peony",
+      "brushArenaModel": "Tencent: Hy4 preview",
+      "brushArenaRefJs": "references/brusharena/sketches/094.js",
+      "styleName": "Chinese Gongbi Silk-Wash & Fine Ink",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Gongbi Ink & Mineral Wash",
+      "groundColor": "#F5E9D3",
+      "frameTreatment": "full-bleed-silk-paper",
+      "brushesToUse": [
+        "rotring",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), brush.scaleBrushes(1.8), and lay an aged-silk ground (#F5E9D3) modulated with pale horizontal silk-weave wash strips and subtle marble-table veining using 2H pencil. Build the centered, blooming triangular nasi lemak bungkus in meticulous Gongbi order following ref 094.js: first layer transparent mineral watercolour fills (brush.fill + brush.fillBleed(0.08) + brush.fillTexture(0.25, 0.2)) for the warm brown wax paper flaps (#C69C6D), ribbed emerald banana leaf (#2E6B3E), fluffy ivory coconut rice (#F4EFE1), glossy crimson-lake sambal (#C83228) graded deeper at the center, three translucent cucumber slices, golden peanuts, ikan bilis, and bright yolk half-egg (#F2B830). After every translucent glaze dries, trace unwavering iron-wire outlines of even weight using brush.set('rotring', '#2A251F', 0.45) around every leaf rib, anchovy silhouette, peanut curve, loose red rubber band, and porcelain spoon. Keep edges razor-crisp with zero expressive splashes, adding delicate translucent rising steam wisps with low-opacity cream washes so the vibrant green-and-red lotus center pops cleanly against the serene silk-marble tabletop."
+    },
+    {
+      "sceneId": 2,
+      "sceneSlug": "pulling-teh-tarik-dawn",
+      "brushArenaIndex": 96,
+      "brushArenaTitle": "pulled sugar harbour",
+      "brushArenaModel": "Thinking Machines: Inkling",
+      "brushArenaRefJs": "references/brusharena/sketches/096.js",
+      "styleName": "Molten Pulled-Sugar Translucent Glaze",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Spun-Amber Glaze & Pen",
+      "groundColor": "#1E1424",
+      "frameTreatment": "full-bleed-nocturne",
+      "brushesToUse": [
+        "pen",
+        "HB",
+        "custom:sugarFilament"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), angleMode(DEGREES), brush.scaleBrushes(4), and fill the dawn sky ground with deep indigo-plum (#1E1424) washed upward into cool dawn slate (#2B3A4E) and misty horizon peach. Register a sleek custom 'sugarFilament' pen brush (type:'default', weight:1.4, sharpness:0.95, opacity:235) alongside built-in 'pen' and 'HB', echoing ref 096.js's molten caramel translucency. Paint the dramatic diagonal golden-caramel teh tarik ribbon bridging two tilted brushed-steel mugs using layered translucent brush.fill('#D88C42', 85) and '#8C4A22' glazes with brush.fillBleed(0.25) and brush.fillTexture(0.3, 0.7), sculpting swollen translucent liquid curves and billowing frothy foam (#F7E1B5) in the lower mug. Sweep 30+ tapering brush.flowLine and brush.spline specular highlights in '#FFF5D6' and '#FFD3A8' along the pouring arc, tiny airborne droplets, and shiny steel rims, keeping the warung uncle and zinc awning behind as hushed violet-blue shadows so the luminous spun-amber pour glows like blown glass."
+    },
+    {
+      "sceneId": 3,
+      "sceneSlug": "half-boiled-eggs-kaya-toast",
+      "brushArenaIndex": 21,
+      "brushArenaTitle": "benday soft boiled",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/021.js",
+      "styleName": "Pop-Art Ben-Day Dot Screenprint",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Ben-Day Halftone & Keyline",
+      "groundColor": "#FFFDF8",
+      "frameTreatment": "comic-pop-bleed",
+      "brushesToUse": [
+        "custom:keyline",
+        "marker"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#FFFDF8'), and register ref 021.js's bold graphic 'keyline' brush via brush.add('keyline', {type:'marker', weight:13, scatter:0, opacity:255, spacing:0.12, pressure:[1,1,1], markerTip:false, noise:0}). Crop the composition tightly at a jaunty diagonal showing the iconic green-rimmed white porcelain kopitiam saucer holding two quivering half-boiled eggs with glossy cadmium-gold yolks (#F2A516) swirled with dark kicap ribbons (#4B2E1E), paired with crisp diagonally cut charcoal-striped kaya-butter toast (#C97D3A, #5D8A52) and a red-capped soy bottle corner. Build every midtone and shadow strictly from crisp, mathematically aligned Ben-Day dot matrices drawn via brush.circle grids: bright yellow dots across the background wall, cyan-mint dots shading the porcelain saucer and marble, and magenta-crimson dots in the toast shadows. Leave stark untouched paper white highlight slashes across the egg yolks, melted butter, and soy bottle glass, then lock every shape with unapologetic, uniform black '#16121B' keyline contours."
+    },
+    {
+      "sceneId": 4,
+      "sceneSlug": "morning-pasar-basah",
+      "brushArenaIndex": 7,
+      "brushArenaTitle": "muralist labour epic",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/007.js",
+      "styleName": "Heroic Flow-Field Communal Mural",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Fresco Charcoal & Flow-Wash",
+      "groundColor": "#DBCDAE",
+      "frameTreatment": "fresco-plaster-edge",
+      "brushesToUse": [
+        "charcoal",
+        "2B"
+      ],
+      "p5BrushRecipe": "Set up createCanvas(1200, 1200, WEBGL), translate(-600, -600), and build a warm aged plaster wall ground (#DBCDAE) textured with faint trowel washes and pale ochre scumbles as in ref 007.js. Stage a low-angle, crowded, monumental one-point perspective down the wet morning pasar basah aisle: towering arched market trusses overhead, sloped tiled slabs mounded with silver kembung fish, fiery crimson chilies (#C9362C), and lush leafy kangkung (#3B7A4A), framed by monumental sculpted silhouettes of fishmongers, aunties with baskets, and suspended analog spring scales. Activate brush.field('curved') to weave surging rhythmic brush.flowLine currents uniting hanging pink/red plastic bags, wet concrete reflections, and warm tungsten pendant glows (#E89F38). Model every volumetric form with dense earthy watercolour masses (brush.fill + brush.fillBleed(0.18)), bold directional brush.hatch cross-shading in '2B', and declarative heavy 'charcoal' contours (#16110D) pushing the bustling Malaysian market energy straight past all four canvas edges."
+    },
+    {
+      "sceneId": 5,
+      "sceneSlug": "roti-man-motorbike",
+      "brushArenaIndex": 22,
+      "brushArenaTitle": "instant film snapshot",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/022.js",
+      "styleName": "Faded Polaroid Instant-Film Snapshot",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Instant Film & Spray Grain",
+      "groundColor": "#F4EFDD",
+      "frameTreatment": "polaroid-border",
+      "brushesToUse": [
+        "spray",
+        "2H",
+        "pen"
+      ],
+      "p5BrushRecipe": "Use createCanvas(1200, 1200, WEBGL), translate(-600, -600), and render a tactile off-white Polaroid frame (#F4EFDD) with narrow side/top borders (96px) and a classic wider bottom caption strip (230px), clipping all interior painting cleanly with brush.clip([96, 86, 1008, 884]). Inside the clipped window, follow ref 022.js's drifting instant-film chemistry: shift shadowed asphalt and terrace-gate bars toward cool cyan-teal (#4A8AB8 / #7DA39A), blow sunlit link-house stucco and morning sky into warm yellow-cream overexposure (#FBEEAD), and paint the hero crimson Honda EX5 Roti Man motorbike (#D14334) crowned with its towering stack of golden buns (#E8B059), hanging snack bags, and gleaming brass bulb-horn in soft layered brush.fill washes with brush.fillBleed(0.28). Scatter subtle film grain across the photo using low-opacity 'spray', add a slight warm chemical flash-smear along one upper corner, then unclip (brush.noClip()) and draw a casual slanted handwritten date ('1997') in the bottom strip using vector '2H' pencil splines (never p5 text())."
+    },
+    {
+      "sceneId": 6,
+      "sceneSlug": "sarawak-kolo-mee-morning",
+      "brushArenaIndex": 17,
+      "brushArenaTitle": "willow transfer sea",
+      "brushArenaModel": "Gemini 4 Hydrogen",
+      "brushArenaRefJs": "references/brusharena/sketches/017.js",
+      "styleName": "Cobalt-Blue Kiln-Bled Transferware Bowl",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Transferware Cobalt & Stipple",
+      "groundColor": "#D3DBE0",
+      "frameTreatment": "ceramic-roundel",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "2H",
+        "custom:stippleTip"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), paint a pale cool kopitiam table ground (#D3DBE0) with faint dry-brush '2H' wood/marble grain, and register ref 017.js's custom 'stippleTip' brush (type:'custom', weight:2.2, scatter:2.8, opacity:195, spacing:2.6, square micro-tip). Center a large milky glazed porcelain charger/bowl roundel (#FAF5EA, radius 470) with a soft drop shadow, rimmed by a dense ornamental transferware band of repeating cobalt wave-scrolls and stylized Kuching rooster-bowl motifs (#15326B, #2D59A8). Lay soft kiln-bled cobalt underpainting halos (brush.fillBleed(0.35), low opacity) before drawing the steaming crimped golden kolo mee noodles, char siu slices, scallions, red chopsticks, and ridged iced kopi peng glass in crisp cobalt transfer lines ('rotring') and dense 'stippleTip' tonal shading, letting selective warm golden-ochre and crimson-glaze accents (#E6C26E, #B83333) sing softly inside the nostalgic blue-and-white ceramic medallion."
+    },
+    {
+      "sceneId": 7,
+      "sceneSlug": "banana-leaf-dosai-coffee",
+      "brushArenaIndex": 74,
+      "brushArenaTitle": "copperplate rummer claret",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/074.js",
+      "styleName": "Sepia Copperplate Burin Still-Life",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Copperplate Burin Engraving",
+      "groundColor": "#EAE2D4",
+      "frameTreatment": "copperplate-bevel-mark",
+      "brushesToUse": [
+        "custom:burinHair",
+        "custom:burinFine",
+        "custom:burinHatch",
+        "custom:burinSwell",
+        "custom:burinBold",
+        "custom:burinFlick",
+        "custom:plateBevel"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), ground the sheet in warm antique cotton paper (#EAE2D4) with faint unwiped sepia plate tone, and register ref 074.js's seven custom burin brushes ('burinHair' through 'burinBold', 'burinFlick', and 'plateBevel') with swelling center-pressure curves ([0.12, 1.2, 0.12]). Frame the full-bleed still life inside a crisp bevelled copperplate impression border ('plateBevel' at 55px inset). Build the entire Malaysian morning tableau exclusively through engraved warm sepia-black ink (#150F13, #392D32, #5B4D54) with zero heavy color washes: sculpt the sweeping conical lacy thosai resting on a ribbed banana leaf, the three circular steel chutney katori bowls, and the gleaming hammered-brass davara filter-coffee tumbler crowned with froth using swelling 'burinSwell' contours, dense crosshatched shadows ('burinHatch'), and crisp 'burinFlick' stipple facets—leaving pure untouched '#F8F3EA' paper for the dazzling specular highlights on the hammered brass and frothy rim."
+    },
+    {
+      "sceneId": 8,
+      "sceneSlug": "roadside-kuih-umbrella",
+      "brushArenaIndex": 50,
+      "brushArenaTitle": "tenango embroidered falls",
+      "brushArenaModel": "OpenAI: GPT-5.6 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/050.js",
+      "styleName": "Tenango Satin-Stitch Folk Embroidery",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Satin-Stitch Textile Marker",
+      "groundColor": "#EADFBE",
+      "frameTreatment": "unbleached-linen-cloth",
+      "brushesToUse": [
+        "marker",
+        "2H"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), and create an unbleached handwoven cotton textile ground (#EADFBE) crossed by ultra-faint warp-and-weft '2H' linen threads as in ref 050.js. Flatten the entire roadside kuih stall into a joyful, symmetrical, perspective-free Otomi-inspired Malaysian folk embroidery: arch a bold scalloped rainbow beach umbrella across the upper half in shocking kuih-lapis pink (#E66789 / #D72F78), pandan emerald (#3D8C4F), mango gold (#F0B429), and cobalt (#2F6EA3), sheltering orderly flat geometric diamond seri muka, striped kuih lapis, coconut onde-onde, crimped karipap, and flanking tropical hibiscus blooms and sparrows. Fill every single shape strictly via brush.hatchStyle('marker', ...) and parallel single-direction brush.hatch passes with subtle spacing so tiny threads of cream cotton breathe between satin-stitch strokes. Omit all shading, drop shadows, and outlines—let pure rhythmic stitch direction and vibrant festive color celebrate Malaysia's jewel-box morning pastries."
+    },
+    {
+      "sceneId": 9,
+      "sceneSlug": "uncle-newspaper-kopi-o",
+      "brushArenaIndex": 79,
+      "brushArenaTitle": "ascii still pond",
+      "brushArenaModel": "Anthropic: Claude Sonnet 5.5",
+      "brushArenaRefJs": "references/brusharena/sketches/079.js",
+      "styleName": "Bottle-Green Monospace Broadsheet ASCII",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Monospace Ink Glyph Grid",
+      "groundColor": "#F6EEDB",
+      "frameTreatment": "broadsheet-column-margin",
+      "brushesToUse": [
+        "pen"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#F6EEDB'), and recreate ref 079.js's meditative mechanical stillness using a strict uniform monospace cell grid (e.g., 68x68 cells of ~16px each) drawn exclusively with 'pen' in vintage kopitiam bottle-jade ink (#2F5A47) plus subtle espresso-black accents (#241812) inside the coffee core. Remember p5 text() is unsupported in BrushArena—build a crisp vector glyph renderer (using brush.line and brush.spline inside each grid cell) for tiny dashes, periods, commas, colons, slashes, brackets, equals signs, and cross-hashes, modulating density alone to sculpt the scene. Leave bright empty sparse-period cells where the dramatic diagonal golden morning sunbeam slices across the marble table, pack dense hash-and-at clusters for the pitch-black kopi O kaw liquid, green-floral porcelain cup rim, wire reading glasses, and folded broadsheet newspaper columns, and weave loose undulating tildes (`~`) for rising coffee steam."
+    },
+    {
+      "sceneId": 10,
+      "sceneSlug": "sabah-sunday-tamu",
+      "brushArenaIndex": 5,
+      "brushArenaTitle": "harvest mural pears",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/005.js",
+      "styleName": "Monumental Harvest Fresco Mural",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Fresco Charcoal & Earth Wash",
+      "groundColor": "#E3CFA6",
+      "frameTreatment": "fresco-plaster-edge",
+      "brushesToUse": [
+        "charcoal",
+        "2B"
+      ],
+      "p5BrushRecipe": "Start with createCanvas(1200, 1200, WEBGL), translate(-600, -600), and lay a sunlit adobe-ochre fresco wall (#E3CFA6) with warm scumbled brush.wash texture matching ref 005.js. Compose the Sabah Sunday Tamu with Rivera-like monumental solidity and communal dignity: anchor the foreground with massive rounded sculptural woven wakid baskets overflowing with spiky emerald tarap (#3E7A48), earthy brown bambangan, and crimson hill-rice sacks (#B54A3C), flanked by strong simplified figures of Kadazandusun stallholders wearing rhythmic repeating conical sirung hats and cobalt/tangerine market tarps (#4E6B8A, #D98E32). Crown the upper third with the soaring, jagged granite crest of Mount Kinabalu carved in simplified sculptural planes against pale misty parchment clouds. Paint dense flat-ish earthy fills (brush.fill + brush.fillBleed(0.12)), lock every monumental volume in broad declarative 'charcoal' outlines (#2A2320), and carve deep graphic charcoal-hatched shadows that honor Bornean land, craft, and harvest."
+    },
+    {
+      "sceneId": 11,
+      "sceneSlug": "bottle-soccer-slipper-goalposts",
+      "brushArenaIndex": 8,
+      "brushArenaTitle": "rotoscope descent",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/008.js",
+      "styleName": "Rotoscope Onion-Skin Film Frame",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Rotoscope Ink & Marker Plate",
+      "groundColor": "#F2E2C6",
+      "frameTreatment": "full-bleed-film-plate",
+      "brushesToUse": [
+        "pen",
+        "marker",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), and lay a loose, simplified warm golden-hour watercolour backdrop plate (#F2E2C6 washed with amber #E8943A, dusty tarmac #5E5A57, and terrace-house silhouettes) following ref 008.js. Stage the hero low ground-level action of Malaysian plastic-bottle soccer: two unmistakable white-and-blue rubber selipar Jepun planted wide as goalposts in the foreground/midground, a barefoot kid in an oversized jersey mid-kick, and a battered crunched 1.5L clear water bottle with blue cap (#2C6EA8) tumbling explosively toward the goal. Paint the foreground subjects in crisp flat marker-style washes with a single bold indigo shadow tone (#343A66), then trace every edge by hand with slightly wobbly, doubled 'pen' felt-tip outlines (#221A2B). Crucially, offset two faint ghost onion-skin contour trails ('2H' and translucent pale blue/amber 'pen' lines shifted -28px and -56px along the kick vector) behind the swinging leg and spinning water bottle so the whole frame crackles with uncanny kinetic childhood movement."
+    },
+    {
+      "sceneId": 12,
+      "sceneSlug": "playing-batu-seremban",
+      "brushArenaIndex": 36,
+      "brushArenaTitle": "housetop ruby throat",
+      "brushArenaModel": "Google: Gemini 3.8 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/036.js",
+      "styleName": "Improvisational Batik-Scrap Patchwork Quilt",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Patchwork Wash & Running Stitch",
+      "groundColor": "#EEE6D3",
+      "frameTreatment": "stitched-quilt-edge",
+      "brushesToUse": [
+        "HB",
+        "2B"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#EEE6D3'), and build a Gee's Bend improvisational quilt layout inspired by ref 036.js: construct an off-kilter concentric 'housetop' border of wonky, hand-cut strips representing vintage turquoise-and-cream Malaysian porch mosaic tiles (#2E8A8C, #EFE9D8, #3D4B7A) sprawling asymmetrically all the way to the frame edges. Inside the sunlit porch center, assemble the five handmade tetrahedral cloth batu seremban pouches from bold mismatched batik fabric scraps—crimson (#D64045), saffron gold (#F0B63A), deep indigo (#3D4B7A), emerald, and rose—with four resting scattered on the tiles and the fifth soaring mid-air above a graceful pieced silhouette of an outstretched child's hand. Paint every patch using flat watercolour fills (brush.fill + brush.fillBleed(0.16) + brush.fillTexture(0.45, 0.35)) so colors kiss slightly at seams, then draw slightly wandering hand-sewn dashed running stitches ('HB' and '2B' graphite lines) along every tile seam and pouch edge for frugal, heartfelt Malaysian tactile warmth."
+    },
+    {
+      "sceneId": 13,
+      "sceneSlug": "zero-point-rubber-band",
+      "brushArenaIndex": 99,
+      "brushArenaTitle": "barragan xolo courtyard",
+      "brushArenaModel": "Gemini 4 Carbon",
+      "brushArenaRefJs": "references/brusharena/sketches/099.js",
+      "styleName": "Barragán Architectural Colour-Field",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Razor Ink & Architectural Glaze",
+      "groundColor": "#3A7EC2",
+      "frameTreatment": "full-bleed-architectural",
+      "brushesToUse": [
+        "custom:flat_glaze",
+        "custom:razor_ink"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#6AB0DE'), and register ref 099.js's two precision custom brushes: 'flat_glaze' (type:'marker', weight:8, scatter:0, opacity:6, noise:0) and 'razor_ink' (type:'default', weight:0.42, scatter:0, sharpness:0.96, opacity:255). Transform a sunlit Malaysian terrace-house porch into a sculptural Luis Barragán architectural study: divide the canvas into crisp, nearly texture-free geometric stucco planes in warm cream (#F4ECE0), sun-drenched coral-terracotta (#D94A38), and marigold ochre (#EBB642), sliced diagonally by a dramatic deep-violet afternoon porch shadow (#291754) with a clean wedge of tropical cobalt sky and a single mango branch poking over the low wall. Stretch the taut braided amber-crimson-green rubber band horizontally across the courtyard plane, and silhouette a joyful leaping schoolgirl cleanly in sharp mid-air jump above the elastic cord using crisp 'razor_ink' edges—turning pure sunlit childhood velocity into bold modernist geometry."
+    },
+    {
+      "sceneId": 14,
+      "sceneSlug": "flicking-guli-red-dirt",
+      "brushArenaIndex": 6,
+      "brushArenaTitle": "millefiori cane slice",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/006.js",
+      "styleName": "Venetian Millefiori Fused-Glass Jewels",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Millefiori Murrine Glass Wash",
+      "groundColor": "#140D0B",
+      "frameTreatment": "paperweight-dark-ground",
+      "brushesToUse": [
+        "pen"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), and ground the canvas in deep dark shadowed red-earth obsidian (#140D0B washed with rich burnt terracotta #6E2E1D) inspired by ref 006.js's polished glass paperweight aesthetic. Compose a macro top-down view of the etched red-dirt guli circle packed jewel-tight with luminous translucent glass marbles rendered as Venetian millefiori canes: paint a giant central 'king' guli sphere of glowing translucent turquoise and aquamarine (#268BA8) containing a crisp swirling star-shaped cat's-eye ribbon core and a sharp curved white specular streak, encircled by dozens of smaller cobalt, crimson, saffron-gold (#E6B83C), and emerald (#2E7D5B) concentric murrine marbles. Layer saturated watercolour fills (brush.fill + low brush.fillBleed(0.06)) with crisp ring boundaries traced by fine 'pen' circles, stretching outer glass facets subtly along the scratched dirt circle and adding a gleaming corner rim of the vintage green Milo marble tin."
+    },
+    {
+      "sceneId": 15,
+      "sceneSlug": "galah-panjang-golden-hour",
+      "brushArenaIndex": 1,
+      "brushArenaTitle": "mirage oasis swimmers",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/001.js",
+      "styleName": "Golden Heat-Haze Mirage Shimmer",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Shimmer Flow-Field & Haze",
+      "groundColor": "#FCE9B5",
+      "frameTreatment": "widescreen-horizon-bleed",
+      "brushesToUse": [
+        "custom:haze",
+        "custom:hazeMid",
+        "custom:hazeSoft",
+        "custom:veil",
+        "custom:ribbon",
+        "custom:sandgrain",
+        "custom:mist"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#FCE9B5'), and port ref 001.js's custom atmospheric toolkit: register 'haze', 'hazeMid', 'hazeSoft', 'veil', 'ribbon' (soft low-opacity marker brushes) plus 'sandgrain' and 'mist' (spray brushes), and register custom vector field brush.addField('shimmer', ...) generating gentle horizontal sinusoidal heat-waves. Keep the horizon low so an immense, blinding apricot-lemon Malaysian late-afternoon sky dominates the upper half, while the lower half dissolves the chalk-lined Galah Panjang court and kampung palm skyline into trembling horizontal shimmer bands (#F29938, #D95638, #4A3248). Paint the sprinting runners and wide-armed line guards using strictly horizontal flow-field strokes ('haze' and 'ribbon') so edges vibrate sideways and split into wavering inverted heat-mirage echoes across the sun-baked earth, dusted with grainy warm ochre 'sandgrain' spray."
+    },
+    {
+      "sceneId": 16,
+      "sceneSlug": "afternoon-congkak-porch",
+      "brushArenaIndex": 75,
+      "brushArenaTitle": "knot diagram blizzard paths",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/075.js",
+      "styleName": "Graph-Paper Sowing-Loop Knot Diagram",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Topological Ink & Marker Trace",
+      "groundColor": "#F3F5F7",
+      "frameTreatment": "graph-paper-sheet",
+      "brushesToUse": [
+        "rotring",
+        "2H",
+        "custom:traceMarker",
+        "custom:rustMarker"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#F3F5F7'), and draw a subtle faint cool-grey drafting grid across the entire sheet using '2H' pencil (#D5DDE3) following ref 075.js. Register ref 075.js's two translucent highlighter brushes: 'traceMarker' (type:'marker', weight:12.5, opacity:23) and 'rustMarker' (weight:14, opacity:36). Render the symmetrical boat-shaped dark mahogany congkak board (14 round pits + twin end 'rumah' hollows over faint diamond mengkuang diagonals) as an analytical mathematical seed-sowing knot diagram: trace the continuous looping figure-eight hand trajectories dropping saga seeds from pit to pit using crisp black 'rotring' splines (#191D22), leaving tidy over/under gap breaks at every strand intersection. Highlight three priority sowing loops with soft translucent 'rustMarker' (crimson saga-seed red #C92E2E) and 'traceMarker' (warm timber ochre & pandanus moss), terminating each loop with small crisp seed-cluster glyphs inside the carved hollows."
+    },
+    {
+      "sceneId": 17,
+      "sceneSlug": "wau-bulan-padi-fields",
+      "brushArenaIndex": 45,
+      "brushArenaTitle": "fraktur sea certificate",
+      "brushArenaModel": "Z.ai: GLM 5.3 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/045.js",
+      "styleName": "Illuminated Folk-Art Fraktur Emblem",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Quill Ink & Fraktur Watercolour",
+      "groundColor": "#F3E6C8",
+      "frameTreatment": "illuminated-certificate-border",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "cpencil",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), tone the canvas as aged parchment (#F3E6C8) dusted with subtle warm foxing stains around the edges via low-opacity 'spray' (#C9A05A, #B8894A), and rule a symmetrical double-lined dotted certificate border as in ref 045.js. Place a majestic Kelantanese Wau Bulan moon-kite dead-center in heraldic symmetry, outlining its sweeping wings, ornate crescent tail, and scalloped floral tissue-paper cutouts with crisp slightly trembling quill lines ('rotring' and 'pen' in #2A2018 using subtle brush.wiggle). Fill the ornate wing medallions and flanking folk-art vines, hibiscus blossoms, and tiny Kelantan coastal birds with luminous clear watercolour washes (brush.fill + brush.fillBleed(0.14)) in vermilion (#D93832), golden ochre (#F2BE32), Prussian cobalt (#2E7CC2), and sap emerald (#4B8E44). Add a ruled lower cartouche panel filled with delicate mock blackletter/Jawi-inspired ornamental calligraphy strokes drawn purely with vector pen paths (never p5 text())."
+    },
+    {
+      "sceneId": 18,
+      "sceneSlug": "teng-teng-chalk-hopscotch",
+      "brushArenaIndex": 63,
+      "brushArenaTitle": "willow transfer sea",
+      "brushArenaModel": "MoonshotAI: Kimi K3.1 Pro",
+      "brushArenaRefJs": "references/brusharena/sketches/063.js",
+      "styleName": "Engraved Chinoiserie Gundu-Tile Roundel",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Porcelain Cobalt & Pen Stipple",
+      "groundColor": "#D3DCE1",
+      "frameTreatment": "ceramic-roundel",
+      "brushesToUse": [
+        "pen",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#D3DCE1'), and compose a crisp circular domestic porcelain medallion (#FBF6E9, radius 460) resting with a cool blue-grey contact shadow (#6885A1) following ref 063.js. Rim the circle with beaded engraved rings and a dense repeating cobalt-blue border motif (#17478F) inspired by vintage Malaysian shophouse porcelain tiles. Inside the milky glazed interior, stage an overhead nostalgic vignette of Teng-Teng hopscotch: draw the numbered chalk squares and rounded 'rumah' crown, a child's canvas sneaker mid-hop, and cascading terrace bougainvillea sprays using crisp fine cobalt 'rotring' and 'pen' contours plus thousands of hand-placed stippled dot clusters (brush.circle micro-dots), highlighting the flat blue-patterned ceramic tile shard (gundu) resting inside square 7 with dense indigo cross-engraving and subtle warm rose-chalk tinting (#E87A90) along the flowers."
+    },
+    {
+      "sceneId": 19,
+      "sceneSlug": "baling-selipar-pyramid",
+      "brushArenaIndex": 11,
+      "brushArenaTitle": "screentone manga apple",
+      "brushArenaModel": "Inkling 2 Small",
+      "brushArenaRefJs": "references/brusharena/sketches/011.js",
+      "styleName": "Shōjo Diagonal-Inset Halftone Manga",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Monochrome Manga & Screentone",
+      "groundColor": "#FFFFFF",
+      "frameTreatment": "manga-diagonal-panel",
+      "brushesToUse": [
+        "marker",
+        "pen",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#FFFFFF'), and build a high-drama strictly black-white-and-grey manga page modeled on ref 011.js. Split the canvas with a bold dynamic diagonal panel border slicing right across the spinning fourth rubber slipper hurtling toward the upright triangular three-slipper Baling Selipar pyramid on the taman cul-de-sac, and inset a crisp secondary rectangular panel in the lower-right showing a friend's throwing hand mid-release. Burst dense radiating speed lines from behind the airborne slipper using tapering 'pen' and 'rotring' strokes (#111111), fill the shadow sides of the foam flip-flops, asphalt, and scattering kids with regular circular halftone screentone dot grids darkening toward the bottom gutter, leave gleaming stark-white highlight bands on the rubber straps, and scatter theatrical four-point impact sparkles and comic motion arcs across the clean white gutters."
+    },
+    {
+      "sceneId": 20,
+      "sceneSlug": "catching-ikan-laga-stream",
+      "brushArenaIndex": 32,
+      "brushArenaTitle": "pre raphaelite jewel",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/032.js",
+      "styleName": "Pre-Raphaelite Luminous Botanical Glaze",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Jewel-Glaze Watercolour & Ink",
+      "groundColor": "#FFFFFF",
+      "frameTreatment": "full-bleed-white-ground",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "2H"
+      ],
+      "p5BrushRecipe": "Start with createCanvas(1200, 1200, WEBGL), translate(-600, -600), preserving a luminous pure-white wet-ground (#FFFFFF) so every layered watercolour glaze glows from within, exactly as in ref 032.js. Fill the background edge-to-edge with obsessively detailed tropical kampung stream undergrowth—rendering hundreds of individual fern fronds, mossy bamboo leaves, and waterweeds in layered transparent glazes of viridian (#094944), emerald (#2E6E46), sap green (#64BD94), and sunlit lime (#C3E9AD). At center, paint two sun-tanned child's hands cradling a shimmering clear glass recycled Nescafé jar catching sunlit water refractions, and build the wild Malaysian ikan laga fighting fish inside through multiple jewel-like transparent glazes of electric cobalt (#1C76B8) and ruby crimson (#C92E42) with golden caustic sparkles (#C9A84C). Finish every leaf vein, water bubble, flaring fin ray, and iridescent fish scale with delicate crisp 'rotring' fine-liner strokes."
+    },
+    {
+      "sceneId": 21,
+      "sceneSlug": "milo-truck-sports-day",
+      "brushArenaIndex": 55,
+      "brushArenaTitle": "palm springs poolside",
+      "brushArenaModel": "Thinking Machines: Inkling",
+      "brushArenaRefJs": "references/brusharena/sketches/055.js",
+      "styleName": "Mid-Century Sunny Graphic Poster",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Mid-Century Marker & Ink",
+      "groundColor": "#C4E3D7",
+      "frameTreatment": "full-bleed-poster",
+      "brushesToUse": [
+        "marker",
+        "pen",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), and wash the upper negative sky in crisp optimistic mid-century pale aqua (#C4E3D7) with flat sunlit clouds inspired by ref 055.js. Compose an asymmetric modernist poster of Hari Sukan featuring the iconic glossy forest-green Malaysian Milo truck (#1E6B38) angled cleanly across the right midground with its side hatch propped open like a cantilevered modernist awning, pouring sleek ribbons of dark cocoa (#5C351E) into a geometric row of tiny green-and-white paper cups. Anchor the left foreground with stylized silhouettes of queued kids in crisp Rumah Sukan primaries (red, blue #347BC4, gold #E6B428, green) and strings of crisp triangular sports-day pennants slicing across the sky. Use flat unblended 'marker' fills, razor-sharp hard-edged cast sun shadows on the emerald padang grass, clean uniform black 'pen' contours (#1A1A1A), and sparse 'spray' terrazzo/grass speckling."
+    },
+    {
+      "sceneId": 22,
+      "sceneSlug": "chalking-white-school-shoes",
+      "brushArenaIndex": 33,
+      "brushArenaTitle": "caligari lake set",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/033.js",
+      "styleName": "Expressionist Spotlight Stage-Flat",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Theatrical Charcoal & Hatch",
+      "groundColor": "#090C12",
+      "frameTreatment": "stage-flat-noir",
+      "brushesToUse": [
+        "charcoal",
+        "marker",
+        "2B"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#090C12'), and transform Sunday-night shoe chalking into a striking theatrical chiaroscuro stage tableau modeled on ref 033.js. Tilt the porch horizon slightly and slash a single sharp, dramatic diagonal spotlight wedge of warm chalk-white and pale amber-cream (#E9EFDF, #E6A94C) down from the unseen overhead porch bulb onto the pair of tilted white Bata canvas school shoes resting on spread newspaper beside the vivid cobalt liquid-chalk bottle (#2668B2). Paint the surrounding midnight porch walls, open screen door frame, coiled garden hose, and long dramatic shoe shadows as jagged angular slate-indigo flats (#111723, #1A2130) carved with dense nervous angular crosshatching (brush.hatch + brush.hatchStyle) and heavy 'charcoal'/'marker' outlines, letting the freshly chalked white canvas toe-caps blaze like beacons against the dark Sunday night."
+    },
+    {
+      "sceneId": 23,
+      "sceneSlug": "lawan-pemadam-eraser-battle",
+      "brushArenaIndex": 16,
+      "brushArenaTitle": "postage stamp snail",
+      "brushArenaModel": "Gemini 4 Hydrogen",
+      "brushArenaRefJs": "references/brusharena/sketches/016.js",
+      "styleName": "Twin-Stamp Intaglio Flag Print",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Perforated Intaglio Stamp",
+      "groundColor": "#DFE3E9",
+      "frameTreatment": "twin-stamp-perforation",
+      "brushesToUse": [
+        "custom:burin",
+        "custom:cancelInk",
+        "rotring",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), paint a cool laid-paper envelope/desk ground (#DFE3E9) with faint diagonal paper crease and '2H' fiber grain, and register ref 016.js's custom 'burin' (weight:0.42, grain:26) and 'cancelInk' (weight:1.2, grain:52) brushes. Reimagine Lawan Pemadam flag erasers as monumental vintage definitive postage stamps: draw a tilted secondary rival-flag stamp in deep carmine (#BA0C38) peeking out from underneath a larger centered cream-paper scalloped perforated stamp (#FCF9F0, with realistic semicircular perforated notches and layered cast shadow) showcasing a mid-flip Malaysian Jalur Gemilang eraser tumbling victoriously over its opponent across scratched desk lines and flying eraser crumbs. Engrave the central vignette, decorative corner guilloche rosettes, and denomination plaques using parallel 'burin' hatching in deep Prussian blue (#052E6E) with crimson-and-gold flag accents, then sweep a crisp wavy black postmark cancellation ('cancelInk') across the upper-right teeth (draw any numerals via vector lines, never p5 text())."
+    },
+    {
+      "sceneId": 24,
+      "sceneSlug": "magnetic-pencil-case",
+      "brushArenaIndex": 3,
+      "brushArenaTitle": "skeuo homescreen",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/003.js",
+      "styleName": "Skeuomorphic Tactile Gadget Grid",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Skeuomorphic Gloss & Hatch",
+      "groundColor": "#3A3B41",
+      "frameTreatment": "tactile-bevel-grid",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "2H"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), and build ref 003.js's dark grey crosshatched linen ground (#3A3B41 hatched finely in perpendicular '2H' passes) framing an overhead loving tribute to the 1990s Swiss-Army magnetic pencil case. Arrange the opened multi-compartment cobalt-blue (#2E6EC2) and coral-pink (#E85D78) molded plastic case and its pop-out gadgets as a polished, tactile skeuomorphic grid of rounded-square compartments with soft layered drop shadows: a gleaming push-button sharpener module, flip-up magnifying lens, neatly racked metallic rainbow gel pens, yellow ruled timetable card with red margin line (#F4C438), and a scented fruit eraser. Build each tactile surface through smooth layered watercolour gradients (brush.fill + brush.fillBleed(0.1)), crisp 'rotring' stitching/molded seams, and a signature glossy translucent white crescent highlight sweeping across the top bevel of every plastic lid and button."
+    },
+    {
+      "sceneId": 25,
+      "sceneSlug": "recess-school-canteen",
+      "brushArenaIndex": 41,
+      "brushArenaTitle": "first frost harvest fair",
+      "brushArenaModel": "Qwen: Qwen3.8 Max (0902)",
+      "brushArenaRefJs": "references/brusharena/sketches/041.js",
+      "styleName": "Toned-Paper Coloured-Pencil Canteen Sketch",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Coloured Pencil on Buff Paper",
+      "groundColor": "#C8B78F",
+      "frameTreatment": "toned-sketchbook-bleed",
+      "brushesToUse": [
+        "cpencil",
+        "2B",
+        "2H"
+      ],
+      "p5BrushRecipe": "Start with createCanvas(1200, 1200, WEBGL), translate(-600, -600), and wash a warm buff toned sketchbook ground (#C8B78F modulated gently with #B8A87E and #D6C9A8 paper mottling) matching ref 041.js. Compose a lively receding perspective along the tiled Malaysian sekolah rendah canteen benches toward the metal-grilled noodle counter where kids in white uniforms queue eagerly. Anchor the foreground tabletop with a glowing ruby-pink plastic bag of iced air sirap (#E03A5C) tied cleanly at one corner with a green straw, a melamine plate of dark fried mee (#D98338), golden fishball skewer, and glinting silver 20-sen/50-sen coins. Build every tone purely through delicate layered directional hatching using 'cpencil', '2B', and '2H' (brush.hatchStyle + gentle cross-strokes), then veil the chilled iced drink bag, shiny coins, and bright courtyard morning pillars with fine pale chalk-white '#E8E2D6' pencil highlights and scribbled aromatic noodle-steam wisps."
+    },
+    {
+      "sceneId": 26,
+      "sceneSlug": "morning-perhimpunan-flag",
+      "brushArenaIndex": 24,
+      "brushArenaTitle": "midget sub tomb register",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/024.js",
+      "styleName": "Horizontal Sandstone Narrative Frieze",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Chalky Register Fresco",
+      "groundColor": "#CFAA73",
+      "frameTreatment": "tomb-register-bands",
+      "brushesToUse": [
+        "pen",
+        "2H"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and texture a warm weathered sandstone-ochre wall (#CFAA73 washed with #D9B984 and #B58B57) divided cleanly by horizontal ruled register bands following ref 024.js. Stage Malaysian morning Perhimpunan across three dignified storytelling registers: in the broad lower register, rhythmic side-profile rows of primary schoolchildren in crisp lime-white baju kurung, turquoise kain, and navy pinafores stand tall at attention; in the middle register, the symmetrical school corridor arches and wooden assembly podium stretch across warm cream stone; in the crowning upper register, the red-and-white striped Jalur Gemilang (#D63232, #F5F4EF, #1E4A8C) with golden crescent and 14-point star (#F4C22C) unfurls heroically across cerulean zigzag breeze ribbons. Paint flat chalky watercolour fills (brush.fill + brush.fillTexture(0.5, 0.3)) bounded by confident dark-umber 'pen' outlines (#493129), leaving small weathered patches of bare ochre stone showing through for timeless heritage resonance."
+    },
+    {
+      "sceneId": 27,
+      "sceneSlug": "wrapping-school-textbooks",
+      "brushArenaIndex": 34,
+      "brushArenaTitle": "celestial globe catalogue",
+      "brushArenaModel": "Anthropic: Claude Fable 5.1",
+      "brushArenaRefJs": "references/brusharena/sketches/034.js",
+      "styleName": "Antique Celestial Book-Sphere Catalogue",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Sepia Meridian & Parchment Wash",
+      "groundColor": "#E6D3A3",
+      "frameTreatment": "celestial-globe-ring",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "2H",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), and stain the ground like antique parchment (#E6D3A3) with warm tea-washed umber corners and fine 'spray' aging speckles following ref 034.js. Center a large spherical globe (radius 440) encircled by an ornate brass-and-verdigris graduated equatorial ring (#117A7A, #D9A21B) and subdivided by sweeping meridian and latitude gores drawn in brittle sepia 'rotring' ink (#4A2C12). Map the beloved Malaysian ritual of wrapping school textbooks onto the curving celestial gores: inside each spherical panel, bend neat stacks of colorful Bahasa Melayu, Matematik, and brown-striped Buku Latihan spines (#3B77B5, #D65042, #527D5C, #D89B4E), gleaming silver scissors, cellophane tape rolls, and white name labels so they thin and curve organically toward the globe's limb. Join textbook clusters with fine dotted constellation lines and model the globe's curved shadow edge in tight '2H'/'pen' crosshatching."
+    },
+    {
+      "sceneId": 28,
+      "sceneSlug": "orange-bas-sekolah",
+      "brushArenaIndex": 56,
+      "brushArenaTitle": "cel anim map",
+      "brushArenaModel": "Z.ai: GLM 5.3 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/056.js",
+      "styleName": "Retro Studio Cel-Animation Frame",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Cel-Paint Ink & Watercolour BG",
+      "groundColor": "#E8DDC8",
+      "frameTreatment": "full-bleed-cel-frame",
+      "brushesToUse": [
+        "rotring",
+        "marker",
+        "pen",
+        "cpencil"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#E8DDC8'), and honor the classic hand-drawn animation split between lush painted background and crisp foreground cel as in ref 056.js. Paint the Malaysian taman road, overarching emerald rain trees (#4C8547), pastel terrace roofs, and puffy humid tropical sky (#7DBAE0) in soft, organic layered watercolour washes (brush.fill + brush.fillBleed(0.32) + brush.fillTexture(0.5, 0.4)) using gentle brush.field('waves') foliage strokes. Over this painterly backdrop, pop the hero boxy amber-orange Bas Sekolah (#E88A24) cruising diagonally forward as a crisp studio cel: flat opaque bright 'marker' fills with exactly one hard-edged shadow tone per panel, slightly lively wobbly 'rotring' ink outlines (#2B323B), grinning uniformed kids waving from open louvered windows, crisp vector-drawn 'BAS SEKOLAH' flank lettering (never p5 text()), and sweeping horizontal speed-lines trailing off the rear bumper."
+    },
+    {
+      "sceneId": 29,
+      "sceneSlug": "year-end-biodata-book",
+      "brushArenaIndex": 97,
+      "brushArenaTitle": "valentine lace gambit",
+      "brushArenaModel": "Gemini 4 Carbon",
+      "brushArenaRefJs": "references/brusharena/sketches/097.js",
+      "styleName": "Pierced Paper-Lace Keepsake Vignette",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Filigree Ink & Rose-Bloom Lace",
+      "groundColor": "#221B2B",
+      "frameTreatment": "paper-lace-doily",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "2H"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and fill a deep keepsake-drawer velvet plum ground (#221B2B modulated with #2B2336) as in ref 097.js. Center an open, sentimental pastel-pink and cream Malaysian year-end spiral Biodata Book (#F6E8D5, #E89BB2) framed by an intricate embossed Victorian paper-lace doily mat: alternate solid cream panels with dense pierced 'rotring' filigree, scalloped edges, punched circular rosettes, and tiny trellis perforations letting warm blush-pink (#DF8C96) and turquoise (#7AB8CC) backing peek through. Across the open notebook spread, render delicate cut-paper cameo hearts, metallic-gold foil star stickers (#F4CF58) edged in warm ochre '2H' pencil, a diagonal turquoise gel pen, and tiny folded origami stars—then float a tender rose-madder watercolour bloom unevenly across the corner like late November classroom sunlight lighting a cherished drawer heirloom (draw any ruled biodata headers as abstract decorative pen calligraphy, never p5 text())."
+    },
+    {
+      "sceneId": 30,
+      "sceneSlug": "susu-kotak-school-milk",
+      "brushArenaIndex": 25,
+      "brushArenaTitle": "16mm grain tower crane",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/025.js",
+      "styleName": "16mm Kodachrome Documentary Still",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "16mm Grain & Charcoal Mass",
+      "groundColor": "#849E96",
+      "frameTreatment": "film-gate-vignette",
+      "brushesToUse": [
+        "2B",
+        "HB",
+        "2H",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#849E96'), and evoke a nostalgic 1990s RTM archival 16mm school documentary reel modeled on ref 025.js. Frame an off-center perspective receding down a sunlit concrete Malaysian sekolah kebangsaan corridor with square pillars and louvered classroom windows, placing a crisp cluster of white-and-cobalt UHT Susu Kotak milk cartons (#2462AD, #F7F6F0) with tucked bendy straws along the foreground ledge and one inflated carton directly beneath a poised white canvas Bata school shoe mid-stomp. Grade the palette into faded Kodachrome tones: washed corridor teal (#849E96), warm tobacco-brown wood doors (#554439), sallow sunlit highlights (#D9A441), and dense charcoal-like brush.mass shadows (#302A26). Blanket the entire frame in fine 'spray' film-grain speckle, blow out bright halation where courtyard sunlight hits the corridor pillars, score 5–8 faint vertical '2H' pencil emulsion scratches across the frame, and close the four corners with a soft dark film vignette."
+    },
+    {
+      "sceneId": 31,
+      "sceneSlug": "racing-tamiya-retro-shop",
+      "brushArenaIndex": 70,
+      "brushArenaTitle": "screentone manga apple",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/070.js",
+      "styleName": "Shōnen G-Pen Action Speedline Spread",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "G-Pen Manga & Halftone",
+      "groundColor": "#FCFCFD",
+      "frameTreatment": "manga-action-spread",
+      "brushesToUse": [
+        "custom:gpen",
+        "custom:gpenFlat",
+        "custom:speedPen",
+        "custom:finePen"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#FCFCFD'), and register ref 070.js's four razor-sharp custom manga brushes: 'gpen' (weight:3.2), 'gpenFlat' (weight:4.0), 'speedPen' (weight:2.6, tapering pressure [1.0, 0.42, 0.04]), and 'finePen' (weight:1.4, [0.12, 1.0, 0.12]). Stage a breathless shōnen racing page of Tamiya Mini 4WD cars (sleek Magnum Saber and Dash Emperor silhouettes with spoilers and brass guide rollers) screaming around a soaring banked three-lane plastic hobby-shop track! Build the dark lower-banked drama with a dense gradient dot-screentone pattern, explode hundreds of tapering 'speedPen' kinetic focus lines out from the apex of the curve, render the crowded stacked Mini 4WD model-box hobby shelves behind in crisp fine-ink perspective, slice the lower-right corner cleanly with a white diagonal gutter mask into a tight inset panel showing a kid's hand switching on the rear motor, and keep the stark monochrome ink electrified with selective bright cobalt-blue (#1E68C8) and crimson (#E33238) decal flashes."
+    },
+    {
+      "sceneId": 32,
+      "sceneSlug": "kedai-runcit-snack-haul",
+      "brushArenaIndex": 52,
+      "brushArenaTitle": "diorama boot",
+      "brushArenaModel": "OpenAI: GPT-6 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/052.js",
+      "styleName": "Nostalgic Museum-Diorama Display Box",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Staged Watercolour & Airbrush",
+      "groundColor": "#382C2B",
+      "frameTreatment": "museum-diorama-box",
+      "brushesToUse": [
+        "rotring",
+        "spray",
+        "pen"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and build a deeply dark glass-case museum vignette (#382C2B transitioning into #111C21 corners) framing a preserved 1990s Malaysian Kedai Runcit counter as a miniature time-capsule diorama following ref 052.js. Paint the receding dim sundry shelves (Milo tins, condensed milk cans, hanging snack strips, cash-pulley basket) as a softly curved, atmospheric airbrushed backdrop using layered 'spray' and soft warm-amber watercolour washes (#B47B62, #ECAC80, #263238). In sharp theatrical contrast, render the foreground wooden counter edge in crisp, meticulous 'rotring' pen line and saturated watercolour glazes: glowing orange cheese-ring packets (#F07D24), tall red-lidded glass jars packed with pastel Ice Gem biscuits (#D93842, #67B882), crimson Haw Flakes rolls, milky candies, and gleaming 50-sen coins lit from a warm top diorama spotlight. Place a neat cream museum specimen label card in the lower-right glass corner framed by fine vector rules (never p5 text())."
+    },
+    {
+      "sceneId": 33,
+      "sceneSlug": "aiskrim-malaysia-tubes",
+      "brushArenaIndex": 23,
+      "brushArenaTitle": "polarised crystal cat",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/023.js",
+      "styleName": "Polarised Frosted-Crystal Facet Mosaic",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Birefringent Crystal Facets",
+      "groundColor": "#100D19",
+      "frameTreatment": "microscope-aperture-ring",
+      "brushesToUse": [
+        "rotring"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), flood the outer ground in velvety optical midnight (#100D19), and frame the scene inside a clean circular polarising-microscope aperture (radius 490) following ref 023.js. Transform an open frosty chest freezer packed with knotted Aiskrim Malaysia plastic tubes into an incandescent jewel-box of birefringent crystal shards: decompose each translucent frozen tube—rose sirap bandung (#EE6D92), sweetcorn citrine (#F2C646), asam boi amber (#D98A36), cocoa Milo (#66402B), and pandan emerald—into angular interlocking crystalline polygons. Fill every facet using ref 023.js's signature double-pass: an opaque underpaint followed by clipped translucent watercolour bloom washes (brush.fillBleed(0.18)) grading sharply inside each shard, edged with fine dark 'rotring' grain boundaries. Render the icy swirling freezer vapor as frosty cyan-white needle crystals (#D8EEF5) radiating from a central glowing spherulite starburst, finishing with a crisp minimal vector scale bar at the lower-right margin."
+    },
+    {
+      "sceneId": 34,
+      "sceneSlug": "beyblade-plastic-stadium",
+      "brushArenaIndex": 93,
+      "brushArenaTitle": "caligari lake set",
+      "brushArenaModel": "Qwen: Qwen3.8 Max (0902)",
+      "brushArenaRefJs": "references/brusharena/sketches/093.js",
+      "styleName": "Zigzag-Field Electric Spark Nocturne",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Zigzag Flow-Field & Charcoal",
+      "groundColor": "#060610",
+      "frameTreatment": "spotlight-arena-bleed",
+      "brushesToUse": [
+        "charcoal",
+        "marker",
+        "2B"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#060610'), and harness ref 093.js's high-voltage 'zigzag' flow field (brush.field('zigzag')) to turn a porch Beyblade duel into dramatic midnight kinetic energy. Stage an angled top-down view of the octagonal cobalt-blue plastic Beystadium (#256BC4) slashed by a piercing diagonal porch-light spotlight wedge from upper-right, surrounded by sharp dramatic silhouettes of crouched sneakers and jagged ripcord launchers in deep indigo-charcoal (#1A1A2E, #0D0D1A). Inside the circular dish, paint the two colliding crimson-and-gold spinning tops (#E6393E, #F5CA38) with bold opaque 'marker' bands, heavy 'charcoal' angular velocity arcs, and dozens of crackling brush.flowLine zigzag spark streaks leaping outward across the stadium walls in blazing white-gold and electric cyan."
+    },
+    {
+      "sceneId": 35,
+      "sceneSlug": "cybercafe-lan-night",
+      "brushArenaIndex": 48,
+      "brushArenaTitle": "win95 screensaver",
+      "brushArenaModel": "Google: Gemini 3.8 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/048.js",
+      "styleName": "Windows 95 Bevelled Desktop & Dither",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Retro OS Chrome & Dither Spray",
+      "groundColor": "#428E8B",
+      "frameTreatment": "win95-bevel-window",
+      "brushesToUse": [
+        "pen",
+        "spray"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), and flood the background in iconic classic Windows 95 teal desktop flat wash (#428E8B, subtle '#3B807E' texture) following ref 048.js. Center-offset a crisp grey bevelled 1990s desktop window (#C4C7CC) constructed with stark '#FFFFFF' top-left highlight lines, '#2E3033' bottom-right drop-bevel edges, a royal navy gradient title bar (#000080 to #4660BD), and three tiny bevelled square window-control buttons in the upper-right (all geometry drawn via crisp 'pen' strokes, never p5 text()). Inside the window viewport, stage the smoky late-night Malaysian Cybercafe (CC) cubicle row: receding chunky cream CRT monitors glowing cyan (#2ED4E8), amber (#F09B38), and crimson (#D94052) with coiled headsets and instant cup noodles rendered in a limited retro palette using aliased staircase-stepped 'pen' contours and coarse dithered 'spray' stippling—letting one dramatic glowing cyan cable or monitor corner glitch right past the bevelled chrome border!"
+    },
+    {
+      "sceneId": 36,
+      "sceneSlug": "tazos-digimon-keychain",
+      "brushArenaIndex": 19,
+      "brushArenaTitle": "ascii terminal fan",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/019.js",
+      "styleName": "Phosphor-Green CRT ASCII Matrix",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Phosphor Glyph & Scanlines",
+      "groundColor": "#030905",
+      "frameTreatment": "crt-scanline-bezel",
+      "brushesToUse": [
+        "custom:terminalNib"
+      ],
+      "p5BrushRecipe": "Start with createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#030905'), lay faint horizontal phosphor CRT scanline bands (#050E08 / #092016), and register ref 019.js's custom 'terminalNib' brush (type:'marker', weight:1.05, scatter:0.06, opacity:248, spacing:0.30, noise:0.12). Compose the nostalgic flat-lay of two linked brick-style Digimon virtual-pet keychains and a fanned constellation of circular Tazo discs entirely on a rigid monospace glyph grid (roughly 64x64 cells) rendered exclusively via vector-drawn glyph strokes (dots, slashes, parentheses, zeros, hashes, at-signs — never p5 text()!). Modulate glyph density and luminance across ref 019.js's eight-step phosphor-green ramp (#0D3321 through blazing #37F671 and #79FF9A): dense bright zero-and-hash rings form the holographic circular Tazo medallions and pixel monster icons inside the brick LCD screens, while sparse periods trace the chrome ball chains and a bright solid blinking-cursor rectangle glows at the lower left."
+    },
+    {
+      "sceneId": 37,
+      "sceneSlug": "sunday-morning-tv-cartoons",
+      "brushArenaIndex": 46,
+      "brushArenaTitle": "superflat pop map",
+      "brushArenaModel": "Anthropic: Claude Haiku 5.5",
+      "brushArenaRefJs": "references/brusharena/sketches/046.js",
+      "styleName": "Superflat Kawaii Pop-Wallpaper Graphic",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Superflat Marker & Vector Ink",
+      "groundColor": "#EEF6FB",
+      "frameTreatment": "full-bleed-pop-wallpaper",
+      "brushesToUse": [
+        "marker",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#EEF6FB'), and channel Takashi Murakami's razor-crisp Superflat aesthetic from ref 046.js. Place the iconic boxy retro silver-grey CRT television topped with V-shaped rabbit-ear antennae and a knitted doily prominently at upper-center, with back-view silhouettes of two joyful kids propped on elbows on a patterned floor mat beside a Milo mug below. Radiating out from the bright animated TV screen across the entire Malaysian living room wall, pack a dense flat graphic wallpaper of smiling anime clouds, starbursts, cartoon sparkles, hibiscus blossoms, and cheerful Sunday-morning pop motifs. Paint every single plane in perfectly even, shadowless pastel-pop 'marker' washes—sky cyan (#4EBCE8), sunshine gold (#F4C244), bubblegum coral (#E6724C / #FF9ECF), mint (#9FE8D0), and lavender (#C7B8FF)—and outline every silhouette in clean, uniform jet-black (#111111) 'rotring'/'marker' lines with zero shading."
+    },
+    {
+      "sceneId": 38,
+      "sceneSlug": "aiskrim-motor-rainbow-bread",
+      "brushArenaIndex": 86,
+      "brushArenaTitle": "impressionist shallows",
+      "brushArenaModel": "Meta: Muse Spark 1.3",
+      "brushArenaRefJs": "references/brusharena/sketches/086.js",
+      "styleName": "Pastel Divisionist Impressionist Dabs",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Divisionist Colour Dabs",
+      "groundColor": "#F6F0DF",
+      "frameTreatment": "full-bleed-impressionist",
+      "brushesToUse": [
+        "marker"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm cream canvas ground (#F6F0DF), and strictly forbid ALL outlines (brush.noStroke()) following ref 086.js's airy Impressionist divisionism! Build the entire sunny afternoon Malaysian Aiskrim Motor tableau—a fluffy marbled pastel rainbow bread slice folded lovingly around scoops of sweetcorn gold (#F5D76E) and purple yam ice cream (#8B62A8) in the foreground, with the motorbike's gleaming stainless ice-cream box and overarching emerald rain-tree foliage dappled behind—purely out of thousands of short, separate, directional 'marker' colour dabs and gentle brush.field('waves') brush.flowLine flicks. Lay unmixed rose-pink (#F28BA8), cool mint (#7CD4B2), lemon yellow (#F2E68A), lilac, cerulean shade, and warm sunlight side-by-side over airy watercolour under-touches so the dappled tropical light and sweet pastel rainbow bread blend optically right in the viewer's eye."
+    },
+    {
+      "sceneId": 39,
+      "sceneSlug": "speedy-video-vcd-rack",
+      "brushArenaIndex": 30,
+      "brushArenaTitle": "ikat dyed aisles",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/030.js",
+      "styleName": "Woven Ikat Resist-Dyed Perspective Aisles",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Feathered Ikat Loom Wash",
+      "groundColor": "#F3E4C3",
+      "frameTreatment": "full-bleed-woven-cloth",
+      "brushesToUse": [
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm undyed-cream cloth ground (#F3E4C3), and apply zero outlines (brush.noStroke()) exactly as in ref 030.js. Transform the iconic perspective corridor of Speedy Video VCD racks into a pulsing, slightly misregistered Malaysian ikat-dyed textile weave: converge stepped chevron-shaped yellow-and-crimson rack silhouettes (#F0C424, #D42A30) toward a central vanishing point beneath glowing overhead aisle headers and checkered mall reflections. Render every single VCD jewel-case spine and shimmering iridescent disc edge as short vertical and feathered horizontal watercolour dashes (brush.fill + generous brush.fillBleed(0.38) + brush.fillTexture(0.55, 0.35)) in deep indigo (#252E51), madder crimson (#AA4B4D), canary saffron (#D49A2A), and electric violet (#78718A), allowing pigment edges to wick sideways like shifted warp threads on a loom while clean strips of cream ground breathe between shelves."
+    },
+    {
+      "sceneId": 40,
+      "sceneSlug": "telekom-coin-payphone-booth",
+      "brushArenaIndex": 37,
+      "brushArenaTitle": "bleach bypass corsac",
+      "brushArenaModel": "OpenAI: GPT-6.1 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/037.js",
+      "styleName": "Bleach-Bypass Silver & Burnt-Orange Still",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Bleach-Bypass Charcoal & Grain",
+      "groundColor": "#080A0B",
+      "frameTreatment": "widescreen-letterbox-still",
+      "brushesToUse": [
+        "2B",
+        "charcoal",
+        "spray"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#080A0B'), and clip the composition to a tense cinematic widescreen frame (brush.clip([0, 140, 1200, 920])) with deep lens corner falloff following ref 037.js. Drain the humid Malaysian twilight street, wet concrete pavement, shuttered shoplots, and overcast dusk sky into brutal bleach-bypass steel and pewter greys (#41494E, #777E81, #A4AAAB) with crushed inky brush.mass blacks (#080A0B) and glaring silvery highlight slashes along the wet rain gutters and coiled metal handset cord. Allow ONLY the iconic weathered boxy Malaysian Telekom coin payphone hood standing prominently at right-of-center—and its small warm interior booth bulb illuminating balanced 10-sen coins—to retain a haunting muted burnt-orange rust accent (#E86B24 / #B84E24). Coat the entire still in gritty '2B' directional grain hatching and coarse charcoal noise so it feels like a solemn, bittersweet 1990s film frame."
+    },
+    {
+      "sceneId": 41,
+      "sceneSlug": "monsoon-rain-zinc-roof",
+      "brushArenaIndex": 81,
+      "brushArenaTitle": "hayloft drumming shafts",
+      "brushArenaModel": "DeepSeek: DeepSeek V4 Pro 0813",
+      "brushArenaRefJs": "references/brusharena/sketches/081.js",
+      "styleName": "Chiaroscuro Dust-Shafts & Rain-Tick Nocturne",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Smudged Charcoal & Rain Ticks",
+      "groundColor": "#1A1008",
+      "frameTreatment": "full-bleed-interior-shadow",
+      "brushesToUse": [
+        "2H",
+        "spray",
+        "charcoal"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), and build a deeply dim, cozy shadowed verandah interior in burnt umber, raw sienna, and smoky lamp-black (#1A1008, #2E1E10, #2E3E52) using smudged brush.mass and dry grainy 'spray' passes following ref 081.js. Slash broad luminous diagonal shafts of warm buttery Naples-yellow tungsten louver light (#F8E3A0, #F0A842) across the shadowed porch floor and misty air, suspending thick dusty-raindrop speckles inside the glowing beams while a solid silvery curtain of monsoon rain cascades off the slanted corrugated zinc roof lip outside. Crucially, translate the unforgettable deafening roar of heavy Malaysian rain hammering the corrugated zinc roof above into dense, rhythmic rows of short, nervous '2H' graphite vertical/angled ticks (#CBD9E4, #F8E8C8) crowding tightly along the roof rafters and thinning out toward the shadowed eaves—so the viewer literally hears the monsoon storm."
+    },
+    {
+      "sceneId": 42,
+      "sceneSlug": "chasing-fogging-smoke",
+      "brushArenaIndex": 15,
+      "brushArenaTitle": "fogbound tidepool",
+      "brushArenaModel": "Inkling 2 Small",
+      "brushArenaRefJs": "references/brusharena/sketches/015.js",
+      "styleName": "Wet-in-Wet Billowing Fog Veil Wash",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Wet-in-Wet Mist & Graphite",
+      "groundColor": "#ECEBE3",
+      "frameTreatment": "full-bleed-mist-paper",
+      "brushesToUse": [
+        "2H",
+        "HB",
+        "marker",
+        "spray"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#ECEBE3'), and paint billowing Malaysian Aedes fogging clouds using ref 015.js's hushed wet-in-wet marine-layer technique. Layer broad overlapping horizontal and curling veils of pearl grey, oyster white, and smoky sage-slate (#DCDCD2, #C8D0C8, #B2BCB4, #F2EDE2) via generous brush.fillBleed(0.45) and low-opacity brush.fillTexture(0.6, 0.4) so the pastel terrace houses, swaying coconut palms, and neighborhood kerb dissolve almost entirely into lost misty edges, hinted only by faint ghostly '2H'/'HB' graphite outlines. Cut a radiant warm rust-amber late-afternoon sunbreak glow (#E8A24A, #C96A3A) through the left-center smoke plume—the single vivid warmth in the hazy street—backlighting the joyful running silhouettes of three kids dashing headlong into the cloud and the faint misty figure of the municipal thermal-fogger uncle."
+    },
+    {
+      "sceneId": 43,
+      "sceneSlug": "astro-storm-signal-loss",
+      "brushArenaIndex": 77,
+      "brushArenaTitle": "fractal lichtenberg burn",
+      "brushArenaModel": "Claude Opus 5",
+      "brushArenaRefJs": "references/brusharena/sketches/077.js",
+      "styleName": "Lichtenberg High-Voltage Lightning Burn",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Pyrographic Charcoal & Graphite",
+      "groundColor": "#282234",
+      "frameTreatment": "full-bleed-scorched-plate",
+      "brushesToUse": [
+        "charcoal",
+        "2H",
+        "spray"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and adapt ref 077.js's recursive Mandelbrot-style Lichtenberg electrical discharge onto a bruised-violet and warm-terracotta Malaysian monsoon evening sky (#24233B washed with smoky slate #524E78 and warm tile glow #A8523A). Build the unmistakable silhouetted rooftop elliptical Astro satellite dish with its angled feed horn bolted to wet scalloped terracotta terrace eaves across the lower third in dense 'charcoal' hatching. From the upper-left thunderhead, generate a dramatic recursive branching Lichtenberg lightning tree splitting repeatedly into hundreds of ever-finer non-touching electric tendrils sweeping toward the dish: render the main blinding trunk with heavy luminous white-violet core strokes (#E8EEFF) haloed in scorched 'spray' glare and charcoal-smudged cloud edges, tapering all secondary and tertiary forks down to razor-delicate '2H' hairline filaments crackling across the storm sky."
+    },
+    {
+      "sceneId": 44,
+      "sceneSlug": "paper-boats-in-longkang",
+      "brushArenaIndex": 4,
+      "brushArenaTitle": "self carved minke print",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/004.js",
+      "styleName": "Sosaku-Hanga Carved Woodgrain Block",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Hand-Carved Woodblock Print",
+      "groundColor": "#F1E9D9",
+      "frameTreatment": "carved-block-margin",
+      "brushesToUse": [
+        "HB"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), tone warm cream washi paper (#F1E9D9) inside a slightly irregular handmade print margin (64px inset), and implement ref 004.js's intimate Sosaku-Hanga creative woodblock pipeline (wobbled Chaikin-smoothed hand-carved polygons + uneven inked patches + fine horizontal/sweeping 'HB' woodgrain lines). Stage an intimate high-angle view looking straight down into a rain-swollen Malaysian neighborhood concrete longkang channel: carve flat uneven ink blocks of rushing raw-ochre rainwater (#CDA868, #7A6048), slate sky reflections (#8EA2B4), mossy concrete kerbs (#78846B), and scattered magenta-brick bougainvillea petals (#BF7A69), letting thin strips of cream paper breathe between every color block. Reserve three bright untouched-paper folded origami boats (one ruled with tiny blue notebook lines, one newsprint, one soft yellow) racing cleanly down the carved diagonal water ripples beside two playful rubber flip-flops at the kerb edge."
+    },
+    {
+      "sceneId": 45,
+      "sceneSlug": "maggi-kari-rainy-afternoon",
+      "brushArenaIndex": 100,
+      "brushArenaTitle": "paint by numbers kitchen",
+      "brushArenaModel": "Gemini 4 Carbon",
+      "brushArenaRefJs": "references/brusharena/sketches/100.js",
+      "styleName": "Half-Finished Rainy-Window Paint-by-Numbers",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Paint-by-Numbers Gouache Kit",
+      "groundColor": "#F6F0E2",
+      "frameTreatment": "canvas-kit-margin",
+      "brushesToUse": [
+        "custom:techPen",
+        "custom:numPen",
+        "custom:gouacheStreak",
+        "custom:gouacheRim",
+        "spray"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#F6F0E2'), and register ref 100.js's four signature brushes: 'techPen' (weight:0.22, crisp cell borders), 'numPen' (weight:0.17, tiny vector digits — NEVER call p5 text(), draw miniature 1–9 digits via vector line helpers!), 'gouacheStreak' (marker weight:0.88, opacity:30), and 'gouacheRim' (weight:0.42, opacity:24). Decompose the entire cozy rainy Malaysian kitchen scene—the steaming porcelain bowl of fiery-orange Maggi Kari (#E36624) with golden poached yolk (#F2C641), green sawi leaves (#3D7D47), lifted chopsticks, rain-beaded tingkap nako glass louvers, and blurred wet banana leaves outside—into 120+ irregular polygonal paint-by-numbers puzzle cells outlined cleanly in 'techPen'. Fill roughly 65% of the cells (concentrated around the steaming glowing curry bowl, egg yolk, and central window panes) with streaky, slightly imperfect gouache fills that slip gently past their outlines, leaving the remaining outer cells and rain-streaked louver panes as earnest bare cream paper showing only outlines and tiny vector numbers!"
+    },
+    {
+      "sceneId": 46,
+      "sceneSlug": "swallows-before-monsoon",
+      "brushArenaIndex": 72,
+      "brushArenaTitle": "knotted swallow loop",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/072.js",
+      "styleName": "Blueprint Mathematical Flight-Path Knot",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Blueprint Knot & Tech Pen",
+      "groundColor": "#F5F8FC",
+      "frameTreatment": "blueprint-drafting-sheet",
+      "brushesToUse": [
+        "custom:tech_indigo",
+        "custom:tech_vermilion",
+        "custom:tech_wire",
+        "custom:tech_letter",
+        "custom:graphite_arc",
+        "custom:graphite_fine"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#F5F8FC'), and directly adapt ref 072.js's six technical drafting brushes ('tech_indigo', 'tech_vermilion', 'tech_wire', 'tech_letter', 'graphite_arc', 'graphite_fine'). Draw faint architectural 'graphite_arc' compass circles, billowing thunderhead construction lines, and crisp scalloped terrace-roof eaves along the lower horizon, then sweep two taut diagonal telephone wires ('tech_wire') across the upper sky dotted with tiny perched swallow silhouettes. Trace the swooping pre-monsoon swallows' soaring flight path as one continuous closed cubic-Bezier mathematical knot loop in crisp 'tech_indigo' (#1B2E5E) that resolves into forked tails and scythe-like sweeping wings, creating tidy breaks at every under-crossing and highlighting one diving swallow's urgent wind-shear loop in 'tech_vermilion' (#D6361C) with miniature vector-drawn letter labels ('A', 'B', 'C' via custom stroke glyph paths, never p5 text())."
+    },
+    {
+      "sceneId": 47,
+      "sceneSlug": "shophouse-rain-puddles",
+      "brushArenaIndex": 76,
+      "brushArenaTitle": "caligari lake set",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/076.js",
+      "styleName": "Fractured Gouache & Crosshatch Noir",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Expressionist Gouache & Hatch",
+      "groundColor": "#111720",
+      "frameTreatment": "full-bleed-noir-stage",
+      "brushesToUse": [
+        "charcoal",
+        "2B",
+        "marker"
+      ],
+      "p5BrushRecipe": "Start with createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#111720'), and harness ref 076.js's dramatic multi-layer fractured Expressionist gouache technique (brush.mass + brush.fill + multi-directional crossHatchPoly + jagged outlines). Stage a glistening rain-drenched Malaysian heritage pekan lama street at twilight: frame both sides with leaning two-story pre-war shophouses, arched kaki lima colonnades, and cantilevered retro hanging signboards fractured into angular gouache sky-and-plaster shards (#182433, #3A5266, #5C788A) carved with nervous crosshatching. Across the wide dark tarmac puddle filling the lower half, paint dramatic jagged zigzag reflections of glowing crimson (#E33D3D), jade-emerald (#38A88A), and golden (#F2BD44) shop signs rippling out from concentric raindrop rings around two pedestrians striding under a vivid yellow umbrella."
+    },
+    {
+      "sceneId": 48,
+      "sceneSlug": "laundry-dash-rain-clouds",
+      "brushArenaIndex": 43,
+      "brushArenaTitle": "crazy quilt attic",
+      "brushArenaModel": "Thinking Machines: Inkling",
+      "brushArenaRefJs": "references/brusharena/sketches/043.js",
+      "styleName": "Embroidered Batik-Patchwork Wind Tapestry",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Crazy-Quilt Stitch & Marker",
+      "groundColor": "#283344",
+      "frameTreatment": "embroidered-textile-bleed",
+      "brushesToUse": [
+        "marker",
+        "pen"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and wash a deep moody dark-silk monsoon sky ground (#283344, #354459) with billowing storm cloud patches inspired by ref 043.js's opulent hand-stitched crazy-quilt collage. Stretch a taut diagonal steel clothesline across the Malaysian car porch hung with wind-whipped Javanese floral batik sarongs (#E65245, #F2C64B, #3D7E6E), crisp white school uniforms (#F5F3EE), and striped towels billowing sideways like dramatic sails while silhouetted hands rush to gather them into a woven basket. Build every fluttering garment as rich mismatched textile patches using flat 'marker' and brush.fill washes with alternating textures (one hatched via brush.hatch, one stippled, one floral batik dotted), then overlay every seam and cloth hem with luminous cream-and-gold 'pen' embroidery—feather stitches, herringbone chevrons, and tiny star motifs—so domestic laundry reads like cherished stitched family folklore."
+    },
+    {
+      "sceneId": 49,
+      "sceneSlug": "tarmac-petrichor-sunbreak",
+      "brushArenaIndex": 88,
+      "brushArenaTitle": "tyndall forest morning",
+      "brushArenaModel": "OpenAI: GPT-6.1 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/088.js",
+      "styleName": "Tyndall Sunbreak Rays & Rising Petrichor Mist",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Suspended-Mist Spray & Pencil",
+      "groundColor": "#D5D7CF",
+      "frameTreatment": "full-bleed-atmospheric",
+      "brushesToUse": [
+        "custom:suspended-mist",
+        "2B",
+        "2H",
+        "HB"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), wash a luminous pearlescent post-rain mist ground (#D5D7CF, #E6EFF5), and register ref 088.js's signature custom spray brush 'suspended-mist' (type:'spray', weight:52, scatter:1.5, opacity:5, spacing:0.45, pressure:[0.15, 0.8, 0.15]). Sweep monumental diagonal golden-primrose crepuscular sunbeams (#F4C454, #EDF0E7) slanting down from upper-right through parting slate storm clouds onto a curving glistening wet black kampung road (#4A586B) steaming softly with rising translucent petrichor mist wisps. Render receding coconut palms, wooden power poles, and a distant leisurely cyclist so their trunks dissolve progressively into lost edges—crisp dark-olive '2B'/'HB' pencil in the lush foreground verge down to whisper-faint ghosts in the distant mist—punctuating the immediate lower verge with three crisp dewy crimson bunga raya hibiscus blossoms (#D9363E) catching warm golden raindrop sparkle."
+    },
+    {
+      "sceneId": 50,
+      "sceneSlug": "kelekatu-porch-light",
+      "brushArenaIndex": 42,
+      "brushArenaTitle": "autochrome tench pond",
+      "brushArenaModel": "Thinking Machines: Inkling",
+      "brushArenaRefJs": "references/brusharena/sketches/042.js",
+      "styleName": "Lumière Autochrome Nocturnal Stipple",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Autochrome Optical Pointillism",
+      "groundColor": "#141A28",
+      "frameTreatment": "autochrome-dark-vignette",
+      "brushesToUse": [
+        "spray",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#141A28'), and expand ref 042.js's early Lumière Autochrome optical-pointillism method into a deeply atmospheric Malaysian post-rain night memory. Build the ENTIRE composition—without crisp hard contours—out of tens of thousands of layered granular 'spray' stipple micro-dots and soft translucent wash blooms in orange-gold (#F7C854), pale cream (#FFF2BD), rose-crimson (#C43B3B), dusty violet, and deep indigo-teal (#192136, #46587A) mixing optically in the eye. Center the glowing bare tungsten porch bulb near the upper third with warm optical bloom radiating outward into concentric spiraling clouds of translucent winged kelekatu termites (delicate paired dot-wings and soft spiral halos), and directly below paint the bright crimson plastic water basin resting on dark patterned porch tiles mirroring the glowing golden orb inside its still surface, framed by soft dark vignetted night corners."
+    },
+    {
+      "sceneId": 51,
+      "sceneSlug": "pasar-malam-canopy-glow",
+      "brushArenaIndex": 64,
+      "brushArenaTitle": "canyon grade angler",
+      "brushArenaModel": "MoonshotAI: Kimi K3.1 Pro",
+      "brushArenaRefJs": "references/brusharena/sketches/064.js",
+      "styleName": "Anamorphic Teal-and-Orange Cinema Frame",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Cinematic Teal-Orange Wash",
+      "groundColor": "#020708",
+      "frameTreatment": "widescreen-anamorphic",
+      "brushesToUse": [
+        "charcoal",
+        "2B",
+        "marker",
+        "pen",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#020708'), and clip the frame into an epic widescreen anamorphic cinema still (brush.clip([0, 150, 1200, 900])) following ref 064.js. Stage a breathtaking one-point perspective down a packed Malaysian Pasar Malam lane graded in bold blockbuster teal-and-orange: saturate the strings of glowing bare tungsten bulbs, billowing stall steam, and warm illuminated faces into blazing tangerine and gold (#F7B738, #F6B45F, #FFD68A), while pushing every cobalt canopy tarp, twilight palm, and crowd shadow into deep petrol-teal and indigo (#183C43, #28555A, #192138). Crush the lower foreground corners with heavy 'charcoal' blacks, slice an unmistakable luminous pale-gold horizontal anamorphic lens flare right across the central hanging bulb line, and define the bustling silhouettes and striped tarps (#D93832) with punchy layered washes and crisp 'rotring'/'pen' contours."
+    },
+    {
+      "sceneId": 52,
+      "sceneSlug": "charcoal-satay-smoke",
+      "brushArenaIndex": 82,
+      "brushArenaTitle": "gouged raven nest",
+      "brushArenaModel": "DeepSeek: DeepSeek V4 Pro 0813",
+      "brushArenaRefJs": "references/brusharena/sketches/082.js",
+      "styleName": "Expressionist Gouged Charcoal Woodcut",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Chiselled Woodcut & Red Block",
+      "groundColor": "#F3EED9",
+      "frameTreatment": "rough-woodcut-bleed",
+      "brushesToUse": [
+        "pen",
+        "marker"
+      ],
+      "p5BrushRecipe": "Start with createCanvas(1200, 1200, WEBGL), translate(-600, -600), lay a harsh uneven cream paper ground (#F3EED9), and channel ref 082.js's fierce German Expressionist woodcut energy. Press heavy, cramped, tilted angular slabs of jet-black ink (#111111) across the blackened steel satay trough grill, wooden skewers, woven mengkuang fan (kipas sate), and night-market backdrop, gouging out stark jagged splintered cream wedges along wood-grain vectors using crisp chiselled 'pen' strokes (zero soft curves!) to carve out sizzling skewers, billowing rising smoke plumes, and radiant fanning motion lines bursting upward. Print the glowing bed of fiery charcoal embers and rising sparks underneath as crude, angular diamonds of raw vermilion-orange (#F25822, #CC0000) deliberately shifted 4–6px off-register from the black key block for electric handmade woodcut heat."
+    },
+    {
+      "sceneId": 53,
+      "sceneSlug": "ramly-burger-special",
+      "brushArenaIndex": 66,
+      "brushArenaTitle": "chrome jug mirror",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/066.js",
+      "styleName": "1960s Airbrush Chrome Diner Illustration",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Airbrush Chrome & Graphic Marker",
+      "groundColor": "#F6F7F5",
+      "frameTreatment": "full-bleed-product-art",
+      "brushesToUse": [
+        "custom:airbrush_wide",
+        "custom:airbrush_fine",
+        "custom:graphic_marker",
+        "custom:ink_tech"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#F6F7F5'), and register ref 066.js's four slick custom sixties product-illustration brushes: 'airbrush_wide' (spray weight:32, scatter:46, opacity:10), 'airbrush_fine' (weight:16, scatter:22, opacity:15), 'graphic_marker' (weight:14, opacity:135), and 'ink_tech' (default weight:2.0, sharpness:0.98). Compose an ultra-slick heroic close-up across a gleaming stainless-steel Ramly Burger stall griddle and twin tilted steel scrapers rendered in razor-sharp hard-edged bands of obsidian black (#0C1016), steel blue (#3F5973, #8EABBF), and pure untouched '#F6F7F5' chrome highlights that warp the overhead fluorescent tube into liquid reflections. Pop the sizzling plump burger wrapped inside its ruffled golden-yellow omelet blanket (#F2B830) and crisp bold zigzags of glossy vermilion chili sauce (#D9342B) and white mayo in vibrant 'graphic_marker' planes bordered cleanly with 'ink_tech', softening the stainless stall ledge with smooth 'airbrush_wide' gradients."
+    },
+    {
+      "sceneId": 54,
+      "sceneSlug": "crispy-apam-balik-stall",
+      "brushArenaIndex": 27,
+      "brushArenaTitle": "cracked earth tower works",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/027.js",
+      "styleName": "Sunbaked Craquelure & Seasoned Brass Relief",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Dry-Brush Craquelure & Fissure",
+      "groundColor": "#D9B378",
+      "frameTreatment": "full-bleed-tactile-surface",
+      "brushesToUse": [
+        "custom:fissure",
+        "custom:scrub",
+        "custom:dust"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), and register ref 027.js's three earth-and-texture custom brushes: 'fissure' (default weight:1.7, grain:0.76), 'scrub' (weight:8, grain:0.89, opacity:96), and 'dust' (spray weight:7, opacity:67). Fill the frame edge-to-edge with an overhead-angled tactile still life of a diagonal row of circular blackened-brass Apam Balik pans glowing above tiny flickering cobalt-blue gas flame jets (#2E86DE). Build the crispy golden-amber honeycomb pancake crust (#E6A832, #D9B378, #9E5B24) using dry-brush 'scrub' passes so warm tooth breaks through, then weave an interlocking network of crisp burnt-umber polygonal honeycomb bubbles and crispy cracked fold lines with 'fissure' (#543324, #30241F). Shower crushed roasted peanuts, glistening bright yellow sweetcorn kernels (#F7DF74), and sugar grains across the center using textured 'dust' spray and crisp highlight dabs."
+    },
+    {
+      "sceneId": 55,
+      "sceneSlug": "cendol-van-rain-tree",
+      "brushArenaIndex": 44,
+      "brushArenaTitle": "chinar courtyard miniature",
+      "brushArenaModel": "SpaceXAI: Grok 4.6",
+      "brushArenaRefJs": "references/brusharena/sketches/044.js",
+      "styleName": "Courtly Courtyard-Shade Miniature",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Miniature Flat Pigment & Gold",
+      "groundColor": "#E8D4A4",
+      "frameTreatment": "ruled-miniature-margin",
+      "brushesToUse": [
+        "rotring",
+        "pen"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm manuscript parchment ground (#E8D4A4), and enclose the scene inside a clean ruled golden-and-umber rectangular border (80px inset) with an ornamental margin following ref 044.js. Stage the Malaysian roadside cendol stall under a towering angsana rain tree using Persian miniature elevated-plane clarity (no muddy perspective shading!): spread a massive jewel-detailed emerald rain-tree canopy (#1C6A48, #388E4A, #8CC462) across the upper half—letting several dainty sunlit leaves break playfully past the top ruled border into the margin—arching over the charming white-and-blue cendol van, hand-crank ice shaver, and plastic stools. Foreground a hero enamel bowl piled high with snowy shaved ice laced in glossy dark gula Melaka (#6E351A), emerald pandan cendol droplets, maroon red beans (#A82E3A), and golden sweetcorn in crisp opaque flat fills inside hairline 'rotring' outlines (#2A1610)."
+    },
+    {
+      "sceneId": 56,
+      "sceneSlug": "char-kuey-teow-wok-hei",
+      "brushArenaIndex": 39,
+      "brushArenaTitle": "petrykivka oak garland",
+      "brushArenaModel": "Qwen: Qwen3.8 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/039.js",
+      "styleName": "Petrykivka Double-Loaded Flame Lacquer",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Comma-Stroke Lacquer Painting",
+      "groundColor": "#080808",
+      "frameTreatment": "lacquer-black-bleed",
+      "brushesToUse": [
+        "custom:comma",
+        "custom:commaFine",
+        "custom:commaThick",
+        "custom:berry"
+      ],
+      "p5BrushRecipe": "Configure createCanvas(1200, 1200, WEBGL), translate(-600, -600), flood the entire surface in glossy pitch-black hawker-night lacquer (#080808), and register ref 039.js's four Ukrainian Petrykivka single-stroke custom brushes: 'comma' (weight:4.5), 'commaFine' (weight:2.2), 'commaThick' (weight:7), and 'berry' (weight:3). Sculpt a dynamic curved blackened cast-iron wok at lower center erupting into a celebratory sweeping garland of wok-hei fire and tossed Penang Char Kuey Teow: build every leaping tongue of flame, curled coral-pink prawn (#E65C50), waving flat rice-noodle ribbon, emerald Chinese chive (#4A9E52), and bean sprout strictly from rhythmic clusters of fat teardrop-to-whiplash comma strokes in blazing vermilion (#F26419), egg-yolk gold (#F7C548), crisp cream (#EFE2D0), and deep amber, double-loading tips with a contrasting second stroke pass and swirling delicate 'kucheri' spark curls upward into the glossy dark night."
+    },
+    {
+      "sceneId": 57,
+      "sceneSlug": "pasar-malam-balang-drinks",
+      "brushArenaIndex": 59,
+      "brushArenaTitle": "prairie glass heron",
+      "brushArenaModel": "GPT-6.2 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/059.js",
+      "styleName": "Backlit Prairie Leaded Stained Glass",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Leaded Glass & Jewel Glaze",
+      "groundColor": "#1E222A",
+      "frameTreatment": "leaded-stained-glass",
+      "brushesToUse": [
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and adapt ref 059.js's Frank Lloyd Wright art-glass geometry into an illuminated nocturnal stained-glass window celebrating Malaysia's iconic Pasar Malam Air Balang drink tanks! Subdivide the square canvas with crisp, unwavering vertical and horizontal dark-bronze lead lines ('rotring' in #2B241B, weight 3.2) into disciplined rectilinear glass panes: leave outer night-market sky and table margins in hushed smoky slate-cream and deep indigo washes (#1C2438, #E6E0CF), and ignite five central tall rectangular acrylic drink tanks as jewel-like stained-glass lanterns—glowing rose-pink air bandung (#E84A78), luminous lime air tebu (#7BC950), sunny air jagung (#F5C836), warm amber mata kucing (#C9722A), and violet grape—each subdivided into faceted floating geometric ice-cube panes, slender vertical ladle bars, and a jewel-bright tied foreground drink bag with a diagonal striped straw."
+    },
+    {
+      "sceneId": 58,
+      "sceneSlug": "pisang-goreng-keropok-lekor",
+      "brushArenaIndex": 13,
+      "brushArenaTitle": "self carved minke print",
+      "brushArenaModel": "Inkling 2 Small",
+      "brushArenaRefJs": "references/brusharena/sketches/013.js",
+      "styleName": "Speckled Washi Reduction Woodcut",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Grain-Pressed Reduction Woodcut",
+      "groundColor": "#F1EAD9",
+      "frameTreatment": "washi-deckle-margin",
+      "brushesToUse": [
+        "2B",
+        "2H",
+        "HB",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), tone warm fibrous washi paper (#F1EAD9) speckled lightly with 'spray' (#E4DBC7, #D8CFB8) as in ref 013.js. Cut a charming handmade reduction woodcut of Malaysia's beloved 4 PM roadside snack stall: dominate the lower-left with a massive blackened cast-iron kuali swirling with rhythmic 'HB' flow-line oil ripples as a wire-mesh skimmer lifts crispy lacy golden-amber pisang goreng fritters (#E69B2E, #F7CE5B) glittering with tiny carved cream highlight nicks; balance the right with an angled draining tray of dark toasted keropok lekor sticks (#6B4226) and a glowing bowl of crimson chili dipping sauce (#C82D28) beneath a rustic zinc stall eave and green kampung palms (#467542). Give every flat colour block slightly jittered hand-cut edges, faint wavering woodgrain grooves ('2H'), and authentic pale patches where the ink missed the block."
+    },
+    {
+      "sceneId": 59,
+      "sceneSlug": "kacang-putih-bicycle-cart",
+      "brushArenaIndex": 68,
+      "brushArenaTitle": "mehndi hand tracery",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/068.js",
+      "styleName": "Mehndi Henna Filigree & Brass Tracery",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Henna Fineliner & Sandalwood",
+      "groundColor": "#ECD7BA",
+      "frameTreatment": "jharokha-arch-border",
+      "brushesToUse": [
+        "custom:hennaHair",
+        "custom:hennaFine",
+        "custom:hennaMed",
+        "custom:hennaSwell",
+        "custom:hennaLeaf",
+        "custom:hennaBold"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), bathe the ground in a warm sandalwood wash (#ECD7BA modulated softly with #DEB98D and twilight violet hints #694D61 at the top corners), and register ref 068.js's six swelling henna-cone brushes ('hennaHair' through 'hennaBold' with custom pressure curves for tear-drop leaf ends). Frame the beloved Malaysian Indian Kacang Putih bicycle pushcart inside scalloped architectural jharokha arches and trailing paisley vines drawn exclusively in rich rust-orange-to-deep-mahogany ink (#36100A, #752614, #BC5324). Transform the pushcart's illuminated compartmentalized glass showcase, spoked bicycle wheels, twisted spiral murukku coils, neat mounds of roasted chickpeas and chili peas, and crisp pointed newspaper cones into celebratory filigree mandalas contrasting dense dark banded accents with airy dotted mesh and swollen tear-drop petals."
+    },
+    {
+      "sceneId": 60,
+      "sceneSlug": "roadside-durian-stall",
+      "brushArenaIndex": 95,
+      "brushArenaTitle": "geode annual banding",
+      "brushArenaModel": "Thinking Machines: Inkling",
+      "brushArenaRefJs": "references/brusharena/sketches/095.js",
+      "styleName": "Cracked-Geode Granulating Mineral Wash",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Granulating Mineral Watercolour",
+      "groundColor": "#E8E0D8",
+      "frameTreatment": "full-bleed-geological",
+      "brushesToUse": [
+        "2B",
+        "pen"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm mineral paper ground (#E8E0D8), and reinterpret ref 095.js's cracked-open agate geode as an extraordinary close-up of a freshly split Malaysian Musang King durian at a roadside bamboo stall! Fill the canvas edge-to-edge with the dramatic split oval silhouette: paint the rugged thorny olive-green outer husk (#4A7038, #8A7F73) using rough granulating outer watercolour rings (brush.fillBleed(0.32) + heavy brush.fillTexture(0.75, 0.5)) edged by sharp faceted thorn points in crisp 'pen', stepping inward through concentric fibrous cream-white pith bands (#F6F3EE) that pool and granulate at every layer boundary. At the glowing hollow core, paint plump, deeply rich butter-yellow durian custard lobes (#F4C430, #D98E32) shimmering with internal warm light, accented by fine '2B' topographic contour rings and tiny glowing hanging-bulb halos above the dark night-market edge."
+    },
+    {
+      "sceneId": 61,
+      "sceneSlug": "roti-canai-tissue-tower",
+      "brushArenaIndex": 58,
+      "brushArenaTitle": "futurist sprinkler",
+      "brushArenaModel": "GPT-6.2 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/058.js",
+      "styleName": "Futurist Velocity & Force-Line Poster",
+      "styleFamily": "Pop, Comic & Poster",
+      "mediumBadge": "Futurist Charcoal & Force Rays",
+      "groundColor": "#A3A8A7",
+      "frameTreatment": "full-bleed-dynamic-poster",
+      "brushesToUse": [
+        "2B",
+        "cpencil"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), steel-griddle grey ground (#A3A8A7), and inject ref 058.js's Italian Futurist simultaneity into the theatrical flying artistry of a Malaysian mamak corner! Repeat the mamak chef's sweeping outstretched arms and the soaring, spinning paper-thin circular sheet of white roti canai dough (#F7E5C0) across 4–5 overlapping translucent motion phases arcing diagonally across the upper half. Anchor the dramatic right foreground with the towering sharp geometric golden-caramelized cone of Roti Tissue (#D99232) glistening with condensed-milk streaks beside twin stainless curry bowls (#C84B28). Slice the entire composition with vigorous diagonal ray-like force vectors in heavy '2B' charcoal (#242930) and electric cadmium-orange (#FF570D), shattering the gleaming steel griddle reflections and fluorescent night light into angular crosshatched 'cpencil' planes (brush.hatch) with zero visual resting point."
+    },
+    {
+      "sceneId": 62,
+      "sceneSlug": "mamak-football-projector",
+      "brushArenaIndex": 61,
+      "brushArenaTitle": "rave flyer still dancer",
+      "brushArenaModel": "MoonshotAI: Kimi K3.1 Pro",
+      "brushArenaRefJs": "references/brusharena/sketches/061.js",
+      "styleName": "1990s Xerox Halftone Crowd Zine",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Xerox Toner & Spot-Color Print",
+      "groundColor": "#E8E3D6",
+      "frameTreatment": "photocopied-flyer-edge",
+      "brushesToUse": [
+        "spray",
+        "HB",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), cheap newsprint flyer ground (#E8E3D6), and bring ref 061.js's loud, gritty 1990s photocopied street-poster aesthetic to Malaysia's iconic Mamak Big-Screen Football Night! Render the erupting sea of plastic chairs, stainless tables, and jubilant diverse fans jumping with arms flung skyward in high-contrast warped black toner silhouettes (#11110F) degraded with coarse 'spray' halftone grit, horizontal copier toner-streaks, and smeared banding. Cut bold stretched graphic bars of electric stadium-pitch emerald (#2ECC71) and safety-orange/crimson (#FF5308 / #D93838) across the upper outdoor projector screen and cheering crowd like raw zine spot-color overlays. Echoing ref 061.js's unforgettable poetic contrast, leave a quiet uncluttered margin at the lower corner where one lone unhurried teh tarik glass and small calm uncle stand sketched cleanly in gentle '2H' grey pencil outside the roar."
+    },
+    {
+      "sceneId": 63,
+      "sceneSlug": "milo-dinosaur-supper",
+      "brushArenaIndex": 20,
+      "brushArenaTitle": "contour relief cup",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/020.js",
+      "styleName": "Topographic Contour-Line Vessel Survey",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Contour Graphite & Tinted Wash",
+      "groundColor": "#FAF3DF",
+      "frameTreatment": "drafting-survey-margins",
+      "brushesToUse": [
+        "2H",
+        "HB",
+        "2B"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), plain cream drafting-film ground (#FAF3DF) with generous quiet survey margins, and adapt ref 020.js's analytical contour-relief vessel study to Malaysia's legendary midnight Milo Dinosaur! Place the tall sweating glass overflowing with its spiky volcanic mountain of dry cocoa Milo powder low and slightly to the right (paired subtly with the curved rim of an oval Maggi Goreng platter and halved calamansi lime at lower left), describing every curved cylinder wall, ice cube ridge, spoon handle spur, and towering cocoa summit exclusively through dense, nested curving graphite contour lines ('2H'/'HB', with every fifth index contour pressed darker in '2B'). Step soft translucent hypsometric watercolour washes (brush.fillBleed(0.1)) through cool condensation sage (#4D9448), creamy malted tan (#D0BD7E), rich chocolate umber (#A66A3E, #5E361E), and fiery Maggi-sambal russet (#D94A28) up to a sparkling powdery highlight peak."
+    },
+    {
+      "sceneId": 64,
+      "sceneSlug": "nasi-kandar-kuah-campur",
+      "brushArenaIndex": 89,
+      "brushArenaTitle": "majolica plate",
+      "brushArenaModel": "OpenAI: GPT-6.1 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/089.js",
+      "styleName": "Kiln-Pooled Glaze Ceramic Charger",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Maiolica Kiln-Glaze & Pen",
+      "groundColor": "#7A341C",
+      "frameTreatment": "ceramic-charger-corners",
+      "brushesToUse": [
+        "pen",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), leave the four outer corners in rich unglazed dark-terracotta earthenware (#7A341C textured with subtle 'spray'), and center a grand circular milky tin-white ceramic charger plate (#FFF6E4, radius 490) rimmed with scrolling botanical acanthus and Penang-spice garlands following ref 089.js. Inside the deep circular well of the plate, paint an irresistible hero close-up of Penang Nasi Kandar Kuah Banjir strictly using fluid pooled kiln-glaze pigments (brush.fill + generous brush.fillBleed(0.35) so colors genuinely pool and marble together like flooded curries!): overlapping rivers of fiery crimson fish curry (#9E2A1C), golden turmeric dhal (#EDC52B), deep umber beef kicap (#592A18), copper-green okra pods (#24885B), and crisp golden fried chicken berempah (#C56A2D) over snowy rice, defined with lively manganese-brown 'pen' contours (#3A2230)."
+    },
+    {
+      "sceneId": 65,
+      "sceneSlug": "lok-lok-midnight-van",
+      "brushArenaIndex": 80,
+      "brushArenaTitle": "crossprocessed phoenix",
+      "brushArenaModel": "Anthropic: Claude Sonnet 5",
+      "brushArenaRefJs": "references/brusharena/sketches/080.js",
+      "styleName": "Cross-Processed Found-Roll 35mm Night",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Cross-Processed Grain & Bloom",
+      "groundColor": "#0A141A",
+      "frameTreatment": "tilted-35mm-snapshot",
+      "brushesToUse": [
+        "spray",
+        "2B",
+        "HB",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#0A141A'), and frame the open-back midnight Malaysian Lok-Lok skewer van at a casual, voyeuristic 4-degree tilt like a treasured found 35mm snapshot from a cross-processed roll following ref 080.js. Push the midnight street shadows, shuttered shophouses, and parked silhouettes into rich cross-processed cyan and petrol-teal (#102B34, #2EC4C4), blow out the van's blazing overhead halogen tubes and billowing boiling steam clouds into acid yellow-green (#C7E65A, #FEF3C0), and ignite the crimson sweet-chili dipping jars, van taillights, and neon signage into hot magenta halos (#FF2EC4) using layered low-opacity 'spray' bloom passes. Sketch the rainbow racks of color-coded bamboo skewers and friends in slippers with gritty '2B'/'rotring' accents, then coat the whole canvas in heavy 'spray' grain, brush.mass crushed blacks, and deep corner vignetting."
+    },
+    {
+      "sceneId": 66,
+      "sceneSlug": "five-foot-way-supper",
+      "brushArenaIndex": 35,
+      "brushArenaTitle": "burin stone arches",
+      "brushArenaModel": "DeepSeek: DeepSeek V4.1 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/035.js",
+      "styleName": "Piranesian Colonial-Arch Burin Etching",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Architectural Burin Etching",
+      "groundColor": "#F2E8D3",
+      "frameTreatment": "etched-plate-margin",
+      "brushesToUse": [
+        "pen",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), ground the plate in warm antique cream paper (#F2E8D3) with a faint unwiped grey-taupe plate tone (#8D8A7C) tucked softly into the upper sky and corners following ref 035.js. Construct a grave, monumental, Piranesian perspective looking down a colonnade of stately Malaysian heritage five-foot-way (kaki lima) plaster arches looming dramatically overhead in near-black engraved ink (#17140F, #1E1A13). Use crisp 'rotring' and 'pen' linework to carve tight crosshatching inside the shadowed arch soffits, repeating geometric encaustic floor tiles along the walkway, folding wooden shop grilles, and delicate flicked lines for ferns sprouting from damp plaster cornices—leaving pure scraped-back '#F2E8D3' paper highlights where cool corridor lamp light bathes the intimate wooden supper table, porcelain bowls, and plump curled ginger cat asleep beneath a chair."
+    },
+    {
+      "sceneId": 67,
+      "sceneSlug": "claypot-chicken-rice-charcoal",
+      "brushArenaIndex": 49,
+      "brushArenaTitle": "jomon corded pane",
+      "brushArenaModel": "Google: Gemini 4 Argon",
+      "brushArenaRefJs": "references/brusharena/sketches/049.js",
+      "styleName": "Hand-Built Earthenware & Charcoal-Soot Relief",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Corded Clay & Charcoal Mass",
+      "groundColor": "#141619",
+      "frameTreatment": "handbuilt-clay-relief",
+      "brushesToUse": [
+        "custom:clay_gouge",
+        "charcoal",
+        "2B",
+        "2H",
+        "cpencil",
+        "rotring",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), ground the canvas in deep kiln-soot charcoal (#141619), and register ref 049.js's primal custom brush 'clay_gouge' (default weight:2.2, scatter:0.65, grain:16, noise:0.85) alongside 'charcoal', '2B', and 'spray'. Render the wire-bound blackened Malaysian Claypot Chicken Rice pot resting over glowing charcoal clay stoves as a heavy, sculptural Jōmon-inspired fired earthenware relief: build the surrounding hearth wall and pot exterior from dense brush.mass layers in dark terracotta, burnt umber, and wood-ash grey (#4A322D, #6E4B43, #87635A) pressed with rhythmic diagonal rolled-cord 'clay_gouge' impressions and hand-built coiled rim ridges. Sculpt the billowing aromatic steam rising from the lifted domed lid as twisted-rope relief ridges, letting fiery ember glow (#C9402B, #E89B38) and glossy soy-chicken/lap-cheong highlights smolder warmly out of the earthy charcoal smoke."
+    },
+    {
+      "sceneId": 68,
+      "sceneSlug": "dim-sum-bamboo-steamers",
+      "brushArenaIndex": 83,
+      "brushArenaTitle": "secession gilded seam",
+      "brushArenaModel": "Google: Gemini 3.8 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/083.js",
+      "styleName": "Vienna Secession Gilt-Lattice Teahouse",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Gilded Ornament & Pencil",
+      "groundColor": "#3D3028",
+      "frameTreatment": "secession-gilded-panel",
+      "brushesToUse": [
+        "marker",
+        "2B",
+        "HB",
+        "2H",
+        "cpencil"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm lacquered-teak umber ground (#3D3028), and channel Gustav Klimt's sumptuous Vienna Secession decoration from ref 083.js. Envelop the heritage Ipoh dim sum parlor backdrop and carved wooden screen in an opulent flat gilded mosaic of spirals, lattice rectangles, gold-ochre washes (#CCA052, #ECD599, #F5C882), crimson-lacquer squares (#D63B32), and celadon porcelain accents (#9ECBC1), using brush.field('curved') brush.flowLine strokes to curl swirling luminous golden steam plumes upward from the open circular woven bamboo steamers. Inside the center round table, model the delicate translucent pleated shrimp har gow, golden egg tarts, fluffy split char siew bao, and pouring porcelain teapot softly in tender '2H'/'HB'/'cpencil' shading, leaving one crisp bare raw-umber wooden table seam slicing cleanly across the foreground for striking architectural calm."
+    },
+    {
+      "sceneId": 69,
+      "sceneSlug": "rojak-pasembur-cart",
+      "brushArenaIndex": 54,
+      "brushArenaTitle": "zhostovo black tray",
+      "brushArenaModel": "Tencent: Hy4 preview",
+      "brushArenaRefJs": "references/brusharena/sketches/054.js",
+      "styleName": "Folk-Lacquer Coral & Jade Enamel Tray",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Lacquered Enamel Comma-Stroke",
+      "groundColor": "#050505",
+      "frameTreatment": "lacquer-oval-tray",
+      "brushesToUse": [
+        "marker",
+        "pen"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), flood the ground in glossy nocturnal black-teal lacquer (#050505, #0A1A22) following ref 054.js's high-contrast coral-and-lime folk enamel palette. Frame the perimeter in a luminous hand-painted ornate oval border of paired golden comma scrolls and fine bead dots (#ECC878, #E6A634). Inside the dark twilight medallion, celebrate a Malaysian Penang Rojak & Pasembur corner pushcart: underpaint the metal plate and glass cart showcase in deep dark shadow (#4A1512, #112B33), then lift out crispy golden-coral cucur udang prawn fritters (#E0675C, #F89B83), glossy amber sweet-peanut kuah rojak, bright crisp emerald cucumber shreds (#8BC34A, #4E9448), creamy jicama slices (#FFF6E0), and yellow hard-boiled egg quarters using confident, tapered single-stroke comma flicks (brush.beginStroke + brush.move + brush.endStroke) crowned with brilliant cream specular highlights."
+    },
+    {
+      "sceneId": 70,
+      "sceneSlug": "mamak-guitar-lepak",
+      "brushArenaIndex": 18,
+      "brushArenaTitle": "lullaby spectrogram",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/018.js",
+      "styleName": "Nocturnal Acoustic-Chord Spectrogram",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Harmonic Spectrogram & Graphite",
+      "groundColor": "#D8CDB9",
+      "frameTreatment": "horizontal-acoustic-sheet",
+      "brushesToUse": [
+        "2H",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm toned newsprint ground (#D8CDB9), and transform a 3 AM Malaysian mamak acoustic-guitar lepak session into ref 018.js's hauntingly tender sound-visualization aesthetic ('calm heard rather than seen'). Across the wide horizontal sheet (clipped cleanly inside soft paper margins), build stacked, feathered, smudged harmonic frequency bands running edge-to-edge using low-opacity watercolour washes (brush.fillBleed(0.42)) and soft 'spray': a deep resonant fundamental band of midnight indigo and Prussian blue (#161F33, #4A648C) anchoring the lower third—where subtle hushed silhouettes of four friends in red/blue plastic chairs and a wooden acoustic guitar nestle inside the bass chord—rising into thinner shimmering amber-ochre (#D98E42, #F4DFB0) and slate harmonic overtones that fade gently into bare warm paper beneath a faint crescent moon. Rule unobtrusive rhythmic '2H' vertical pencil time-ticks along the base like slow midnight strums."
+    },
+    {
+      "sceneId": 71,
+      "sceneSlug": "balik-kampung-highway-jam",
+      "brushArenaIndex": 9,
+      "brushArenaTitle": "han lacquer cloudscroll",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/009.js",
+      "styleName": "Cinnabar-on-Black Lacquer Highway Ribbon",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Han Cinnabar & Black Lacquer",
+      "groundColor": "#070404",
+      "frameTreatment": "lacquer-edge-bleed",
+      "brushesToUse": [
+        "rotring"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), and coat the entire canvas edge-to-edge in a deep, glossy Han-dynasty black lacquer ground (#070404 washed faintly with #110605) exactly as in ref 009.js. Using strictly fine, even-weighted 'rotring' pen splines in blazing cinnabar red (#E23A22) and antique dull gold ochre (#C9983F), transform Malaysia's legendary Balik Kampung North-South Expressway jam into a mesmerizing celestial ribbon scroll: sweep an elevated, unbroken S-curve river of parallel crimson taillight trails winding from the lower foreground deep into stylized curling Han-scroll rainforest cloud hills, balanced by a slender parallel ochre-gold river of oncoming headlights, curled mist spirals, and a delicate ornamental crescent moon above. Reject realistic depth in favor of hypnotic flat ornamental qi rhythm—so millions of homecoming Malaysians read as one glowing river of crimson light flowing home."
+    },
+    {
+      "sceneId": 72,
+      "sceneSlug": "old-penang-ferry-deck",
+      "brushArenaIndex": 87,
+      "brushArenaTitle": "gold ground ferry",
+      "brushArenaModel": "OpenAI: GPT-5.6 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/087.js",
+      "styleName": "Rimpa Gold-Leaf Screen & Tarashikomi",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Gold-Leaf Screen & Sumac Ink",
+      "groundColor": "#C89428",
+      "frameTreatment": "byobu-folding-screen",
+      "brushesToUse": [
+        "marker",
+        "pen",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and construct ref 087.js's luminous two-panel Japanese Rimpa folding screen (byōbu) divided down the center by a subtle vertical fold seam, laying an expansive burnished ochre-gold ground (#B88722, #D09A2D, #E1B957) in broad abutting square marker-leaf passes with faint gold-foil grid seams. Across the lower half, weave rhythmic curling decorative waves of Penang Strait malachite green (#2A6B46) and deep ultramarine (#2C5E8A) using wet-into-wet tarashikomi pooling (brush.fill + generous brush.fillBleed(0.35)). Anchor the lower-right panel with the iconic saffron-yellow and forest-green painted railing, lifebuoy, and silhouetted family on the old Penang ferry deck, while far across the golden expanse on the left panel rise the delicate sumac-brown ink silhouettes (#5D291D) of George Town's waterfront, slender Komtar tower, graceful Penang Bridge cables, and wheeling sea gulls."
+    },
+    {
+      "sceneId": 73,
+      "sceneSlug": "proton-saga-kancil-trip",
+      "brushArenaIndex": 28,
+      "brushArenaTitle": "chrome warped sky",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/028.js",
+      "styleName": "Chrome Bumper Fish-Eye Reflection",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Optical Chrome Marker Gloss",
+      "groundColor": "#141B24",
+      "frameTreatment": "curved-chrome-bleed",
+      "brushesToUse": [
+        "marker",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#141B24'), and turn a Malaysian 1990s family road trip into ref 028.js's slick, optical, pop-surreal chrome mirror study. Fill the entire frame with the curving polished chrome fender and side mirror of a classic first-generation boxy Proton Saga sedan, bending the reflected coastal Malaysian trunk road into bulging, luminous curved ribbons: warp the cerulean sky (#5AA3D9), piled tropical cumulus clouds (#ECE9E2), arching coconut palms (#3F7D42), crisp white highway stripes, and the cute compact teal Perodua Kancil (#2C8A88) following behind into sleek distorted arcs across the curved steel surface. Paint hard-edged optical reflection bands transitioning sharply from blinding pure-white specular streaks through cool steel grey (#B7BAB4) to inky blue-black shadows (#111C2D), tucking a tiny nostalgic reflection of a hanging woven ketupat mirror charm along the inner curve."
+    },
+    {
+      "sceneId": 74,
+      "sceneSlug": "rr-tapah-midnight-stop",
+      "brushArenaIndex": 60,
+      "brushArenaTitle": "soviet busstop crane",
+      "brushArenaModel": "GPT-6.2 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/060.js",
+      "styleName": "Brutalist Highway-Pavilion & Tile Mosaic",
+      "styleFamily": "Painterly & Mural",
+      "mediumBadge": "Charcoal Concrete & Mosaic",
+      "groundColor": "#28303B",
+      "frameTreatment": "wide-panoramic-bleed",
+      "brushesToUse": [
+        "charcoal",
+        "2H",
+        "marker"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), and adapt ref 060.js's stark, poetic brutalist transit-pavilion aesthetic to Malaysia's iconic midnight R&R Tapah sanctuary along the PLUS highway! Set a low horizon beneath a vast, moody dark-indigo Titiwangsa mountain sky (#161E2E, #546B8C) with starry haze. Sculpt the iconic pitched, cantilevered open-air concrete R&R food-court pavilion and tall sodium parking-bay floodlight towers using grainy weathered 'charcoal' and '2H' stains, and ignite the recessed food-court walls and stall signage ('MEDAN SELERA', 'SURAU' suggested via geometric blocks) with a vibrant geometric square-tile mosaic built from tiny crisp 'marker' squares in warm tungsten amber (#F2A438), cream (#F7E2B2), emerald (#2C5E44), and brick red—while a small idling express bus and stretching family beside an open-doored sedan provide lonely, heartfelt midnight human scale."
+    },
+    {
+      "sceneId": 75,
+      "sceneSlug": "ktm-jungle-railway-window",
+      "brushArenaIndex": 73,
+      "brushArenaTitle": "gongbi timber rainbow bridge",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/073.js",
+      "styleName": "Qinglu Blue-Green Mineral Karst Handscroll",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Qinglu Mineral Gongbi Scroll",
+      "groundColor": "#DFD0AB",
+      "frameTreatment": "framed-train-handscroll",
+      "brushesToUse": [
+        "rotring",
+        "2H"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), lay ref 073.js's aged woven-silk ground (#DFD0AB) textured with ultra-fine horizontal and vertical '2H' silk-thread grain, and frame the composition through the iconic rounded-corner aluminum carriage window of the KTM Jungle Railway draped with a softly fluttering retro sky-blue curtain (#3A72A8) and foreground fold-down table holding a hot teh tarik cup and red-and-white KTM ticket. Through the wide scenic window opening, paint Pahang and Kelantan's soaring limestone karst cliffs, winding river bends, tiny wooden kampung houses, and lush emerald oil-palm valleys in authentic Song-dynasty Qinglu (blue-green) courtly mineral pigments: layer flat translucent washes of malachite (#0E6B43, #32B874), azurite blue (#3A72A8), warm golden-dawn mist (#F2C66D), and fine 'cun' rock contour strokes locked cleanly inside hair-fine iron-wire 'rotring' outlines (#1B1612)."
+    },
+    {
+      "sceneId": 76,
+      "sceneSlug": "kedah-sekinchan-paddy-fields",
+      "brushArenaIndex": 26,
+      "brushArenaTitle": "terraced coast light",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/026.js",
+      "styleName": "Flooded-Terrace Banded Watercolour",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Banded Watercolour & Pencil",
+      "groundColor": "#F7E5B8",
+      "frameTreatment": "full-bleed-horizon-bands",
+      "brushesToUse": [
+        "2H",
+        "HB"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm sunlit cream-apricot ground (#F7E5B8), and follow ref 026.js's serene, agricultural horizontal-band watercolour choreography for Kedah and Sekinchan's golden paddy ocean! Stack dozens of sweeping, slightly curved horizontal flooded-field contour strips receding gently toward the distant hazy violet peak of Gunung Jerai (#5E4F7A), alternating luminous transparent watercolour washes (brush.fill + brush.fillBleed(0.22)) of ripening gold (#E8B634), tender lime-emerald (#6B9C3E), glassy sky-reflecting tangerine (#E67238), and wet silver irrigation canals. Edge every earthen bund terrace and narrow straight bicycle path with delicate dark 'HB'/'2H' pencil berm lines and fine grassy vertical hatching, anchoring the calm expanse with a tiny parked mint-green bicycle beside a wooden pondok sawah hut and a graceful V-line of tiny white egrets lifting into the sunset."
+    },
+    {
+      "sceneId": 77,
+      "sceneSlug": "sarawak-river-ferry-crossing",
+      "brushArenaIndex": 40,
+      "brushArenaTitle": "burin stone arches",
+      "brushArenaModel": "Qwen: Qwen3.8 Max (0902)",
+      "brushArenaRefJs": "references/brusharena/sketches/040.js",
+      "styleName": "Wave-Field Intaglio River Engraving",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Wave-Field Intaglio & Aquatint",
+      "groundColor": "#F5F0E0",
+      "frameTreatment": "intaglio-aquatint-margin",
+      "brushesToUse": [
+        "pen",
+        "rotring"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm ivory engraving stock (#F5F0E0) with soft unwiped dusky taupe-amber plate tone washes (#8A8578, #C96E3C at low opacity) in the four corners and twilight sky, directly applying ref 040.js's wave-field engraving system. Activate brush.field('waves') across the vast middle expanse of the mighty Bornean Sarawak river (Batang Lupar / Rajang) to sweep hundreds of long parallel undulating 'pen' and 'rotring' engraved river swells (#1A1510, #3A352C) reflecting pale scraped-paper dusk highlights (#F2BD5C). In the lower foreground, engrave the open weathered timber-and-steel vehicular deck of the classic Sarawak river ferry—compact cars, lined kapcai motorbikes, heavy iron safety chain, and leaning passengers—with dense directional brush.hatch crosshatching, balancing the far shore with delicate flicked feathery nipah-palm fronds and tiny glowing kampung porch dots."
+    },
+    {
+      "sceneId": 78,
+      "sceneSlug": "cameron-highlands-tea-mist",
+      "brushArenaIndex": 71,
+      "brushArenaTitle": "contour relief cup",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/071.js",
+      "styleName": "Hypsometric Highland Relief Cartography",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Hypsometric Elevation Map",
+      "groundColor": "#F6F1E2",
+      "frameTreatment": "cartographic-neatline",
+      "brushesToUse": [
+        "2B",
+        "HB",
+        "2H"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), crisp cream cartographic drafting film (#F6F1E2), and rule ref 071.js's clean survey neatline border with corner registration ticks (65px inset). Sculpt Cameron Highlands' rolling emerald tea plantations and layered Pahang mountain ridges using a continuous mathematical elevation height-field H(x, y): paint stepped, vivid saturated hypsometric watercolour bands (brush.fill + brush.fillBleed(0.14)) climbing from deep valley forest emerald (#2E6E46) through lush chartreuse tea terraces (#7AB85C, #A8AE26), red-earth plucking paths (#B84C38), and sunlit highland ochre (#F4DFB0) up to pearlescent dawn-mist cloud caps (#DCE8ED, #FAF7EE). Trace dense nested topographic contour loops across every undulating tea hill—pressing every fourth index contour firmer in dark '2B' graphite and intermediate contours in fine '2H'—nestling the tiny crisp silhouette of a white-and-terracotta highland tea house right atop the central ridge spur."
+    },
+    {
+      "sceneId": 79,
+      "sceneSlug": "genting-cable-car-fog",
+      "brushArenaIndex": 65,
+      "brushArenaTitle": "fogbound tidepool",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/065.js",
+      "styleName": "Pearlescent Highland-Cloud & Wave-Field Mist",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Marine-Fog Veils & Flow Mist",
+      "groundColor": "#ECEFE9",
+      "frameTreatment": "full-bleed-cloud-veil",
+      "brushesToUse": [
+        "2B",
+        "2H",
+        "HB",
+        "cpencil",
+        "rotring",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), cool pearl-white cloud ground (#ECEFE9), and port ref 065.js's exquisite 907-line drifting atmospheric mist layering. Activate brush.field('waves') to sweep soft horizontal pearl, oyster, and sea-glass highland cloud bands (#E4E8E5, #C4cdd0, #BDCEC8) using ultra-wet brush.fillBleed(0.42) washes and gentle 'spray' fog wisps that swallow the deep emerald rainforest valley (#355E4B) and receding steel cable-car pylons into ghostly faint '2H' graphite contours with completely lost edges. Slice two crisp taut dark-steel suspension cables diagonally across the glowing mist ('rotring' + '2B') carrying the hero focal point: a vivid, jewel-bright crimson-and-sunshine-yellow 1990s Genting Skyway gondola cabin (#D93232, #F4C430) gliding courageously straight into the radiant white highland clouds, its vibrant primary color singing alone in the cool hushed mountain fog."
+    },
+    {
+      "sceneId": 80,
+      "sceneSlug": "kampung-baru-klcc-dusk",
+      "brushArenaIndex": 38,
+      "brushArenaTitle": "la mancha bypass",
+      "brushArenaModel": "OpenAI: GPT-6.1 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/038.js",
+      "styleName": "Bleach-Bypass Metallic Skyline Panorama",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Crushed-Contrast Silver Film",
+      "groundColor": "#292C2C",
+      "frameTreatment": "panoramic-cinema-still",
+      "brushesToUse": [
+        "charcoal",
+        "2B",
+        "HB",
+        "spray"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#292C2C'), and channel ref 038.js's solemn, metallic bleach-bypass cinema panorama for Malaysia's unforgettable visual dialogue between Kampung Baru and the Petronas Twin Towers. Lay a dramatic wide twilight sky tinted with cool silver-grey, faint verdigris-violet mist (#71807A, #2E264A), and dirty dusk amber (#A0A29A, #C45B78 muted). Silhouette the foreground wooden Kampung Baru pitched roofs, carved scalloped papan cantik fascia trim, utility wires, and swaying coconut palms in brutal crushed 'charcoal' brush.mass blacks (#080D0D, #111616) pierced only by tiny warm amber porch-lamp glints (#F2A842). Rising heroically behind the humble timber rooftops, sculpt the iconic Petronas Twin Towers and luminous skybridge in sharp hard-graphite ('HB'/'2B') silver-metallic facets whose lit edges blow out into glaring burnt-in paper white (#DCE8F2), glazing the entire print in fine gritty 'spray' cinema grain."
+    },
+    {
+      "sceneId": 81,
+      "sceneSlug": "lighting-pelita-malam-raya",
+      "brushArenaIndex": 53,
+      "brushArenaTitle": "zhostovo black tray",
+      "brushArenaModel": "Qwen: Qwen3.8 Flash",
+      "brushArenaRefJs": "references/brusharena/sketches/053.js",
+      "styleName": "Zhostovo Gold-Scrolled Nocturnal Lacquer",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Zhostovo Loaded-Brush Lacquer",
+      "groundColor": "#0A0A0A",
+      "frameTreatment": "lacquer-oval-tray",
+      "brushesToUse": [
+        "custom:loaded",
+        "custom:comma",
+        "custom:petal",
+        "custom:leaf",
+        "custom:scroll",
+        "custom:goldfin"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), coat the full canvas in glossy midnight lacquer black (#0A0A0A), and register ref 053.js's six sumptuous custom Zhostovo brushes ('loaded', 'comma', 'petal', 'leaf', 'scroll', 'goldfin'). Frame the scene inside an ornate oval gilded border built from tiny opposing 'scroll' strokes and corner flourishes in burnished gold (#C8A84B, #D4B85C). Within the midnight oval, underpaint the curving kampung garden path, lush night palm fronds (#1A3D1A, #2D5A2D), and glowing wooden stilt Malay house dark before lifting out a magical curving constellation of split-bamboo and tin Malam Tujuh Likur pelita oil lamps: paint every luminous teardrop amber flame (#F7B538, #FFDF78), warm radial firelight halo, flickering matchstick, and silver crescent moon using confident loaded single-stroke 'comma' and 'petal' lifts crowned with crisp cream sparks."
+    },
+    {
+      "sceneId": 82,
+      "sceneSlug": "weaving-ketupat-rendang",
+      "brushArenaIndex": 78,
+      "brushArenaTitle": "knotted swallow loop",
+      "brushArenaModel": "Anthropic: Claude Sonnet 5",
+      "brushArenaRefJs": "references/brusharena/sketches/078.js",
+      "styleName": "Stencil-Labelled Ribbon-Weave Schematic",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Minimalist Knot Schematic",
+      "groundColor": "#FDFCF7",
+      "frameTreatment": "minimalist-drafting-plate",
+      "brushesToUse": [
+        "rotring",
+        "2H"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), crisp warm cream drafting ground (#FDFCF7), and directly adapt ref 078.js's crisp, minimalist mathematical knot-diagram discipline to Malaysia's festive craft of weaving diamond Ketupat! Lay faint '2H' geometric compass-and-diamond construction arcs (#D4D4D4) and subtle silhouette hints of the backyard iron rendang kawah steaming below. Center an enlarged, crystal-clear interlocking topological weave of young coconut palm ribbons drawn in steady crisp 'rotring' outlines (rich palm-leaf green #355E34 & deep indigo-umber #2A2F7A) where every over-strand glides unbroken while every under-strand halts with a crisp flush gap—tracing one active weaving strip through the entire diamond loop in bright celebratory vermilion-saffron (#D98A32 / #E34234) with crisp vector-drawn stencil step letters ('1', '2', '3', 'A', 'B' built via brush.line helpers, never p5 text()) marking each fold crossing."
+    },
+    {
+      "sceneId": 83,
+      "sceneSlug": "bunga-api-sparklers-yard",
+      "brushArenaIndex": 10,
+      "brushArenaTitle": "diffraction firework",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/010.js",
+      "styleName": "X-Ray Diffraction Sparkler Starburst",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Diffraction Spray & Constellations",
+      "groundColor": "#0A0C12",
+      "frameTreatment": "full-bleed-starfield",
+      "brushesToUse": [
+        "spray",
+        "pen"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), and wash a deep velvety nocturnal indigo-charcoal sky (#0A0C12, #161C33) inspired by ref 010.js's dazzling diffraction-pattern firework. Anchor the lower foreground with joyous dark silhouettes of Malaysian kids in baju Melayu and baju kurung holding slender iron wire sparklers (bunga api) outside a warmly lit suburban open-house porch, then explode the upper two-thirds into crystalline symmetric constellations of blazing sparks: build concentric rings of sharp dazzling 'pen' dots and grainy 'spray' halos in blinding white-gold (#FFF3B0), rich marigold (#F7B538), sizzling tangerine (#E66838), and faint festive magenta-rose—brightest and largest around the burnt-out central sparkler cores and fading outward into delicate starry halos linked by whisper-thin crosshatched light rays and swirling long-exposure golden light ribbons."
+    },
+    {
+      "sceneId": 84,
+      "sceneSlug": "lion-dance-cny-street",
+      "brushArenaIndex": 47,
+      "brushArenaTitle": "kabuki rice jar",
+      "brushArenaModel": "DeepSeek: DeepSeek V4 Pro 0813",
+      "brushArenaRefJs": "references/brusharena/sketches/047.js",
+      "styleName": "Kabuki Kumadori Theatrical Tableau",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Kumadori Brush & Stage Wash",
+      "groundColor": "#CCD8DC",
+      "frameTreatment": "raked-stage-tableau",
+      "brushesToUse": [
+        "marker",
+        "pen",
+        "2B",
+        "HB"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), cool sunlit shophouse-sky ground (#CCD8DC), and stage Malaysia's Chinese New Year Southern Lion Dance like ref 047.js's bold, defiant frontal Kabuki stage tableau! Anchor the lower base with horizontal raked five-foot-way planks drawn in warm brown 'HB'/'2B' pencil (#4A3828), backed by flat theatrical shophouse stage flats of rich emerald pine (#1E3F34), burnished gold calligraphy banners (#D4BE55), and swinging crimson lanterns. Front-and-center, strike an unforgettable heroic pose of the leaping ornate Southern Lion head reaching upward toward dangling crisp green lettuce and a red ang pow packet: sweep thick, confident opaque 'marker' and 'pen' strokes in imperial crimson (#D92323, #BF3A20), bold sumi-black (#161616), metallic gold (#F4C22C), and fluffy cream fur (#EDE2CC) over layered watercolour washes, scattering sharp celebratory shredded red firecracker confetti flecks across the glowing morning smoke."
+    },
+    {
+      "sceneId": 85,
+      "sceneSlug": "tossing-yee-sang-reunion",
+      "brushArenaIndex": 98,
+      "brushArenaTitle": "majolica plate",
+      "brushArenaModel": "Gemini 4 Carbon",
+      "brushArenaRefJs": "references/brusharena/sketches/098.js",
+      "styleName": "Terracotta-Rim Polychrome Banquet Medallion",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Polychrome Glaze & Terracotta",
+      "groundColor": "#9B3D22",
+      "frameTreatment": "ceramic-charger-corners",
+      "brushesToUse": [
+        "custom:glazeBand",
+        "custom:quill",
+        "2H",
+        "charcoal",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), paint the four outer corners as rich, wheel-turned imperial-red/terracotta reunion tablecloth ground (#9B3D22, #6E2310 textured with 'charcoal' grain and 'spray'), and register ref 098.js's two custom ceramic brushes: 'glazeBand' (marker weight:3.2, opacity:95) and 'quill' (default weight:0.48, grain:6). Center a monumental milky tin-white Chinese reunion platter (#FAF6EE, radius 495) ringed with concentric golden-and-cobalt 'glazeBand' filetti circles and scrolling festive peony-and-mandarin garlands. Inside the radiant circular platter, explode an exuberant overhead radial Lou Hei Yee Sang toss: seven pairs of crisp 'quill'-outlined wooden chopsticks reaching inward from every compass edge to lift a dazzling swirling vortex of glazed watercolour ribbons—vivid magenta pickled ginger (#E6528C), bright carrot orange (#F2A82E), emerald lime (#4CA65A), coral salmon, white radish shreds, and golden crispy pok chui crackers."
+    },
+    {
+      "sceneId": 86,
+      "sceneSlug": "mid-autumn-cellophane-lanterns",
+      "brushArenaIndex": 62,
+      "brushArenaTitle": "polarised crystal cat",
+      "brushArenaModel": "MoonshotAI: Kimi K3.1 Pro",
+      "brushArenaRefJs": "references/brusharena/sketches/062.js",
+      "styleName": "Prismatic Cellophane Interference Optics",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Prismatic Shards & Fine Ink",
+      "groundColor": "#030307",
+      "frameTreatment": "microscope-aperture-ring",
+      "brushesToUse": [
+        "rotring",
+        "pen"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), pitch midnight-indigo field (#030307, #192340), and translate ref 062.js's blazing electric birefringent interference-shard palette into the magical stained-glass glow of Malaysian Mid-Autumn cellophane lanterns (tanglung)! Frame the scene inside a clean circular nocturnal viewing rim crowned by a huge luminous pearl-gold harvest moon spherulite (#FFF0A6, #F6C453) radiating faint interference halos across the upper sky. Construct three glowing handcrafted wire-and-cellophane lanterns suspended on slender bamboo sticks—a radiant ruby-crimson and gold goldfish lantern (#E8383B, #E76F51), an electric sapphire-and-emerald butterfly lantern (#2E9E8A, #1C76B8), and a pleated accordion lantern (#D9487B, #B5179E)—purely out of angular interlocking translucent crystal-cellophane facets filled with sharp graded watercolour washes (brush.fillBleed(0.12)) and edged cleanly with crisp dark wire-frame 'rotring' contours, casting needle-like golden candle reflections onto the dark taman lane below."
+    },
+    {
+      "sceneId": 87,
+      "sceneSlug": "morning-deepavali-kolam",
+      "brushArenaIndex": 51,
+      "brushArenaTitle": "secession gilt flakes",
+      "brushArenaModel": "OpenAI: GPT-6 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/051.js",
+      "styleName": "Klimt Secession Gilded Tessera Mandala",
+      "styleFamily": "Ceramic, Glass & Mosaic",
+      "mediumBadge": "Gilded Mosaic Tesserae",
+      "groundColor": "#39251E",
+      "frameTreatment": "secession-double-rule",
+      "brushesToUse": [
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), ground the porch threshold in deep ceremonial raw-umber tile patterns (#39251E, #60402B) enclosed inside ref 051.js's rigid thin double-ruled rectangular frame (52px inset). Render Malaysia's breathtaking morning Deepavali Kolam as an opulent, shadowless Klimt-Secession gilded mosaic mandala seen from slightly above: weave symmetrical fanning peacock feathers and blooming lotus petals from hundreds of crisp flat tessera chips of burnished gold ochre (#F0D99C, #F4B424), radiant magenta (#D92B7A), vivid turquoise (#1C9E9A), emerald (#388E46), and snowy rice white (#F5EFE0). Outline every curling petal chip and dyed-rice ribbon in razor-fine sepia 'rotring' pen studded with microscopic spirals, peacock eyes, concentric dots, and checkerboard trim, ringing the luminous mandala with flickering terracotta agal vilakku oil lamps and fresh marigold border garlands."
+    },
+    {
+      "sceneId": 88,
+      "sceneSlug": "festive-kuih-jars-table",
+      "brushArenaIndex": 57,
+      "brushArenaTitle": "postage stamp snail",
+      "brushArenaModel": "GPT-6.2 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/057.js",
+      "styleName": "Rose-Engine Engraved Commemorative Stamp",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Engraved Oval Postage Stamp",
+      "groundColor": "#DCDCD7",
+      "frameTreatment": "single-stamp-perforation",
+      "brushesToUse": [
+        "rotring"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), tone a pale laid-paper commemorative envelope ground (#DCDCD7) scattered with subtle neutral fibers (#C1C1BB), and craft ref 057.js's formal miniature rose-engine engraved definitive postage stamp rendered monumentally large! Cut the crisp off-white scalloped perforated stamp silhouette (#FFFCF1) with authentic toothed paper edges and surround a reserved central oval vignette with hypnotic spirograph rose-engine corner filigree drawn purely with fine 'rotring' strokes in deep Prussian cobalt (#063E70) and festive red-lid carmine (#BA2548). Inside the central oval, engrave the beloved Malaysian open-house coffee table lineup of clear cylindrical jars with bright scarlet lids packed with golden tart nenas, floral kuih bangkit, folded triangular kuih kapit, and swirling murukku over embroidered lace using stipple-ended burin hatching and subtle warm golden tinting, sweeping a dry interrupted black cancellation postmark across the upper-right teeth (use vector line lettering only, never p5 text())."
+    },
+    {
+      "sceneId": 89,
+      "sceneSlug": "gawai-kaamatan-longhouse-night",
+      "brushArenaIndex": 84,
+      "brushArenaTitle": "mudcloth missing panel",
+      "brushArenaModel": "Google: Gemini 4 Argon",
+      "brushArenaRefJs": "references/brusharena/sketches/084.js",
+      "styleName": "Reserve-Dyed Pua Kumbu & Mudcloth Panels",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Mudstick Resist & Charcoal Cloth",
+      "groundColor": "#F5EBD1",
+      "frameTreatment": "hand-ruled-textile-grid",
+      "brushesToUse": [
+        "custom:mudstick",
+        "custom:mudstick_dab",
+        "custom:mud_crust",
+        "charcoal",
+        "2B",
+        "HB",
+        "2H",
+        "cpencil",
+        "spray"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm undyed raw-cotton ground (#F5EBD1), and register ref 084.js's tactile custom brushes: 'mudstick' (custom angled ellipse tip, noise:0.95), 'mudstick_dab' (random-rotated double dab), and 'mud_crust' (grain:0.85, noise:1.0). Celebrate Bornean Gawai & Kaamatan night inside a timber longhouse ruai gallery by dividing the canvas into a hand-ruled grid of uneven textile panels inspired by both Bògòlanfini mudcloth and sacred Iban Pua Kumbu weaving: ground each panel in deep iron-brown, smoked charcoal brush.mass, and rich ceremonial crimson-ochre (#5E3822, #1B2636, #B83228), leaving luminous raw-cream motifs in reserve—hanging hammered brass gongs (#E8A838), steaming bamboo pansuh tubes, woven diamond rattan mats, dancing feathered hornbill figures, and starry Borneo night glyphs drawn with wobbly hand-dipped 'mudstick' marks, while one poignant quiet panel in the lower right stays raw undyed cotton with a single golden harvest dot."
+    },
+    {
+      "sceneId": 90,
+      "sceneSlug": "malaysian-rumah-terbuka",
+      "brushArenaIndex": 90,
+      "brushArenaTitle": "super8 mute birthday",
+      "brushArenaModel": "OpenAI: GPT-6 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/090.js",
+      "styleName": "Super-8 Stacked Home-Movie Film Strip",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Super-8 Kodachrome Strip",
+      "groundColor": "#1A171A",
+      "frameTreatment": "super8-strip",
+      "brushesToUse": [
+        "marker",
+        "spray",
+        "pen"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), flood the dark archival film-stock border (#1A171A) with a crisp vertical column of rounded rectangular cream-lit sprocket holes punched down the left edge in flat 'marker', and stack THREE rounded-corner Super-8 home-movie frames vertically down the canvas (each clipped cleanly via brush.clip) following ref 090.js. Inside the three sequential frames, capture the tender, joyous rhythm of a Malaysian Rumah Terbuka (Open House) on a lit suburban porch: Frame 1 shows neighbors in emerald baju kurung, crimson cheongsam, and royal-blue kurta greeting at the open gate; Frame 2 zooms into laughing multi-generational hands serving lemang, rendang, satay, and sirap bandung; Frame 3 widens out under glowing golden fairy-light garlands at twilight. Grade all three in faded tender Kodachrome washes (overripe warm rose #BF677F, teal porch shadows #416D68, mustard-gold fairy glow #D5BD78) dusted in soft 'spray' grain, slightly smeared motion edges, and a warm nostalgic orange light leak bleeding gently across the lower-right corner."
+    },
+    {
+      "sceneId": 91,
+      "sceneSlug": "nap-under-kdk-fan",
+      "brushArenaIndex": 91,
+      "brushArenaTitle": "self carved minke print",
+      "brushArenaModel": "OpenAI: GPT-6 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/091.js",
+      "styleName": "Minimalist Wide-Margin Celadon Woodcut",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Spare Wide-Margin Woodcut",
+      "groundColor": "#F2EDDF",
+      "frameTreatment": "wide-margin-folk-print",
+      "brushesToUse": [
+        "HB"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm restful cream paper (#F2EDDF) preserving generous calm white margins (110px inset) exactly as in ref 091.js. Stage a hushed, dreamy upward floor-level gaze at an iconic vintage Malaysian seafoam-green three-blade KDK ceiling fan centered overhead above a woven pandanus mat corner and warm slatted afternoon louver sunbeams. Build the image purely from spare, lightly inked celadon, sage, and soft pewter watercolour-woodcut washes (#C1CECA, #8E9E92, #5E9E8C, #C4A477) with zero hard outlines: leave narrow irregular unprinted cream paper separations and broken perimeter nicks around the fan's soft translucent spinning blade sweep, brass center medallion, and ceiling molding, scoring long subtle wandering woodgrain grooves with delicate 'HB' pencil lines so the whole print hums like a lazy humid Malaysian afternoon nap."
+    },
+    {
+      "sceneId": 92,
+      "sceneSlug": "spiraling-ubat-nyamuk-coil",
+      "brushArenaIndex": 29,
+      "brushArenaTitle": "birch escape spiral",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/029.js",
+      "styleName": "Recursive Vortex Flow-Field Hatching",
+      "styleFamily": "Diagram, Map & Code",
+      "mediumBadge": "Fractal Spiral Colour-Pencil",
+      "groundColor": "#F6F1E3",
+      "frameTreatment": "full-bleed-spiral-plate",
+      "brushesToUse": [
+        "cpencil",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), bone-cream paper ground (#F6F1E3), and adapt ref 029.js's hypnotic Mandelbrot seahorse-valley recursive vortex hatching into Malaysia's quintessential twilight icon: the dark forest-green spiraling Ubat Nyamuk mosquito coil! Coil the unmistakable geometric spiral tightly from the stamped tin stand over cool patterned porch mosaic tiles, building tone strictly through patient directional 'cpencil' and '2H' coloured-pencil hatching following a custom swirling logarithmic vortex flow field. Step the hypnotic escape-time smoke and twilight-air rings outward from crisp bare bone-white center gaps through deep mosquito-coil pine green (#1B6262, #2E5438), smoky twilight slate (#24272C, #414548), and silvery curling smoke tendrils (#A8C0CF), igniting the single burnt outer tip in dense fiery orange-ochre hatching (#F25E24, #BB822C) glowing softly against approaching dusk."
+    },
+    {
+      "sceneId": 93,
+      "sceneSlug": "nenek-kampung-house-stilts",
+      "brushArenaIndex": 31,
+      "brushArenaTitle": "gongbi timber rainbow bridge",
+      "brushArenaModel": "GPT-6.2 Sol",
+      "brushArenaRefJs": "references/brusharena/sketches/031.js",
+      "styleName": "Warm-Ochre Timber Carpentry Gongbi Scroll",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Architectural Gongbi Ink & Wash",
+      "groundColor": "#DAC197",
+      "frameTreatment": "full-bleed-silk-scroll",
+      "brushesToUse": [
+        "rotring"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm aged golden-silk tan ground (#DAC197), and honor ref 031.js's intricate Song-dynasty woven-timber oblique handscroll architecture for Grandma's beloved wooden kampung stilt house! View the elevated traditional Malay rumah kayu from a serene high-oblique golden-hour angle so every timber stilt, notched front staircase, intricately carved scalloped papan cantik eave, louvered shutter with fluttering lace curtain, parked retro bicycle, stacked firewood, and two pecking kampung hens reads with courtly clarity. Lay flat layered mineral watercolour washes (brush.wash / low-bleed fills) in warm weathered cinnamon wood (#765C41, #7D4E30), lush coconut-palm and rambutan malachite (#387750, #55975D), vibrant magenta bougainvillea pots (#D9447A), and warm interior amber window glow (#E8A646), uniting every plank and leaf with crisp, unwavering hair-fine 'rotring' iron-wire ink lines (#3C3025)."
+    },
+    {
+      "sceneId": 94,
+      "sceneSlug": "pounding-sambal-lesung-batu",
+      "brushArenaIndex": 12,
+      "brushArenaTitle": "editorial flower hat",
+      "brushArenaModel": "Inkling 2 Small",
+      "brushArenaRefJs": "references/brusharena/sketches/012.js",
+      "styleName": "High-Contrast Chiaroscuro Studio Portrait",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Chiaroscuro Graphite & Spot Pop",
+      "groundColor": "#070709",
+      "frameTreatment": "seamless-studio-black",
+      "brushesToUse": [
+        "HB",
+        "cpencil",
+        "marker",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), push the seamless backdrop into dense velvety charcoal-black (#070709, #131318) using heavy 'spray' and dark 'marker' masses, and elevate Malaysia's humble kitchen heirloom—the speckled granite Lesung Batu mortar and angled pestle—into ref 012.js's dramatic haute-couture studio portrait! Angle the stout stone mortar boldly from a low sculptural viewpoint, carving its speckled dark-grey granite body (#2A2A33, #5A5E63) with smooth retouched-gloss 'HB' and 'cpencil' gradations and scorching a razor-bright hard key-light rim from upper-right that burns the pestle tip, mortar lip, and checkered kitchen towel edge to pure blown-out paper white. Keep color fiercely surgical and electric: ONLY the freshly pounded fiery crimson sambal belacan glistening inside the hollow (#D93228), two glossy red cili padi, and halved vibrant chartreuse-lime limau kasturi (#4D9442) blaze with saturated jewel pigment against the nocturnal black velvet."
+    },
+    {
+      "sceneId": 95,
+      "sceneSlug": "kedai-gunting-barber-chair",
+      "brushArenaIndex": 69,
+      "brushArenaTitle": "guilloche oval",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/069.js",
+      "styleName": "Banknote Guilloche Bottle-Green Mirror",
+      "styleFamily": "Ink & Engraving",
+      "mediumBadge": "Guilloche Banknote Engraving",
+      "groundColor": "#F6F2E4",
+      "frameTreatment": "guilloche-oval-mirror",
+      "brushesToUse": [
+        "custom:burin",
+        "custom:burinFine",
+        "custom:salmonPen"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), crisp banknote-cream stock (#F6F2E4), and register ref 069.js's three razor-precise custom brushes: 'burin' (marker weight:1.55, scatter:0, noise:0), 'burinFine' (weight:1.0), and 'salmonPen' (weight:1.05, opacity:118). Construct an ornate antique oval Malaysian Kedai Gunting barbershop mirror surrounded by a mesmerizing wide mathematical band of interlocking spirograph guilloche rosettes in intaglio bottle green (#0B3626) underlined by a delicate secondary salmon-coral guilloche underprint (#DF9A8A). Inside the oval mirror glass, describe the vintage emerald-vinyl and chrome barber chair fitted with its wooden kid-booster plank, draped checkered cape, green tonic bottles, hanging lunar calendar, and the sunny open doorway showing the spinning red-white-blue striped barber pole purely through swelling parallel engraved line spacing—wide airy paper where afternoon sunlight pours in, tight dense emerald cross-lines in the cool shaded corners."
+    },
+    {
+      "sceneId": 96,
+      "sceneSlug": "beloved-bantal-busuk-bed",
+      "brushArenaIndex": 2,
+      "brushArenaTitle": "gongbi mohair chair",
+      "brushArenaModel": "Claude Fable 5.2",
+      "brushArenaRefJs": "references/brusharena/sketches/002.js",
+      "styleName": "Gongbi Fine-Fibre Silk Wash",
+      "styleFamily": "Watercolor & Wash",
+      "mediumBadge": "Hairline Gongbi & Mineral Wash",
+      "groundColor": "#E3D3B3",
+      "frameTreatment": "full-bleed-silk-paper",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "2H"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), warm aged-silk ground (#E3D3B3) left serene and largely uncrowded around the margins, and pour ref 002.js's exquisitely patient gongbi craftsmanship into Malaysia's tenderest childhood companion: the well-loved faded-floral Bantal Busuk bolster pillow on a moonlit bed! Build the crumpled checkered cotton bedspread, folded indigo-and-rose batik blanket (#1E2B45, #8FAAC9, #D99AA6), and billowing sheer louvered-window curtains through dozens of thin, cool luminous transparent watercolour glazes (brush.fill + minimal brush.fillBleed(0.06)). Then—mirroring ref 002.js's signature mohair-halo mastery—draw thousands of hair-thin, softly radiating '2H' and 'rotring' fibre strokes along the beloved bolster's soft frayed cotton seams and tied ends, grounding the bedroom's geometric wrought-iron window grille and tiny bedside clock in firm, calm ink lines."
+    },
+    {
+      "sceneId": 97,
+      "sceneSlug": "sarong-buaiyan-porch",
+      "brushArenaIndex": 85,
+      "brushArenaTitle": "gospel carpet page",
+      "brushArenaModel": "Meta: Muse Spark 1.3",
+      "brushArenaRefJs": "references/brusharena/sketches/085.js",
+      "styleName": "Illuminated Batik Carpet-Page Manuscript",
+      "styleFamily": "Folk, Textile & Craft",
+      "mediumBadge": "Illuminated Vellum & Interlace",
+      "groundColor": "#F2E6C2",
+      "frameTreatment": "illuminated-carpet-border",
+      "brushesToUse": [
+        "rotring",
+        "pen"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), creamy vellum ground (#F2E6C2 modulated gently with #FFF6D6 and #E9D9A8), and structure the porch sarong cradle as a sacred, jewel-like Insular illuminated manuscript carpet page following ref 085.js. Enclose the entire square inside a tightly woven rectangular frame of interlocking geometric ribbon knots, spiral medallions, and step patterns inspired by traditional Malay batik parang and pucuk rebung borders. Inside the luminous central panel, suspend the graceful crescent-shaped batik sarong buaiyan hanging centrally from its coiled iron spring above patterned porch tiles and a gentle rocking hand, filling every intricate floral motif with flat, slightly uneven watercolour washes of rich lapis indigo (#1E3AA0, #2E4A78), verdigris foliage green (#2FA07E, #4A7D4A), golden orpiment (#E5A60A, #D98A36), and crimson (#C8424A) locked in dark iron-gall 'rotring' outlines (#1C1410) and lovingly haloed by rows of tiny red-lead stipple dots."
+    },
+    {
+      "sceneId": 98,
+      "sceneSlug": "maghrib-sky-mosque-silhouette",
+      "brushArenaIndex": 92,
+      "brushArenaTitle": "mannerist shot silk sky",
+      "brushArenaModel": "OpenAI: GPT-6 Astra",
+      "brushArenaRefJs": "references/brusharena/sketches/092.js",
+      "styleName": "Iridescent Shot-Silk Twilight Glaze",
+      "styleFamily": "Atmospheric & Light",
+      "mediumBadge": "Shot-Silk Glaze & Hatching",
+      "groundColor": "#172B32",
+      "frameTreatment": "tall-vertical-sanctuary",
+      "brushesToUse": [
+        "rotring",
+        "cpencil",
+        "2H"
+      ],
+      "p5BrushRecipe": "Initialize createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#172B32'), and channel ref 092.js's elongated, theatrical, awe-inspiring Mannerist shot-silk sunset for Malaysia's hushed Maghrib sky! Stretch tall, soaring slender coconut palms, a graceful Malaysian mosque onion dome crowned with a crescent finial, and an attenuated slender minaret dramatically upward from a low curving kampung lane where tiny silhouetted kids walk bikes homeward toward warm glowing wooden house windows. Paint monumental towering evening cloud columns sweeping across the upper three-quarters in smooth layered transparent watercolour glazes (brush.fill + brush.fillBleed(0.28)) that shift iridescence like changeant silk—turning from luminous apricot-gold (#F7C854, #F28B38) on sunlit cloud rims to glowing rose-magenta (#C93B52), cool twilight cerulean, and deep celestial indigo (#241E42) speckled with the first evening star—modelling every silky cloud fold with delicate fine 'cpencil' and '2H' directional hatching."
+    },
+    {
+      "sceneId": 99,
+      "sceneSlug": "kampung-fireflies-river",
+      "brushArenaIndex": 14,
+      "brushArenaTitle": "ukiyoe striped jelly",
+      "brushArenaModel": "Inkling 2 Small",
+      "brushArenaRefJs": "references/brusharena/sketches/014.js",
+      "styleName": "Edo Nocturne Bokashi Woodblock",
+      "styleFamily": "Woodblock & Print",
+      "mediumBadge": "Ukiyo-e Bokashi Woodblock",
+      "groundColor": "#0F1A2B",
+      "frameTreatment": "ukiyoe-seal-cartouche",
+      "brushesToUse": [
+        "rotring",
+        "pen",
+        "marker",
+        "2H",
+        "HB",
+        "spray"
+      ],
+      "p5BrushRecipe": "Set createCanvas(1200, 1200, WEBGL), translate(-600, -600), and compose a hushed, luminous Malaysian nocturnal masterpiece modeled on ref 014.js's Edo ukiyo-e woodblock print. Lay a velvety Prussian-blue-to-pitch-black bokashi gradation across the mirror-still kampung river and starry night sky (#0F1A2B, #1E3B36, #241536 fading paler near the distant mist bend) textured with faint parallel '2H' woodgrain hatching. Cut crisp, even-weight sumi-black 'rotring'/'pen' keylines (#0C0A10) defining the dark curved wooden sampan prow gliding diagonally from the lower corner and overarching silhouetted berembang mangrove branches lining both banks. Ignite hundreds of magical bioluminescent chartreuse-and-gold kelip-kelip fireflies (#EBF56B, #F7C844) pulsing along the branches and casting shimmering vertical golden reflection ripples across the dark river, haloing each cluster with soft translucent lantern-glow washes ('spray') and placing a refined vertical cream-and-carmine artist cartouche with a crisp red hanko seal in the upper corner."
+    },
+    {
+      "sceneId": 100,
+      "sceneSlug": "coming-home-dinner-table",
+      "brushArenaIndex": 67,
+      "brushArenaTitle": "technicolor noir endgame",
+      "brushArenaModel": "Gemini 4 Neon",
+      "brushArenaRefJs": "references/brusharena/sketches/067.js",
+      "styleName": "Three-Strip Technicolor Melodrama Still",
+      "styleFamily": "Film, Photo & Retro",
+      "mediumBadge": "Technicolor Glazed Watercolour",
+      "groundColor": "#110F24",
+      "frameTreatment": "full-bleed-technicolor",
+      "brushesToUse": [
+        "charcoal",
+        "marker",
+        "cpencil",
+        "pen",
+        "rotring",
+        "2B",
+        "HB",
+        "spray"
+      ],
+      "p5BrushRecipe": "Create createCanvas(1200, 1200, WEBGL), translate(-600, -600), background('#110F24'), and crown the 100-piece gallery finale with ref 067.js's hyper-lush, glowing Three-Strip Technicolor melodrama aesthetic! Stage the deeply emotional moment of coming home late to a waiting Malaysian dinner table: plunge the ajar wooden front doorway and starry palm-framed tropical night outside into saturated velvety cobalt-indigo shadow (#09123D, #1B263B), contrasting dramatically with an enveloping golden-amber pendant lamp pooling across the floral oilcloth table inside. Build the hero woven pandanus tudung saji dome—patterned in jewel-rich crimson (#C93B3B), turquoise (#2C8582), saffron gold (#F2A842), and cream (#F7EBD5)—tilted tenderly ajar beside steaming bowls of home-cooked curry, fried fish, stir-fried greens, and a waiting plate of snowy white rice through many dense, glazed watercolour layers pushed to maximum lacquered saturation, finishing the woven bamboo weave, rising steam, warm teak chairs, and gentle waiting wall clock with crisp 'rotring' ink, velvety 'charcoal' depth, and soft golden 'spray' bloom."
+    }
+  ]
+}

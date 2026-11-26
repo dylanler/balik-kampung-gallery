@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Downloaded BrushArena reference corpus (not deployed or committed)
+references/
+
+# Local env & caches
+.env
+.env.local
+.env.*.local
+.vite/
+*.local
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

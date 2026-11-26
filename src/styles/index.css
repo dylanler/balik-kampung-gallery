@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  [data-theme='pagi'] {
+    /* 90s Kopitiam & Buku Latihan Day */
+    --bg-ground: 245 239 228;
+    --bg-surface: 235 226 209;
+    --bg-elevated: 251 247 240;
+    --text-ink: 32 29 24;
+    --text-stone: 107 98 86;
+    --accent-pandan: 30 91 58;    /* Milo-tin emerald #1E5B3A */
+    --accent-sambal: 200 90 43;   /* Telekom-payphone terracotta #C85A2B */
+    --accent-bata: 40 82 122;     /* Bata-shoe chalk blue #28527A */
+    --accent-brass: 176 137 72;   /* Kopitiam antique brass #B08948 */
+    --border-hairline: rgba(32, 29, 24, 0.11);
+    --buku-line: rgba(40, 82, 122, 0.16);
+    --buku-margin: rgba(200, 90, 43, 0.28);
+    --shadow-soft: 0 14px 34px -14px rgba(32, 29, 24, 0.16);
+    --paper-opacity: 0.032;
+    color-scheme: light;
+  }
+
+  [data-theme='malam'] {
+    /* 90s Mamak & Neon Taman Night */
+    --bg-ground: 18 17 15;
+    --bg-surface: 28 26 22;
+    --bg-elevated: 36 33 28;
+    --text-ink: 240 234 224;
+    --text-stone: 158 148 135;
+    --accent-pandan: 107 168 132; /* Soft Milo emerald mist */
+    --accent-sambal: 227 138 91;  /* Warm Telekom tungsten amber */
+    --accent-bata: 126 167 206;   /* Soft Bata chalk dusk blue */
+    --accent-brass: 216 178 110;  /* Warm kopitiam brass */
+    --border-hairline: rgba(240, 234, 224, 0.11);
+    --buku-line: rgba(126, 167, 206, 0.18);
+    --buku-margin: rgba(227, 138, 91, 0.3);
+    --shadow-soft: 0 18px 42px -14px rgba(0, 0, 0, 0.58);
+    --paper-opacity: 0.04;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--bg-ground));
+    color: rgb(var(--text-ink));
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: rgb(var(--bg-ground));
+    color: rgb(var(--text-ink));
+    overflow-x: clip;
+    transition:
+      background-color 480ms cubic-bezier(0.22, 1, 0.36, 1),
+      color 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+/* Subtle archival kopitiam / buku-latihan paper grain overlay */
+.paper-grain::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: var(--paper-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* 90s Malaysian Kopitiam / Peranakan Mosaic Micro-Tile Top Ribbon */
+.kopitiam-mosaic-strip {
+  height: 7px;
+  width: 100%;
+  background-color: rgb(var(--bg-surface));
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='7' viewBox='0 0 56 7'%3E%3Crect width='56' height='7' fill='%23F5EFE4' fill-opacity='0.06'/%3E%3Crect x='0' y='0' width='7' height='7' fill='%231E5B3A' fill-opacity='0.85'/%3E%3Crect x='7' y='0' width='7' height='7' fill='%23F5EFE4' fill-opacity='0.45'/%3E%3Cpolygon points='10.5,1.2 12.8,3.5 10.5,5.8 8.2,3.5' fill='%23B08948'/%3E%3Crect x='14' y='0' width='7' height='7' fill='%2328527A' fill-opacity='0.82'/%3E%3Crect x='21' y='0' width='7' height='7' fill='%23F5EFE4' fill-opacity='0.45'/%3E%3Ccircle cx='24.5' cy='3.5' r='1.7' fill='%23C85A2B'/%3E%3Crect x='28' y='0' width='7' height='7' fill='%23C85A2B' fill-opacity='0.82'/%3E%3Crect x='35' y='0' width='7' height='7' fill='%23F5EFE4' fill-opacity='0.45'/%3E%3Cpolygon points='38.5,1.2 40.8,3.5 38.5,5.8 36.2,3.5' fill='%231E5B3A'/%3E%3Crect x='42' y='0' width='7' height='7' fill='%23B08948' fill-opacity='0.82'/%3E%3Crect x='49' y='0' width='7' height='7' fill='%23F5EFE4' fill-opacity='0.45'/%3E%3Ccircle cx='52.5' cy='3.5' r='1.7' fill='%2328527A'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 56px 7px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+/* Buku Latihan double-ruled archival divider */
+.buku-divider {
+  position: relative;
+  height: 5px;
+  border-top: 1px solid var(--buku-line);
+  border-bottom: 1px solid var(--buku-margin);
+}
+
+/* Subtle vintage ticket pill notches */
+.ticket-stamp {
+  position: relative;
+  border: 1px solid color-mix(in srgb, rgb(var(--accent-brass)) 42%, transparent);
+  background: color-mix(in srgb, rgb(var(--bg-elevated)) 88%, transparent);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, rgb(var(--bg-ground)) 70%, transparent);
+}
+
+/* Safe area helpers for mobile iOS / Android notched displays */
+.safe-top {
+  padding-top: max(0.625rem, env(safe-area-inset-top));
+}
+.safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Custom serene scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--text-stone) / 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--text-stone) / 0.45);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes zenFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideshowProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes gentleWave {
+  0%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-zen-in {
+  animation: zenFadeIn 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slideshow-bar {
+  transform-origin: left center;
+  animation: slideshowProgress 8000ms linear forwards;
+}
+
+/* Syntax tinting harmonious with both Pagi & Malam themes */
+.code-comment {
+  color: rgb(var(--text-stone));
+  font-style: italic;
+}
+.code-string {
+  color: rgb(var(--accent-sambal));
+}
+.code-number {
+  color: rgb(var(--accent-bata));
+}
+.code-keyword {
+  color: color-mix(in srgb, rgb(var(--accent-sambal)) 78%, rgb(var(--text-ink)));
+  font-weight: 500;
+}
+.code-brush {
+  color: rgb(var(--accent-pandan));
+  font-weight: 500;
+}
